@@ -1,0 +1,1106 @@
+/* app.js - Scent House E-Commerce Prototype Core Logic */
+
+// ==================== PRODUCT CATALOG DATABASE ====================
+const productsDatabase = [
+    {
+        id: 1,
+        name: "أ™â€ أکآ¨أکآ¶ - Nabd Fresh",
+        category: "men",
+        categoryNameAr: "أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± أکآ§أ™â€‍أکآ±أکآ¬أکآ§أ™â€‍أ™إ أکآ©",
+        price: 310,
+        image: "./photo_2026-06-10_21-30-49.jpg",
+        isBestSeller: false,
+        isNew: true,
+        rating: 4.8,
+        reviewsCount: 74,
+        description: "أ™â€ أکآ¨أکآ¶: أکآ§أ™â€ أکآھأکآ¹أکآ§أکآ´ أ™ث†أ™â€ أکآ¸أکآ§أ™آپأکآ© أکآھأکآ¯أ™ث†أ™â€¦ أ™â€¦أکآ¹أکآ§أ™ئ’ أکآ·أ™ث†أ™â€‍ أکآ§أ™â€‍أ™إ أ™ث†أ™â€¦. أکآ¹أکآ·أکآ± أکآ±أ™إ أکآ§أکآ¶أ™إ  أ™ث†أکآ­أ™إ أ™ث†أ™إ  أ™إ أکآ¬أ™â€¦أکآ¹ أکآ¨أ™إ أ™â€  أکآ­أ™â€¦أکآ¶أ™إ أکآ§أکآھ أکآ§أ™â€‍أ™â€‍أ™إ أ™â€¦أ™ث†أ™â€  أ™ث†أکآ§أ™â€‍أ™â€ أکآ¹أ™â€ أکآ§أکآ¹ أکآ§أ™â€‍أ™â€¦أ™â€ أکآ¹أکآ´ أ™â€¦أکآ¹ أ™â€ڑأکآ§أکآ¹أکآ¯أکآ© أکآ®أکآ´أکآ¨أ™إ أکآ© أکآ¯أکآ§أ™آپأکآ¦أکآ© أکآھأکآ¯أکآ¹أ™â€¦ أ™إ أ™ث†أ™â€¦أ™ئ’ أکآ§أ™â€‍أکآ´أکآ§أ™â€ڑ أکآ¨أکآ§أ™â€‍أکآ«أ™â€ڑأکآ© أ™ث†أکآ§أ™â€‍أ™â€ أکآ´أکآ§أکآ·.",
+        notes: {
+            top: "أ™â€‍أ™إ أ™â€¦أ™ث†أ™â€  أکآµأ™â€ڑأ™â€‍أ™إ أکإ’ أکآھأ™آپأکآ§أکآ­ أکآ£أکآ®أکآ¶أکآ±أکإ’ أ™â€ أکآ¹أ™â€ أکآ§أکآ¹ أ™â€¦أ™â€ أکآ¹أکآ´",
+            heart: "أکآ£أکآ²أ™â€،أکآ§أکآ± أکآ§أ™â€‍أ™إ أکآ§أکآ³أ™â€¦أ™إ أ™â€ أکإ’ أ™â€‍أکآ§أ™آپأ™â€ أکآ¯أکآ± أ™آپأکآ±أ™â€ أکآ³أ™إ أکإ’ أ™â€‍أ™â€¦أکآ­أکآ© أکآ¨أکآ®أ™ث†أکآ± أکآ®أ™آپأ™إ أ™آپأکآ©",
+            base: "أکآ®أکآ´أکآ¨ أکآ§أ™â€‍أکآµأ™â€ أکآ¯أ™â€‍أکإ’ أکآ§أ™â€‍أ™â€¦أکآ³أ™ئ’ أکآ§أ™â€‍أکآ£أکآ¨أ™إ أکآ¶أکإ’ أ™â€ أکآ¬أ™إ أ™â€‍ أکآ§أ™â€‍أ™â€،أ™â€ أکآ¯"
+        },
+        sizes: [
+            { ml: 50, price: 310 },
+            { ml: 100, price: 420 }
+        ]
+    },
+    {
+        id: 2,
+        name: "أ™â€ أ™â€ڑأکآ§أکآ، - Naqa' Purity",
+        category: "unisex",
+        categoryNameAr: "أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± أکآ§أ™â€‍أ™â€¦أکآ´أکآھأکآ±أ™ئ’أکآ©",
+        price: 290,
+        image: "./photo_2026-06-10_21-31-08.jpg",
+        isBestSeller: false,
+        isNew: false,
+        rating: 4.9,
+        reviewsCount: 112,
+        description: "أ™â€ أ™â€ڑأکآ§أکآ،: أکآ¥أکآ­أکآ³أکآ§أکآ³ أکآ¨أکآ§أ™â€‍أ™â€ أکآ¸أکآ§أ™آپأکآ© أ™ث†أکآ§أ™â€‍أ™آپأکآ®أکآ§أ™â€¦أکآ© أ™آپأ™إ  أ™ئ’أ™â€‍ أکآ±أکآ´أکآ©. أکآ¹أکآ·أکآ± أ™â€ أکآ§أکآ¹أ™â€¦ أ™ث†أ™â€¦أ™â€ أکآ§أکآ³أکآ¨ أ™â€‍أ™â€‍أکآ¬أ™â€ أکآ³أ™إ أ™â€  أ™إ أکآ­أکآ§أ™ئ’أ™إ  أکآ±أکآ§أکآ¦أکآ­أکآ© أکآ§أ™â€‍أ™â€ڑأکآ·أ™â€  أکآ§أ™â€‍أ™â€ أکآ¸أ™إ أ™آپ أ™ث†أکآ§أ™â€‍أ™â€¦أکآ³أ™ئ’ أکآ§أ™â€‍أکآ£أکآ¨أ™إ أکآ¶ أکآ§أ™â€‍أکآ®أکآ§أ™â€‍أکآµ أکآ§أ™â€‍أ™â€¦أ™â€¦أکآ²أ™ث†أکآ¬ أکآ¨أکآ§أ™â€‍أکآ¨أ™ث†أکآ¯أکآ±أکآ© أکآ§أ™â€‍أ™آپأکآ±أ™â€ أکآ³أ™إ أکآ© أکآ§أ™â€‍أ™آپأکآ§أکآ®أکآ±أکآ©.",
+        notes: {
+            top: "أکآ¨أکآ±أکآ§أکآ¹أ™â€¦ أکآ§أ™â€‍أ™â€ڑأکآ·أ™â€  أکآ§أ™â€‍أ™â€ أکآ§أکآ¹أ™â€¦أکآ©أکإ’ أ™â€‍أ™إ أ™â€¦أ™ث†أ™â€ أکإ’ أکآ­أ™â€¦أکآ¶أ™إ أکآ§أکآھ أکآ®أ™آپأ™إ أ™آپأکآ©",
+            heart: "أکآ§أ™â€‍أ™â€¦أکآ³أ™ئ’ أکآ§أ™â€‍أکآ£أکآ¨أ™إ أکآ¶ أکآ§أ™â€‍أ™â€ أ™â€ڑأ™إ أکإ’ أکآ²أ™â€ أکآ¨أ™â€ڑ أکآ§أ™â€‍أ™ث†أکآ§أکآ¯أ™إ أکإ’ أکآ£أکآ²أ™â€،أکآ§أکآ± أکآ¨أ™إ أکآ¶أکآ§أکآ،",
+            base: "أکآ¨أ™ث†أکآ¯أکآ±أکآ© أ™آپأکآ±أ™â€ أکآ³أ™إ أکآ© أ™â€ أکآ§أکآ¹أ™â€¦أکآ©أکإ’ أکآ®أکآ´أکآ¨ أکآ§أ™â€‍أکآ£أکآ±أکآ²أکإ’ أ™â€¦أکآ³أ™ئ’ أکآ§أ™â€‍أکآ±أ™ث†أ™â€¦"
+        },
+        sizes: [
+            { ml: 50, price: 290 },
+            { ml: 100, price: 390 }
+        ]
+    },
+    {
+        id: 3,
+        name: "أ™â€،أ™إ أکآ¨أکآ© - Hayba Presence",
+        category: "men",
+        categoryNameAr: "أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± أکآ§أ™â€‍أکآ±أکآ¬أکآ§أ™â€‍أ™إ أکآ©",
+        price: 480,
+        image: "./photo_2026-06-10_21-31-11.jpg",
+        isBestSeller: true,
+        isNew: false,
+        rating: 5.0,
+        reviewsCount: 194,
+        description: "أ™â€،أ™إ أکآ¨أکآ©: أکآ­أکآ¶أ™ث†أکآ± أ™â€ڑأ™ث†أ™إ  أ™ث†أکآ«أکآ¨أکآ§أکآھ أ™إ أکآ®أ™â€‍أ™إ أ™ئ’ أ™â€¦أ™â€¦أ™إ أکآ² أ™آپأ™إ  أکآ£أ™إ  أ™â€¦أ™ئ’أکآ§أ™â€ . أکآ¹أکآ·أکآ± أکآ±أکآ¬أکآ§أ™â€‍أ™إ  أ™â€¦أ™â€،أ™إ أکآ¨ أ™إ أکآ¹أکآ¨أکآ± أکآ¹أ™â€  أکآ§أ™â€‍أ™آپأکآ®أکآ§أ™â€¦أکآ© أ™ث†أکآ§أ™â€‍أکآ£أکآµأکآ§أ™â€‍أکآ© أکآ¨أ™آپأکآ¶أ™â€‍ أکآھأ™ث†أ™â€‍أ™إ أ™آپأکآ© أکآ§أ™â€‍أکآ²أکآ¹أ™آپأکآ±أکآ§أ™â€  أ™ث†أکآ§أ™â€‍أکآ¬أ™â€‍أ™ث†أکآ¯ أکآ§أ™â€‍أ™â€¦أکآ¯أکآ®أ™â€ أکآ© أ™ث†أکآ§أ™â€‍أکآ¹أ™ث†أکآ¯ أکآ§أ™â€‍أ™â€¦أکآ¹أکآھأ™â€ڑ أکآ§أ™â€‍أکآ±أکآ§أ™â€ڑأ™إ .",
+        notes: {
+            top: "أکآ§أ™â€‍أ™â€،أ™إ أ™â€‍ أکآ§أ™â€‍أ™â€،أ™â€ أکآ¯أ™إ أکإ’ أکآ§أ™â€‍أ™â€،أ™إ أ™â€‍ أکآ§أ™â€‍أکآ£أکآ³أ™ث†أکآ¯أکإ’ أکآ§أ™â€‍أکآ²أکآ¹أ™آپأکآ±أکآ§أ™â€  أکآ§أ™â€‍أکآ¥أ™إ أکآ±أکآ§أ™â€ أ™إ ",
+            heart: "أکآ§أ™â€‍أکآ¬أ™â€‍أکآ¯ أکآ§أ™â€‍أ™آپأکآ§أکآ®أکآ± أکآ§أ™â€‍أ™â€¦أکآ¯أکآ®أ™â€ أکإ’ أکآ§أ™â€‍أکآ¹أ™ث†أکآ¯ أکآ§أ™â€‍أ™ئ’أ™â€¦أکآ¨أ™ث†أکآ¯أ™إ  أکآ§أ™â€‍أ™â€ أ™â€ڑأ™إ أکإ’ أکآ®أکآ´أکآ¨ أکآ§أ™â€‍أکآµأ™â€ أکآ¯أ™â€‍",
+            base: "أکآ£أکآ®أکآ´أکآ§أکآ¨ أکآ§أ™â€‍أکآ£أکآ±أکآ²أکإ’ أکآ§أ™â€‍أکآ¹أ™â€ أکآ¨أکآ± أکآ§أ™â€‍أ™ئ’أکآ´أ™â€¦أ™إ أکآ±أ™إ أکإ’ أکآ§أ™â€‍أ™â€¦أکآ³أ™ئ’ أکآ§أ™â€‍أ™â€¦أ™â€‍أ™ئ’أ™إ "
+        },
+        sizes: [
+            { ml: 50, price: 480 },
+            { ml: 100, price: 680 }
+        ]
+    },
+    {
+        id: 4,
+        name: "أکآ¯أ™â€‍أکآ¹ - Dala' Gentle",
+        category: "women",
+        categoryNameAr: "أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± أکآ§أ™â€‍أ™â€ أکآ³أکآ§أکآ¦أ™إ أکآ©",
+        price: 340,
+        image: "./photo_2026-06-10_21-30-53.jpg",
+        isBestSeller: false,
+        isNew: true,
+        rating: 4.8,
+        reviewsCount: 63,
+        description: "أکآ¯أ™â€‍أکآ¹: أ™â€ أکآ¹أ™ث†أ™â€¦أکآ© أ™ث†أکآ¬أکآ§أکآ°أکآ¨أ™إ أکآ© أکآ¨أکآ¥أکآ­أکآ³أکآ§أکآ³ أکآ±أکآ§أ™â€ڑأ™إ  أ™ث†أ™â€،أکآ§أکآ¯أ™إ . أکآ¹أکآ·أکآ± أ™â€ أکآ³أکآ§أکآ¦أ™إ  أ™â€ أکآ§أکآ¹أ™â€¦ أ™ئ’أکآ§أ™â€‍أکآ­أکآ±أ™إ أکآ±أکإ’ أ™إ أ™â€¦أکآ²أکآ¬ أکآ¹أکآ¨أ™إ أکآ± أکآ§أ™â€‍أکآھأ™ث†أکآھ أکآ§أ™â€‍أکآ¨أکآ±أ™إ  أکآ§أ™â€‍أ™â€¦أ™â€ أکآ¹أکآ´ أکآ¨أ™â€ڑأ™â€‍أکآ¨ أکآ²أ™â€،أکآ±أ™إ  أ™â€¦أ™â€¦أکآھأ™â€‍أکآ¦ أکآ¨أ™â€¦أکآ³أ™ئ’ أکآ§أ™â€‍أکآ±أ™â€¦أکآ§أ™â€  أکآ§أ™â€‍أکآ£أ™â€ أکآ«أ™ث†أ™إ  أ™ث†أکآ§أ™â€‍أ™ئ’أکآ±أکآ§أ™â€¦أ™إ أ™â€‍ أکآ§أ™â€‍أکآ¯أکآ§أ™آپأکآ¦.",
+        notes: {
+            top: "أکآ§أ™â€‍أکآھأ™ث†أکآھ أکآ§أ™â€‍أکآ¨أکآ±أ™إ  أکآ§أ™â€‍أکآ­أ™â€‍أ™ث†أکإ’ أ™â€‍أ™إ أ™â€¦أ™ث†أ™â€  أ™ث†أکآ±أکآ¯أ™إ  أ™â€¦أ™â€ أکآ¹أکآ´أکإ’ أکآ¨أکآ±أکآھأ™â€ڑأکآ§أ™â€‍",
+            heart: "أکآ§أ™â€‍أ™إ أکآ§أکآ³أ™â€¦أ™إ أ™â€ أکإ’ أکآ§أ™â€‍أ™آپأکآ§أ™â€ أ™إ أ™â€‍أ™إ أکآ§ أکآ§أ™â€‍أ™â€ أکآ§أکآ¹أ™â€¦أکآ©أکإ’ أکآ£أکآ²أ™â€،أکآ§أکآ± أکآ§أ™â€‍أ™ئ’أکآ±أکآ²",
+            base: "أ™â€¦أکآ³أ™ئ’ أکآ§أ™â€‍أکآ±أ™â€¦أکآ§أ™â€ أکإ’ أکآ¨أ™ث†أکآ¯أکآ±أکآ© أ™â€ أکآ§أکآ¹أ™â€¦أکآ©أکإ’ أ™â€‍أ™â€¦أکآ­أکآ© أ™ئ’أکآ±أکآ§أ™â€¦أ™إ أ™â€‍ أکآ¯أکآ§أ™آپأکآ¦أکآ©"
+        },
+        sizes: [
+            { ml: 50, price: 340 },
+            { ml: 100, price: 450 }
+        ]
+    },
+    {
+        id: 5,
+        name: "أکآ³أکآ­أکآ± أکآ§أ™â€‍أکآ­أکآ¨ - Sahar Al-Hub",
+        category: "women",
+        categoryNameAr: "أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± أکآ§أ™â€‍أ™â€ أکآ³أکآ§أکآ¦أ™إ أکآ©",
+        price: 390,
+        image: "./photo_2026-06-10_19-34-55.jpg",
+        isBestSeller: true,
+        isNew: false,
+        rating: 4.9,
+        reviewsCount: 145,
+        description: "أکآ³أکآ­أکآ± أکآ§أ™â€‍أکآ­أکآ¨: أکآ¯أ™آپأکآ، أ™ث†أکآ¬أکآ§أکآ°أکآ¨أ™إ أکآ© أ™إ أ™â€ أکآ§أکآ³أکآ¨ أکآ§أ™â€‍أکآ³أ™â€،أکآ±أکآ§أکآھ أ™ث†أکآ§أ™â€‍أ™â€¦أ™â€ أکآ§أکآ³أکآ¨أکآ§أکآھ أکآ§أ™â€‍أکآ³أکآ¹أ™إ أکآ¯أکآ©. أکآھأ™ث†أ™â€‍أ™إ أ™آپأکآ© أکآ¯أکآ§أ™آپأکآ¦أکآ© أ™ث†أکآ؛أکآ§أ™â€¦أکآ¶أکآ© أکآ؛أ™â€ أ™إ أکآ© أکآ¨أکآ§أ™â€‍أ™إ أکآ§أکآ³أ™â€¦أ™إ أ™â€  أکآ§أ™â€‍أ™â€،أ™â€ أکآ¯أ™إ  أ™ث†أکآ§أ™â€‍أ™ث†أکآ±أکآ¯ أکآ§أ™â€‍أکآھأکآ±أ™ئ’أ™إ  أ™ث†أکآ§أ™â€‍أ™â€ أ™آپأکآ­أکآ§أکآھ أکآ§أ™â€‍أکآ´أکآ±أ™â€ڑأ™إ أکآ© أکآ§أ™â€‍أ™آپأکآ§أکآ®أکآ±أکآ© أ™â€‍أ™â€‍أکآ¸أ™â€،أ™ث†أکآ± أکآ§أ™â€‍أکآ¬أکآ°أکآ§أکآ¨.",
+        notes: {
+            top: "أکآ§أ™â€‍أکآ¨أکآ±أکآ؛أ™â€¦أ™ث†أکآھأکإ’ أکآھأ™ث†أکآھ أکآ§أ™â€‍أکآ¹أ™â€‍أ™إ أ™â€ڑ أکآ§أ™â€‍أکآ¨أکآ±أ™إ أکإ’ أکآ§أ™â€‍أکآ®أ™ث†أکآ® أکآ§أ™â€‍أکآ­أ™â€‍أ™ث†",
+            heart: "أکآ§أ™â€‍أ™ث†أکآ±أکآ¯ أکآ§أ™â€‍أکآھأکآ±أ™ئ’أ™إ  أکآ§أ™â€‍أ™آپأکآ§أکآ®أکآ±أکإ’ أکآ§أ™â€‍أ™إ أکآ§أکآ³أ™â€¦أ™إ أ™â€  أکآ§أ™â€‍أ™â€،أ™â€ أکآ¯أ™إ أکإ’ أکآ£أ™ث†أکآ±أکآ§أ™â€ڑ أکآ§أ™â€‍أکآ¨أکآ§أکآھأکآ´أ™ث†أ™â€‍أ™إ ",
+            base: "أکآ®أکآ´أکآ¨ أکآ§أ™â€‍أکآµأ™â€ أکآ¯أ™â€‍أکإ’ أکآ§أ™â€‍أکآ¹أ™â€ أکآ¨أکآ± أکآ§أ™â€‍أ™ئ’أکآ´أ™â€¦أ™إ أکآ±أ™إ أکإ’ أکآ§أ™â€‍أ™â€¦أکآ³أ™ئ’ أکآ§أ™â€‍أکآ£أکآ¨أ™إ أکآ¶ أکآ§أ™â€‍أ™â€ أ™â€ڑأ™إ "
+        },
+        sizes: [
+            { ml: 50, price: 390 },
+            { ml: 100, price: 520 }
+        ]
+    },
+    {
+        id: 6,
+        name: "أ™â€¦أکآ¬أکآ¯ - Majd Majesty",
+        category: "men",
+        categoryNameAr: "أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± أکآ§أ™â€‍أکآ±أکآ¬أکآ§أ™â€‍أ™إ أکآ©",
+        price: 450,
+        image: "./photo_2026-06-10_19-34-58.jpg",
+        isBestSeller: true,
+        isNew: true,
+        rating: 5.0,
+        reviewsCount: 124,
+        description: "أ™â€¦أکآ¬أکآ¯: أکآ±أ™إ أکآ­أکآ© أ™آپأکآ®أ™â€¦أکآ© أ™آپأ™إ أ™â€،أکآ§ أکآھأ™ث†أکآ§أکآ²أ™â€  أکآ¨أ™إ أ™â€  أ™آپأکآ§أ™ئ’أ™â€،أکآ© أ™â€¦أ™â€ أکآ¹أکآ´أکآ© أ™ث†أکآ²أ™â€،أ™ث†أکآ± أ™â€ أکآ§أکآ¹أ™â€¦أکآ©أکإ’ أ™ث†أ™â€¦أکآ¹أکآ§أ™â€،أکآ§ أ™â€ڑأکآ§أکآ¹أکآ¯أکآ© أکآ¯أکآ§أ™آپأکآ¦أکآ© أ™â€¦أ™â€  أکآ§أ™â€‍أ™آپأکآ§أ™â€ أ™إ أ™â€‍أ™إ أکآ§ أ™ث†أکآ§أ™â€‍أکآ£أکآ®أکآ´أکآ§أکآ¨ أکآ¨أکآھأکآ¯أ™إ  أکآ«أکآ¨أکآ§أکآھ أ™ث†أ™â€،أ™إ أکآ¨أکآ©. أکآ¨أکآھأکآ¨أکآ¯أکآ£ أ™â€،أکآ§أکآ¯أ™إ أکآ© أ™ث†أکآ¨أکآ¹أکآ¯أ™â€،أکآ§ أکآھأکآ¨أکآ§أ™â€  أ™آپأکآ®أکآ§أ™â€¦أکآ© أکآ§أ™â€‍أکآ±أ™إ أکآ­أکآ© أ™ث†أکآھأ™آپأکآ¶أ™â€‍ أکآ«أکآ§أکآ¨أکآھأکآ© أکآ·أ™ث†أ™â€‍ أکآ§أ™â€‍أ™إ أ™ث†أ™â€¦ أ°إ¸آ¤آچ",
+        notes: {
+            top: "أکآھأ™آپأکآ§أکآ­ أ™â€¦أ™â€ أکآ¹أکآ´ + أکآ­أ™â€¦أکآ¶أ™إ أکآ§أکآھ أکآ®أ™آپأ™إ أ™آپأکآ© (أکآ¨أکآ¯أکآ§أ™إ أکآ© أ™â€‍أکآ§أ™آپأکآھأکآ© أ™آپأ™إ أ™â€،أکآ§ أکآ§أ™â€ أکآھأکآ¹أکآ§أکآ´ أ™ث†أ™آپأکآ®أکآ§أ™â€¦أکآ©)",
+            heart: "أکآ²أ™â€،أ™ث†أکآ± أ™â€ أکآ§أکآ¹أ™â€¦أکآ© أ™â€¦أکآ¹ أ™â€‍أ™â€¦أکآ³أکآ© أکآھأ™ث†أکآ§أکآ¨أ™â€‍ (أکآ¥أکآ­أکآ³أکآ§أکآ³ أکآ£أ™â€ أ™إ أ™â€ڑ أ™آپأ™إ أ™â€، أکآ¹أ™â€¦أ™â€ڑ أ™ث†أ™â€،أکآ¯أ™ث†أکآ، أکآ±أکآ§أ™â€ڑأ™إ )",
+            base: "أ™آپأکآ§أ™â€ أ™إ أ™â€‍أ™إ أکآ§ أکآ¯أکآ§أ™آپأکآ¦أکآ© + أکآ®أکآ´أکآ¨ + أ™â€¦أکآ³أ™ئ’ (أکآ«أکآ¨أکآ§أکآھ أکآ¹أکآ§أ™â€‍أ™إ  أکآ¬أکآ¯أ™â€¹أکآ§ أ™ث†أکآ¯أ™آپأکآ§ أکآ¨أ™إ أ™ئ’أ™â€¦أ™â€‍ أ™â€¦أکآ¹أکآ§أ™ئ’ أکآ·أ™ث†أ™â€‍ أکآ§أ™â€‍أ™إ أ™ث†أ™â€¦)"
+        },
+        sizes: [
+            { ml: 50, price: 450 },
+            { ml: 100, price: 590 }
+        ]
+    },
+    {
+        id: 7,
+        name: "أکآ؛أکآ±أکآ§أ™â€¦ - Gharam Love",
+        category: "women",
+        categoryNameAr: "أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± أکآ§أ™â€‍أ™â€ أکآ³أکآ§أکآ¦أ™إ أکآ©",
+        price: 430,
+        image: "./photo_2026-06-10_21-30-53.jpg",
+        isBestSeller: true,
+        isNew: true,
+        rating: 5.0,
+        reviewsCount: 156,
+        description: "أکآ؛أکآ±أکآ§أ™â€¦: أ™â€¦أکآ²أ™إ أکآ¬ أ™â€¦أکآ§ أکآ¨أ™إ أ™â€  أکآ£أ™â€ أ™ث†أکآ«أکآ© أ™â€ أکآ§أکآ¹أ™â€¦أکآ© أ™ث†أ™â€‍أ™â€¦أکآ³أکآ© أ™آپأکآ§أ™ئ’أ™â€،أ™إ أکآ© أکآ¬أکآ°أکآ§أکآ¨أکآ©أ¢â‚¬آ¦ أکآ¨أکآ±أکآ¨أکآ±أ™إ  أ™â€،أ™إ أکآ± أ™â€¦أکآ¹ أ™â€¦أکآ³أ™ئ’ أکآ§أ™â€‍أکآ±أ™â€¦أکآ§أ™â€  أکآ¹أکآ§أ™â€¦أ™â€‍أ™إ أ™â€  أکآھأ™ث†أ™â€‍أ™إ أ™آپأکآ© أ™آپأ™إ أ™â€،أکآ§ أ™â€ أکآ¹أ™ث†أ™â€¦أکآ© أکآ¨أکآھأ™â€‍أ™آپأکآھ أ™ث†أکآ¯أ™آپأکآ§ أکآ¨أ™إ أکآ«أکآ¨أکآھ أ™آپأ™إ  أکآ§أ™â€‍أکآ¬أ™ث†. أکآ±أ™إ أکآ­أکآ© أکآ¨أکآھأکآ¨أکآ¯أکآ£ أکآ¨أکآ­أ™â€‍أکآ§أ™ث†أکآ© أ™â€،أکآ§أکآ¯أ™إ أکآ© أ™ث†أکآھأکآھأکآ­أ™ث†أ™â€‍ أ™â€‍أکآ¥أکآ­أکآ³أکآ§أکآ³ أ™â€ أکآ¸أ™إ أ™آپ أ™ث†أ™آپأکآ®أ™â€¦ أ™إ أ™آپأکآ¶أ™â€‍ أ™â€¦أکآ¹أکآ§أ™ئ’ أکآ·أ™ث†أ™â€‍ أکآ§أ™â€‍أ™إ أ™ث†أ™â€¦.",
+        notes: {
+            top: "أکآھأ™ث†أ™â€‍أ™إ أ™آپأکآ© أ™آپأکآ§أ™ئ’أ™â€،أ™إ أکآ© أکآ­أ™â€¦أکآ±أکآ§أکآ، (أ™آپأکآ±أکآ§أ™ث†أ™â€‍أکآ© + أکآھأ™ث†أکآھ + أکآ±أ™â€¦أکآ§أ™â€  - أکآ¨أکآ¯أکآ§أ™إ أکآ© أ™â€¦أ™â€‍أ™آپأکآھأکآ© أ™ث†أ™â€ أکآ§أکآ¹أ™â€¦أکآ©)",
+            heart: "أ™â€¦أکآ³أ™ئ’ أکآ£أکآ¨أ™إ أکآ¶ أ™â€ أکآ¶أ™إ أ™آپ + أ™â€‍أ™â€¦أکآ³أکآ© أکآ²أ™â€،أکآ±أ™إ أکآ© أکآ®أ™آپأ™إ أ™آپأکآ© (أکآ¥أکآ­أکآ³أکآ§أکآ³ أ™â€ أکآ¸أکآ§أ™آپأکآ© أ™ث†أ™â€ أکآ¹أ™ث†أ™â€¦أکآ© أکآ£أ™â€ أکآ«أ™ث†أ™إ أکآ©)",
+            base: "أ™آپأکآ§أ™â€ أ™إ أ™â€‍أ™إ أکآ§ أکآ¯أکآ§أ™آپأکآ¦أکآ© + أ™â€¦أکآ³أ™ئ’ أکآ«أکآ§أکآ¨أکآھ (أکآ«أکآ¨أکآ§أکآھ أ™ث†أکآ¯أ™آپأکآ§ أ™إ أ™آپأکآ¶أ™â€‍ أکآ¹أ™â€‍أ™â€° أکآ§أ™â€‍أکآ¬أ™â€‍أکآ¯)"
+        },
+        sizes: [
+            { ml: 50, price: 430 },
+            { ml: 100, price: 570 }
+        ]
+    },
+    // Gift Boxes
+    {
+        id: 9,
+        name: "أکآ¨أ™ث†أ™ئ’أکآ³ أکآ؛أکآ±أکآ§أ™â€¦ أ™ث†أکآ¯أ™â€‍أکآ¹ أکآ§أ™â€‍أ™آپأکآ§أکآ®أکآ± - Gharam & Dala' Gift Box",
+        category: "gifts",
+        categoryNameAr: "أکآ¨أ™ث†أ™ئ’أکآ³أکآ§أکآھ أکآ§أ™â€‍أ™â€،أکآ¯أکآ§أ™إ أکآ§",
+        price: 690,
+        image: "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?q=80&w=600&auto=format&fit=crop",
+        isBestSeller: true,
+        isNew: false,
+        rating: 5.0,
+        reviewsCount: 38,
+        description: "أکآ¨أ™ث†أ™ئ’أکآ³ أ™â€¦أ™â€ أکآ§أکآ³أکآ¨أکآ§أکآھ أ™â€¦أکآ®أ™â€¦أ™â€‍أ™إ  أکآ±أکآ§أ™â€ڑأ™إ  أ™إ أکآ¬أ™â€¦أکآ¹ أ™â€¦أکآ§ أکآ¨أ™إ أ™â€  أکآ¹أکآ·أکآ± أکآ؛أکآ±أکآ§أ™â€¦ أکآ§أ™â€‍أ™آپأکآ§أکآھأ™â€  أ™ث†أکآ¹أکآ·أکآ± أکآ¯أ™â€‍أکآ¹ أکآ§أ™â€‍أ™â€،أکآ§أکآ¯أکآ¦ أ™â€‍أ™إ أ™â€¦أ™â€ أکآ­أ™ئ’ أ™â€ أکآ¹أ™ث†أ™â€¦أکآ© أ™ث†أکآ¬أکآ§أکآ°أکآ¨أ™إ أکآ© أ™â€‍أکآ§ أکآھأ™â€ڑأکآ§أ™ث†أ™â€¦.",
+        contents: "أکآ¹أکآ·أکآ± أکآ؛أکآ±أکآ§أ™â€¦ 50أ™â€¦أ™â€‍أکإ’ أکآ¹أکآ·أکآ± أکآ¯أ™â€‍أکآ¹ 50أ™â€¦أ™â€‍أکإ’ أ™â€¦أکآ¨أکآ®أکآ±أکآ© أکآ³أ™إ أکآ±أکآ§أ™â€¦أ™إ أ™ئ’ أ™â€¦أکآ°أ™â€،أکآ¨أکآ©أکإ’ أ™ئ’أکآ±أکآھ أکآ¥أ™â€،أکآ¯أکآ§أکآ، أ™آپأکآ§أکآ®أکآ±.",
+        sizes: [{ ml: 100, price: 690 }]
+    },
+    {
+        id: 10,
+        name: "أکآ¨أ™ث†أ™ئ’أکآ³ أ™â€،أ™إ أکآ¨أکآ© أ™ث†أ™â€¦أکآ¬أکآ¯ أکآ§أ™â€‍أ™â€¦أ™â€‍أ™ئ’أ™إ  - Royal Oud & Majd Box",
+        category: "gifts",
+        categoryNameAr: "أکآ¨أ™ث†أ™ئ’أکآ³أکآ§أکآھ أکآ§أ™â€‍أ™â€،أکآ¯أکآ§أ™إ أکآ§",
+        price: 850,
+        image: "https://images.unsplash.com/photo-1512909006721-3d6018887383?q=80&w=600&auto=format&fit=crop",
+        isBestSeller: true,
+        isNew: true,
+        rating: 5.0,
+        reviewsCount: 47,
+        description: "أکآµأ™â€ أکآ¯أ™ث†أ™â€ڑ أکآ§أ™â€‍أکآ¥أ™â€،أکآ¯أکآ§أکآ، أکآ§أ™â€‍أ™â€ أکآ®أکآ¨أ™ث†أ™إ  أکآ§أ™â€‍أ™â€¦أکآھأ™â€¦أ™إ أکآ²أکإ’ أ™إ أکآ­أکآھأ™ث†أ™إ  أکآ¹أ™â€‍أ™â€° أکآ¹أکآ·أکآ± أ™â€،أ™إ أکآ¨أکآ© أکآ§أ™â€‍أکآ±أکآ¬أکآ§أ™â€‍أ™إ  أکآ§أ™â€‍أ™آپأکآ®أ™â€¦ أ™ث†أکآ¹أکآ·أکآ± أ™â€¦أکآ¬أکآ¯ أکآ§أ™â€‍أ™â€¦أکآھأکآ²أ™â€  أکآ¨أ™â€ أ™ئ’أ™â€،أکآ© أکآ§أ™â€‍أ™آپأ™ث†أکآ§أ™ئ’أ™â€، أ™ث†أکآ§أ™â€‍أکآ£أکآ®أکآ´أکآ§أکآ¨ أکآ§أ™â€‍أکآ¯أکآ§أ™آپأکآ¦أکآ©.",
+        contents: "أکآ¹أکآ·أکآ± أ™â€،أ™إ أکآ¨أکآ© 50أ™â€¦أ™â€‍أکإ’ أکآ¹أکآ·أکآ± أ™â€¦أکآ¬أکآ¯ 50أ™â€¦أ™â€‍أکإ’ أ™ئ’أکآ¨أ™ئ’ أ™â€¦أکآ°أ™â€،أکآ¨ أ™آپأکآ§أکآ®أکآ±أکإ’ أکآ±أکآ¨أکآ¹ أکآھأ™ث†أ™â€‍أکآ© أکآ¯أ™â€،أ™â€  أکآ¹أ™ث†أکآ¯ أ™â€¦أکآ¹أکآھأ™â€ڑ.",
+        sizes: [{ ml: 100, price: 850 }]
+    },
+    {
+        id: 11,
+        name: "أکآ¨أ™ث†أ™ئ’أکآ³ أ™â€ أکآ¨أکآ¶ أ™ث†أ™â€ أ™â€ڑأکآ§أکآ، أکآ§أ™â€‍أکآ§أ™â€ أکآھأکآ¹أکآ§أکآ´ - Nabd & Naqa' Box",
+        category: "gifts",
+        categoryNameAr: "أکآ¨أ™ث†أ™ئ’أکآ³أکآ§أکآھ أکآ§أ™â€‍أ™â€،أکآ¯أکآ§أ™إ أکآ§",
+        price: 520,
+        image: "https://images.unsplash.com/photo-1584184924103-e310d9dc85fc?q=80&w=600&auto=format&fit=crop",
+        isBestSeller: false,
+        isNew: false,
+        rating: 4.9,
+        reviewsCount: 22,
+        description: "أکآµأ™â€ أکآ¯أ™ث†أ™â€ڑ أ™â€،أکآ¯أ™إ أکآ© أ™â€¦أ™â€¦أ™إ أکآ² أ™إ أ™آپأ™ث†أکآ­ أکآ¨أکآ±أکآ§أکآ¦أکآ­أکآ© أکآ§أ™â€‍أ™â€ أکآ¸أکآ§أ™آپأکآ© أ™ث†أکآ§أ™â€‍أ™â€ أ™â€ڑأکآ§أکآ، أ™ث†أکآ§أ™â€‍أکآ¹أکآ¨أ™إ أکآ± أکآ§أ™â€‍أ™إ أ™ث†أ™â€¦أ™إ  أکآ§أ™â€‍أ™â€¦أ™â€ أکآ¹أکآ´.",
+        contents: "أکآ¹أکآ·أکآ± أ™â€ أکآ¨أکآ¶ 50أ™â€¦أ™â€‍أکإ’ أکآ¹أکآ·أکآ± أ™â€ أ™â€ڑأکآ§أکآ، 50أ™â€¦أ™â€‍أکإ’ أکآ¹أ™إ أ™â€ أکآ© أ™â€¦أکآ³أ™ئ’ أکآ£أکآ¨أ™إ أکآ¶ أکآµأکآ؛أ™إ أکآ±أکآ©أکإ’ أ™ئ’أکآ±أکآھ أکآ¥أ™â€،أکآ¯أکآ§أکآ،.",
+        sizes: [{ ml: 100, price: 520 }]
+    },
+    {
+        id: 12,
+        name: "أکآ¨أ™ث†أ™ئ’أکآ³ أ™â€¦أ™â€ أکآ§أکآ³أکآ¨أکآ§أکآھ أکآ³أکآ­أکآ± أکآ§أ™â€‍أکآ­أکآ¨ - Sahar Al-Hub Box",
+        category: "gifts",
+        categoryNameAr: "أکآ¨أ™ث†أ™ئ’أکآ³أکآ§أکآھ أکآ§أ™â€‍أ™â€،أکآ¯أکآ§أ™إ أکآ§",
+        price: 480,
+        image: "https://images.unsplash.com/photo-1576016770956-debb63d900ad?q=80&w=600&auto=format&fit=crop",
+        isBestSeller: false,
+        isNew: true,
+        rating: 4.8,
+        reviewsCount: 34,
+        description: "أکآ¨أ™ث†أ™ئ’أکآ³ أ™â€¦أ™â€ أکآ§أکآ³أکآ¨أکآ§أکآھ أ™â€¦أکآ¹أکآ·أکآ± أکآ¨أکآ´أکآ±أ™إ أکآ· أکآ­أکآ±أ™إ أکآ±أ™إ  أ™آپأکآ§أکآ®أکآ± أ™إ أکآ­أکآھأ™ث†أ™إ  أکآ¹أ™â€‍أ™â€° أکآ¹أکآ·أکآ± أکآ³أکآ­أکآ± أکآ§أ™â€‍أکآ­أکآ¨ أکآ§أ™â€‍أ™â€¦أکآ«أ™إ أکآ± أ™â€‍أ™â€‍أکآ³أ™â€،أکآ±أکآ§أکآھ أکآ§أ™â€‍أکآ®أکآ§أکآµأکآ©.",
+        contents: "أکآ¹أکآ·أکآ± أکآ³أکآ­أکآ± أکآ§أ™â€‍أکآ­أکآ¨ 50أ™â€¦أ™â€‍أکإ’ أ™ث†أکآ±أکآ¯أکآ© أکآ·أکآ¨أ™إ أکآ¹أ™إ أکآ© أ™â€¦أکآ·أ™â€‍أ™إ أکآ© أکآ¨أکآ°أ™â€،أکآ¨ أکآ¹أ™إ أکآ§أکآ± 24أکإ’ أکآ´أ™ث†أ™ئ’أ™ث†أ™â€‍أکآ§أکآھأکآ© أکآ¨أ™â€‍أکآ¬أ™إ أ™ئ’أ™إ أکآ© أ™آپأکآ§أکآ®أکآ±أکآ©.",
+        sizes: [{ ml: 100, price: 480 }]
+    },
+    {
+        id: 13,
+        name: "أکآµأ™â€ أکآ¯أ™ث†أ™â€ڑ أکآ§أ™â€‍أکآ¥أ™â€،أکآ¯أکآ§أکآ، أکآ§أ™â€‍أ™â€¦أکآ®أکآµأکآµ - Customized Scent Box",
+        category: "gifts",
+        categoryNameAr: "أکآ¨أ™ث†أ™ئ’أکآ³أکآ§أکآھ أکآ§أ™â€‍أ™â€،أکآ¯أکآ§أ™إ أکآ§",
+        price: 720,
+        image: "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=600&auto=format&fit=crop",
+        isBestSeller: false,
+        isNew: false,
+        rating: 4.9,
+        reviewsCount: 51,
+        description: "أکآµأ™â€ أکآ¯أ™ث†أ™â€ڑ أکآ®أکآ´أکآ¨أ™إ  أ™آپأکآ§أکآ®أکآ± أ™â€¦أکآ·أکآ±أکآ² أکآ¨أکآ§أ™â€‍أکآ®أ™إ أ™ث†أکآ· أکآ§أ™â€‍أکآ°أ™â€،أکآ¨أ™إ أکآ© أ™إ أکآھأ™إ أکآ­ أ™â€‍أ™ئ’ أکآ§أکآ®أکآھأ™إ أکآ§أکآ± أکآ£أ™إ  أکآ¹أکآ·أکآ±أ™إ أ™â€  أ™ث†أ™ئ’أکآھأکآ§أکآ¨أکآ© أکآ±أکآ³أکآ§أ™â€‍أکآ© أکآ§أ™â€‍أکآ¥أ™â€،أکآ¯أکآ§أکآ، أکآ§أ™â€‍أکآ®أکآ§أکآµأکآ© أکآ¨أ™ئ’ أکآ¨أکآ®أکآ· أ™â€¦أکآ°أ™â€،أکآ¨ أ™إ أکآ¯أ™ث†أ™إ .",
+        contents: "أکآ¹أکآ·أکآ±أ™إ أ™â€  أ™â€¦أ™â€  أکآ§أکآ®أکآھأ™إ أکآ§أکآ±أ™ئ’ (أ™إ أکآ­أکآ¯أکآ¯أکآ§أ™â€  أکآ¨أکآ§أ™â€‍أکآ·أ™â€‍أکآ¨)أکإ’ أکآ¨أکآ®أ™ث†أکآ± أکآ¹أ™ث†أکآ¯ أکآ³أ™إ أ™ث†أ™آپأ™إ  أکآ·أکآ¨أ™إ أکآ¹أ™إ أکإ’ أ™آپأ™ث†أکآ§أکآ­أکآ© أکآ³أ™إ أکآ±أکآ§أ™â€¦أ™إ أ™ئ’ أکآµأکآ؛أ™إ أکآ±أکآ©.",
+        sizes: [{ ml: 100, price: 720 }]
+    }
+];
+
+// ==================== TESTIMONIALS DATA ====================
+const testimonialsDatabase = [
+    {
+        stars: 5,
+        quote: "أکآ¹أکآ·أکآ± أکآ؛أکآ±أکآ§أ™â€¦ أ™â€‍أکآ§ أ™إ أ™â€ڑأکآ§أکآ±أ™â€ أکإ’ أکآ«أکآ¨أکآ§أکآھ أ™â€‍أکآ§ أ™إ أ™â€ڑأ™â€‍ أکآ¹أ™â€  أ™إ أ™ث†أ™â€¦أ™إ أ™â€  أ™ث†أکآ±أکآ§أکآ¦أکآ­أکآ© أکآ؛أ™â€ أ™إ أکآ© أ™ث†أ™â€¦أ™â€‍أ™إ أکآ¦أکآ© أکآ¨أکآ§أ™â€‍أکآ¬أکآ§أکآ°أکآ¨أ™إ أکآ©. أکآ³أکآ±أکآ¹أکآ© أکآ§أ™â€‍أکآھأ™ث†أکآµأ™إ أ™â€‍ أ™ث†أکآ§أ™â€‍أکآھأکآ؛أ™â€‍أ™إ أ™آپ أکآ§أ™â€‍أ™آپأکآ§أکآ®أکآ± أکآھأکآ¬أکآ¹أ™â€‍ أ™â€¦أ™â€ أ™â€، أکآ§أ™â€‍أ™â€،أکآ¯أ™إ أکآ© أکآ§أ™â€‍أ™â€¦أکآ«أکآ§أ™â€‍أ™إ أکآ© أکآ¨أ™ئ’أ™â€‍ أکآ¬أکآ¯أکآ§أکآ±أکآ©!",
+        author: "أکآ¹أکآ¨أکآ¯أکآ§أ™â€‍أکآ±أکآ­أ™â€¦أ™â€  أکآ§أ™â€‍أکآ¹أکآھأ™إ أکآ¨أ™إ ",
+        role: "أکآ¹أ™â€¦أ™إ أ™â€‍ أ™â€¦أکآھأ™â€¦أ™إ أکآ²"
+    },
+    {
+        stars: 5,
+        quote: "أکآ£أکآ¹أکآ¬أکآ¨أکآھأ™â€ أ™إ  أکآ¬أکآ¯أکآ§أ™â€¹ أکآھأ™آپأکآ§أکآµأ™إ أ™â€‍ أ™â€،أ™إ أکآ¨أکآ© أ™ث†أ™â€¦أکآ¬أکآ¯! أکآ¬أ™ث†أکآ¯أکآ© أ™ث†أ™â€ أ™â€ڑأکآ§أکآ، أکآ§أ™â€‍أکآ¹أ™ث†أکآ¯ أ™â€¦أکآ°أ™â€،أ™â€‍ أ™ث†أکآ§أ™â€‍أکآ±أکآ§أکآ¦أکآ­أکآ© أکآھأ™â€ أکآھأکآ´أکآ± أکآ¨أ™ث†أ™â€ڑأکآ§أکآ±أکإ’ أ™ئ’أکآ°أ™â€‍أ™ئ’ أکآ¨أ™ث†أ™ئ’أکآ³ أکآ§أ™â€‍أکآھأکآ؛أ™â€‍أ™إ أ™آپ أ™ث†أکآ§أ™â€‍أ™â€¦أکآ؛أ™â€ أکآ§أکآ·أ™إ أکآ³ أ™إ أکآ¹أکآ·أ™إ  أکآ·أکآ§أکآ¨أکآ¹أکآ§أ™â€¹ أ™â€¦أ™â€‍أ™ئ’أ™إ أکآ§أ™â€¹ أکآ±أکآ§أ™â€ڑأ™إ أکآ§أ™â€¹ أکآ¬أکآ¯أکآ§أ™â€¹.",
+        author: "أکآ®أ™â€‍أ™ث†أکآ¯ أکآ§أ™â€‍أکآ­أکآ±أکآ¨أ™إ ",
+        role: "أ™â€¦أکآµأ™â€¦أ™â€¦أکآ© أکآ£أکآ²أ™إ أکآ§أکآ،"
+    },
+    {
+        stars: 5,
+        quote: "أکآ®أکآ¯أ™â€¦أکآ© أکآ§أ™â€‍أکآ¹أ™â€¦أ™â€‍أکآ§أکآ، أکآ³أکآ±أ™إ أکآ¹أکآ© أ™ث†أکآ±أکآ§أ™â€ڑأ™إ أکآ©أکإ’ أ™ث†أکآ·أ™â€‍أکآ¨أکآھ أکآ¨أ™ث†أ™ئ’أکآ³ أکآ§أ™â€‍أ™â€،أکآ¯أکآ§أ™إ أکآ§ أکآ§أ™â€‍أ™â€¦أکآ®أکآµأکآµ أ™â€¦أکآ¹ أکآ¹أکآ¨أکآ§أکآ±أکآ© أکآ§أ™â€‍أکآ¥أ™â€،أکآ¯أکآ§أکآ،أکإ’ أ™ث†أ™ئ’أکآ§أ™â€ أکآھ أکآ§أ™â€‍أ™ئ’أکآھأکآ§أکآ¨أکآ© أکآ§أ™â€‍أکآ°أ™â€،أکآ¨أ™إ أکآ© أ™إ أکآ¯أ™ث†أ™إ أکآ© أ™ث†أکآ¯أ™â€ڑأ™إ أ™â€ڑأکآ© أکآ¬أکآ¯أکآ§أ™â€¹ أ™ث†أکآ¨أ™إ أکآ¶أکآھ أ™ث†أکآ¬أ™â€،أ™إ  أکآ¨أکآ§أ™â€‍أ™â€،أکآ¯أ™إ أکآ©.",
+        author: "أکآ®أکآ§أ™â€‍أکآ¯ أکآ§أ™â€‍أکآ´أ™â€،أکآ±أ™إ ",
+        role: "أکآ¹أ™â€¦أ™إ أ™â€‍ أکآ¯أکآ§أکآ¦أ™â€¦"
+    }
+];
+
+// ==================== SYSTEM STATE ====================
+const state = {
+    currentView: 'home',
+    cart: [],
+    wishlist: [],
+    activeProduct: null,
+    activeSize: null,
+    activePrice: 0,
+    promoCodeApplied: false,
+    discountPercent: 0,
+    couponCode: '',
+    checkoutPaymentMethod: 'online',
+    ordersHistory: [
+        { id: "SH-9842", date: "10-06-2026", client: "أکآ®أکآ§أ™â€‍أکآ¯ أکآ¨أ™â€  أ™â€¦أکآ­أ™â€¦أکآ¯", location: "أکآ§أ™â€‍أ™آپأ™إ أ™ث†أ™â€¦", amount: 1240, status: "completed" },
+        { id: "SH-9843", date: "09-06-2026", client: "أکآ³أکآ§أکآ±أکآ© أکآ§أ™â€‍أکآ¹أکآ¨أکآ¯أکآ§أ™â€‍أ™â€‍أ™â€،", location: "أکآ§أ™â€‍أ™â€ڑأکآ§أ™â€،أکآ±أکآ©", amount: 390, status: "shipping" },
+        { id: "SH-9844", date: "08-06-2026", client: "أ™آپأ™إ أکآµأ™â€‍ أکآ§أ™â€‍أکآ±أ™ث†أ™إ أ™â€‍أ™إ ", location: "أکآ·أ™â€ أکآ·أکآ§", amount: 680, status: "pending" }
+    ],
+    testimonialIndex: 0
+};
+
+// ==================== APP CONTROLLER CLASS ====================
+class ScentHouseApp {
+    constructor() {
+        this.products = [...productsDatabase];
+    }
+
+    init() {
+        // Render home products
+        this.renderHomeGrids();
+        
+        // Initialize shop logic
+        this.renderShopGrid(this.products);
+        
+        // Initialize header scroll listener for gold glow animation
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('main-header');
+            if (window.scrollY > 50) {
+                header.classList.add('header-active');
+            } else {
+                header.classList.remove('header-active');
+            }
+        });
+
+        // Initialize state indicators
+        this.updateCartUI();
+        this.updateWishlistBadge();
+        
+        // Setup complete
+        
+        console.log("Scent House App Initialized successfully!");
+    }
+
+    // --- VIEW ROUTER ---
+    navigateTo(viewName) {
+        // Toggle view sections visibility
+        const views = document.querySelectorAll('.view-section');
+        views.forEach(v => v.classList.remove('active'));
+
+        const targetView = document.getElementById(`view-${viewName}`);
+        if (targetView) {
+            targetView.classList.add('active');
+            state.currentView = viewName;
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Toggle active menu indicators
+        const navItems = document.querySelectorAll('.nav-links li');
+        navItems.forEach(item => {
+            item.classList.remove('active');
+            // If the view maps directly to home or shop
+            if (viewName === 'home' && item.getAttribute('data-view') === 'home') {
+                item.classList.add('active');
+            } else if (viewName === 'shop' && item.getAttribute('data-view') === 'shop') {
+                item.classList.add('active');
+            } else if (viewName === 'about' && item.getAttribute('data-view') === 'about') {
+                item.classList.add('active');
+            } else if (viewName === 'contact' && item.getAttribute('data-view') === 'contact') {
+                item.classList.add('active');
+            }
+        });
+
+        // Close drawer if open
+        this.toggleCartDrawer(false);
+    }
+
+    navigateToCategory(category) {
+        // Reset filters
+        this.resetAllFilters();
+
+        // Check the category checkbox in shop sidebar
+        const catCheckbox = document.getElementById(`filter-cat-${category}`);
+        if (catCheckbox) {
+            catCheckbox.checked = true;
+        }
+
+        // Update title of shop dynamically
+        const shopTitle = document.getElementById('shop-view-title');
+        const titleط¬ظ†ظٹظ‡ = {
+            'men': 'أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± أکآ§أ™â€‍أکآ±أکآ¬أکآ§أ™â€‍أ™إ أکآ© أکآ§أ™â€‍أ™آپأکآ§أکآ®أکآ±أکآ©',
+            'women': 'أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± أکآ§أ™â€‍أ™â€ أکآ³أکآ§أکآ¦أ™إ أکآ© أکآ§أ™â€‍أکآ³أکآ§أکآ­أکآ±أکآ©',
+            'unisex': 'أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± أکآ§أ™â€‍أ™â€¦أکآ´أکآھأکآ±أ™ئ’أکآ© (أکآ§أ™â€‍أ™إ أ™ث†أ™â€ أ™إ أکآ³أ™ئ’أکآ³)',
+            'gifts': 'أکآ¨أ™ث†أ™ئ’أکآ³أکآ§أکآھ أکآ§أ™â€‍أ™â€،أکآ¯أکآ§أ™إ أکآ§ أ™ث†أکآ§أ™â€‍أ™â€¦أ™â€ أکآ§أکآ³أکآ¨أکآ§أکآھ أکآ§أ™â€‍أ™آپأکآ§أکآ®أکآ±أکآ©'
+        };
+        if (shopTitle && titleط¬ظ†ظٹظ‡[category]) {
+            shopTitle.textContent = titleط¬ظ†ظٹظ‡[category];
+        }
+
+        // Navigate to shop
+        this.navigateTo('shop');
+        
+        // Apply filtration
+        this.filterProducts();
+    }
+
+    // --- HOMEPAGE RENDERERS ---
+    renderHomeGrids() {
+        const bestSellers = this.products.filter(p => p.isBestSeller).slice(0, 4);
+        const newArrivals = this.products.filter(p => p.isNew).slice(0, 4);
+
+        const bestSellersGrid = document.getElementById('home-best-sellers-grid');
+        const newArrivalsGrid = document.getElementById('home-new-arrivals-grid');
+
+        if (bestSellersGrid) {
+            bestSellersGrid.innerHTML = bestSellers.map(p => this.buildProductCardHtml(p)).join('');
+        }
+        if (newArrivalsGrid) {
+            newArrivalsGrid.innerHTML = newArrivals.map(p => this.buildProductCardHtml(p)).join('');
+        }
+    }
+
+    buildProductCardHtml(p) {
+        const isWishlisted = state.wishlist.includes(p.id) ? 'active' : '';
+        const badgeHtml = p.isBestSeller ? `<div class="product-card-badge">أکآ§أ™â€‍أکآ£أ™ئ’أکآ«أکآ± أ™â€¦أکآ¨أ™إ أکآ¹أکآ§أ™â€¹</div>` : (p.isNew ? `<div class="product-card-badge">أکآ¬أکآ¯أ™إ أکآ¯ أکآ¨أکآ§أ™â€‍أکآ¯أکآ§أکآ±</div>` : '');
+        
+        return `
+            <div class="product-card">
+                ${badgeHtml}
+                <div class="product-card-wishlist">
+                    <button class="wishlist-btn-heart ${isWishlisted}" onclick="app.toggleProductWishlist(${p.id}, this)">
+                        <i class="fa-solid fa-heart"></i>
+                    </button>
+                </div>
+                <div class="product-card-image-box">
+                    <img src="${p.image}" alt="${p.name}" class="product-card-img" onerror="this.src='https://placehold.co/400x500/121212/D4AF37?text=Perfume'">
+                    <div class="product-card-actions-overlay">
+                        <button class="btn-quick-view" onclick="app.viewProductDetails(${p.id})">أکآ§أ™ئ’أکآھأکآ´أ™آپ أکآ§أ™â€‍أکآ¹أکآ·أکآ± أ™ث†أکآھأ™آپأکآ§أکآµأ™إ أ™â€‍أ™â€،</button>
+                    </div>
+                </div>
+                <div class="product-card-info">
+                    <span class="product-card-category">${p.categoryNameAr}</span>
+                    <h3 class="product-card-title">${p.name.split(' - ')[0]}</h3>
+                    <p class="product-card-notes">${p.notes ? 'أ™â€¦أ™â€ڑأکآ¯أ™â€¦أکآ© أکآ§أ™â€‍أکآ¹أکآ·أکآ±: ' + p.notes.top : 'أ™â€¦أکآ­أکآھأ™ث†أ™إ أکآ§أکآھ أکآ§أ™â€‍أکآ¨أ™ث†أ™ئ’أکآ³: ' + p.contents}</p>
+                    <div class="product-card-footer">
+                        <span class="product-card-price"><span class="english-num">${p.price}</span><span>أکآ±.أکآ³</span></span>
+                        <div class="product-card-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <span class="english-num">${p.rating}</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        `;
+    }
+
+    // --- TESTIMONIAL SLIDER ---
+    nextTestimonial() {
+        state.testimonialIndex = (state.testimonialIndex + 1) % testimonialsDatabase.length;
+        this.updateTestimonialUI();
+    }
+
+    prevTestimonial() {
+        state.testimonialIndex = (state.testimonialIndex - 1 + testimonialsDatabase.length) % testimonialsDatabase.length;
+        this.updateTestimonialUI();
+    }
+
+    updateTestimonialUI() {
+        const item = testimonialsDatabase[state.testimonialIndex];
+        const quoteEl = document.getElementById('testimonial-text');
+        const authorEl = document.getElementById('testimonial-author');
+        const roleEl = document.getElementById('testimonial-role');
+        const starsEl = document.getElementById('testimonial-stars');
+
+        if (quoteEl) quoteEl.textContent = `"${item.quote}"`;
+        if (authorEl) authorEl.textContent = item.author;
+        if (roleEl) roleEl.textContent = item.role;
+
+        if (starsEl) {
+            starsEl.innerHTML = Array(item.stars).fill('<i class="fa-solid fa-star"></i>').join('');
+        }
+    }
+
+    // --- SHOP FILTERS AND SORTING ---
+    renderShopGrid(productsList) {
+        const shopGrid = document.getElementById('shop-products-grid');
+        const noResults = document.getElementById('shop-no-results');
+
+        if (!shopGrid) return;
+
+        if (productsList.length === 0) {
+            shopGrid.innerHTML = '';
+            noResults.style.display = 'block';
+        } else {
+            noResults.style.display = 'none';
+            shopGrid.innerHTML = productsList.map(p => this.buildProductCardHtml(p)).join('');
+        }
+    }
+
+    updatePriceFilterLabel(val) {
+        const label = document.getElementById('price-range-label');
+        if (label) label.textContent = val;
+        this.filterProducts();
+    }
+
+    filterProducts() {
+        const searchInput = document.getElementById('shop-search-input').value.toLowerCase().trim();
+        const maxPrice = parseFloat(document.getElementById('filter-price-range').value);
+
+        // Checked categories
+        const checkedCategories = Array.from(document.querySelectorAll('input[name="filter-category"]:checked')).map(cb => cb.value);
+        
+        // Checked sizes
+        const checkedSizes = Array.from(document.querySelectorAll('input[name="filter-size"]:checked')).map(cb => parseInt(cb.value));
+
+        let filtered = this.products.filter(p => {
+            // Price match
+            if (p.price > maxPrice) return false;
+
+            // Search query match
+            if (searchInput) {
+                const nameMatch = p.name.toLowerCase().includes(searchInput);
+                const descMatch = p.description.toLowerCase().includes(searchInput);
+                const contentMatch = p.contents && p.contents.toLowerCase().includes(searchInput);
+                const notesMatch = p.notes && (p.notes.top + p.notes.heart + p.notes.base).toLowerCase().includes(searchInput);
+                if (!nameMatch && !descMatch && !contentMatch && !notesMatch) return false;
+            }
+
+            // Category filters match
+            if (checkedCategories.length > 0) {
+                if (!checkedCategories.includes(p.category)) return false;
+            }
+
+            // Size match
+            if (checkedSizes.length > 0 && p.sizes) {
+                const hasMatchingSize = p.sizes.some(sz => checkedSizes.includes(sz.ml));
+                if (!hasMatchingSize) return false;
+            }
+
+            return true;
+        });
+
+        // Store active sorted results
+        this.activeFilteredProducts = filtered;
+        this.sortProducts();
+    }
+
+    sortProducts() {
+        const sortVal = document.getElementById('shop-sort-select').value;
+        let productsToSort = this.activeFilteredProducts || [...this.products];
+
+        if (sortVal === 'newest') {
+            productsToSort.sort((a, b) => b.isNew - a.isNew);
+        } else if (sortVal === 'rating') {
+            productsToSort.sort((a, b) => b.rating - a.rating);
+        } else if (sortVal === 'price-asc') {
+            productsToSort.sort((a, b) => a.price - b.price);
+        } else if (sortVal === 'price-desc') {
+            productsToSort.sort((a, b) => b.price - a.price);
+        } else {
+            // featured/best-sellers
+            productsToSort.sort((a, b) => b.isBestSeller - a.isBestSeller);
+        }
+
+        this.renderShopGrid(productsToSort);
+    }
+
+    resetAllFilters() {
+        // Clear search input
+        const searchInput = document.getElementById('shop-search-input');
+        if (searchInput) searchInput.value = '';
+
+        // Reset price range slider
+        const rangeSlider = document.getElementById('filter-price-range');
+        if (rangeSlider) {
+            rangeSlider.value = 1500;
+            const label = document.getElementById('price-range-label');
+            if (label) label.textContent = '1500';
+        }
+
+        // Uncheck categories & sizes
+        document.querySelectorAll('input[name="filter-category"]').forEach(cb => cb.checked = false);
+        document.querySelectorAll('input[name="filter-size"]').forEach(cb => cb.checked = false);
+
+        // Reset title of shop
+        const shopTitle = document.getElementById('shop-view-title');
+        if (shopTitle) shopTitle.textContent = 'أ™â€¦أکآ¹أکآ±أکآ¶ أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± أکآ§أ™â€‍أ™آپأکآ§أکآ®أکآ±أکآ©';
+
+        // Re-render full catalog
+        this.activeFilteredProducts = null;
+        this.renderShopGrid(this.products);
+    }
+
+    // --- PRODUCT DETAILS CONTROLLER ---
+    viewProductDetails(id) {
+        const p = this.products.find(prod => prod.id === id);
+        if (!p) return;
+
+        state.activeProduct = p;
+        state.activeSize = p.sizes && p.sizes.length > 0 ? p.sizes[0] : { ml: 100, price: p.price };
+        state.activePrice = state.activeSize.price;
+
+        // Reset details elements
+        document.getElementById('product-details-title').textContent = p.name.split(' - ')[0];
+        document.getElementById('product-details-cat-label').textContent = p.categoryNameAr;
+        document.getElementById('product-details-price').textContent = `${state.activePrice} أکآ±.أکآ³`;
+        document.getElementById('product-details-desc').textContent = p.description;
+        document.getElementById('product-details-main-img').src = p.image;
+
+        // Dynamic gallery builder (main + thumb)
+        const thumbsBox = document.getElementById('product-details-thumbs');
+        if (thumbsBox) {
+            // Build gallery items (main image + 2 related aesthetics placeholders for details gallery)
+            thumbsBox.innerHTML = `
+                <div class="gallery-thumb-item active" onclick="app.setDetailsMainImage('${p.image}', this)">
+                    <img src="${p.image}">
+                </div>
+                <div class="gallery-thumb-item" onclick="app.setDetailsMainImage('https://images.unsplash.com/photo-1594035910387-fea47794261f?q=80&w=600&auto=format&fit=crop', this)">
+                    <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?q=80&w=600&auto=format&fit=crop">
+                </div>
+                <div class="gallery-thumb-item" onclick="app.setDetailsMainImage('https://images.unsplash.com/photo-1547887537-6158d64c35b3?q=80&w=600&auto=format&fit=crop', this)">
+                    <img src="https://images.unsplash.com/photo-1547887537-6158d64c35b3?q=80&w=600&auto=format&fit=crop">
+                </div>
+            `;
+        }
+
+        // Draw ratings stars
+        const ratingBox = document.getElementById('product-details-rating-box');
+        if (ratingBox) {
+            ratingBox.innerHTML = Array(Math.floor(p.rating)).fill('<i class="fa-solid fa-star"></i>').join('') + `<span>(${p.reviewsCount} أکآھأ™â€ڑأ™إ أ™إ أ™â€¦)</span>`;
+        }
+
+        // Check for Gift Box customizer activation
+        const giftPanel = document.getElementById('gift-customizer-panel');
+        if (giftPanel) {
+            if (p.category === 'gifts') {
+                giftPanel.style.display = 'block';
+                // Reset custom values
+                document.getElementById('gift-message-input').value = '';
+                document.getElementById('gift-occasion-select').selectedIndex = 0;
+            } else {
+                giftPanel.style.display = 'none';
+            }
+        }
+
+        // Fragrance notes / specifications populate
+        const noteTop = document.getElementById('product-details-note-top');
+        const noteHeart = document.getElementById('product-details-note-heart');
+        const noteBase = document.getElementById('product-details-note-base');
+
+        const titleTop = document.getElementById('product-details-note-title-top');
+        const titleHeart = document.getElementById('product-details-note-title-heart');
+        const titleBase = document.getElementById('product-details-note-title-base');
+
+        if (p.notes) {
+            if (titleTop) titleTop.textContent = "أ™â€¦أ™â€ڑأکآ¯أ™â€¦أکآ© أکآ§أ™â€‍أکآ¹أکآ·أکآ± (Top Notes)";
+            if (titleHeart) titleHeart.textContent = "أ™â€ڑأ™â€‍أکآ¨ أکآ§أ™â€‍أکآ¹أکآ·أکآ± (Heart Notes)";
+            if (titleBase) titleBase.textContent = "أ™â€ڑأکآ§أکآ¹أکآ¯أکآ© أکآ§أ™â€‍أکآ¹أکآ·أکآ± (Base Notes)";
+            noteTop.textContent = p.notes.top;
+            noteHeart.textContent = p.notes.heart;
+            noteBase.textContent = p.notes.base;
+        } else {
+            // It's a gift box - swap notes header text to list contents
+            if (titleTop) titleTop.textContent = "أ™â€¦أکآ­أکآھأ™ث†أ™إ أکآ§أکآھ أکآ§أ™â€‍أکآ¨أ™ث†أ™ئ’أکآ³ (Contents)";
+            if (titleHeart) titleHeart.textContent = "أکآ§أ™â€‍أکآھأکآ؛أ™â€‍أ™إ أ™آپ أ™ث†أکآ§أ™â€‍أکآھأ™â€ڑأکآ¯أ™إ أ™â€¦";
+            if (titleBase) titleBase.textContent = "أ™â€¦أ™â€‍أکآ­أ™â€ڑأکآ§أکآھ أکآ§أ™â€‍أ™â€،أکآ¯أکآ§أ™إ أکآ§";
+            noteTop.textContent = p.contents;
+            noteHeart.textContent = "أ™إ أکآ­أکآھأ™ث†أ™إ  أکآ§أ™â€‍أکآ¨أ™ث†أ™ئ’أکآ³ أکآ¹أ™â€‍أ™â€° أکآ´أکآ±أکآ§أکآ¦أکآ· أ™ث†أکآھأکآ؛أ™â€‍أ™إ أ™آپ أ™â€،أکآ¯أکآ§أ™إ أکآ§ أ™آپأکآ§أکآ®أکآ± أ™â€¦أ™â€  أکآ§أ™â€‍أکآ¯أکآ§أکآ±.";
+            noteBase.textContent = "أ™ئ’أکآ±أکآھ أ™â€¦أ™â€ أکآ§أکآ³أکآ¨أکآ© أ™â€¦أکآ°أ™â€،أکآ¨ أ™ث†أ™â€¦أکآ·أکآ¨أ™ث†أکآ¹ أ™إ أکآ¯أ™ث†أ™إ أکآ§أ™â€¹.";
+        }
+
+        // Populate size options
+        const sizeBox = document.getElementById('product-details-sizes');
+        if (sizeBox && p.sizes) {
+            sizeBox.innerHTML = p.sizes.map((sz, index) => {
+                const activeClass = index === 0 ? 'active' : '';
+                return `<button class="size-option-btn ${activeClass}" onclick="app.setDetailsSize(${sz.ml}, ${sz.price}, this)">${sz.ml} ML</button>`;
+            }).join('');
+        }
+
+        // Reset details quantity
+        document.getElementById('product-details-qty-input').value = '1';
+
+        // Check if details wishlist heart should glow active
+        const wishlistBtn = document.getElementById('product-details-wishlist-btn');
+        if (wishlistBtn) {
+            if (state.wishlist.includes(p.id)) {
+                wishlistBtn.classList.add('active');
+            } else {
+                wishlistBtn.classList.remove('active');
+            }
+        }
+
+        // Render Related Products (same category)
+        const related = this.products.filter(prod => prod.category === p.category && prod.id !== p.id).slice(0, 4);
+        const relatedGrid = document.getElementById('product-details-related-grid');
+        if (relatedGrid) {
+            relatedGrid.innerHTML = related.map(prod => this.buildProductCardHtml(prod)).join('');
+        }
+
+        // Navigate to details view
+        this.navigateTo('product');
+    }
+
+    setDetailsMainImage(src, element) {
+        document.getElementById('product-details-main-img').src = src;
+        
+        // Update active thumb styling
+        document.querySelectorAll('.gallery-thumb-item').forEach(el => el.classList.remove('active'));
+        element.classList.add('active');
+    }
+
+    setDetailsSize(ml, price, element) {
+        state.activeSize = { ml, price };
+        state.activePrice = price;
+        document.getElementById('product-details-price').textContent = `${price} أکآ±.أکآ³`;
+
+        // Update active sizing class
+        document.querySelectorAll('.size-option-btn').forEach(btn => btn.classList.remove('active'));
+        element.classList.add('active');
+    }
+
+    adjustDetailsQty(offset) {
+        const input = document.getElementById('product-details-qty-input');
+        let current = parseInt(input.value) + offset;
+        if (current < 1) current = 1;
+        input.value = current;
+    }
+
+
+
+    // --- CART AND WISHLIST LOGIC ---
+    toggleCartDrawer(show) {
+        const overlay = document.getElementById('cart-drawer-overlay');
+        if (overlay) {
+            if (show) {
+                overlay.style.display = 'block';
+                setTimeout(() => overlay.classList.add('active'), 10);
+            } else {
+                overlay.classList.remove('active');
+                setTimeout(() => overlay.style.display = 'none', 400);
+            }
+        }
+    }
+
+    addActiveProductToCart() {
+        if (!state.activeProduct) return;
+
+        const qty = parseInt(document.getElementById('product-details-qty-input').value);
+        
+        let customOccasion = '';
+        let customMessage = '';
+
+        if (state.activeProduct.category === 'gifts') {
+            const selectOccasion = document.getElementById('gift-occasion-select');
+            customOccasion = selectOccasion.options[selectOccasion.selectedIndex].text;
+            customMessage = document.getElementById('gift-message-input').value.trim();
+        }
+
+        this.addToCart(state.activeProduct, state.activeSize, qty, customOccasion, customMessage);
+    }
+
+    addToCart(product, sizeDetails, qty, occasion = '', message = '') {
+        // Verify duplicate in cart (matching product ID and volume size)
+        const duplicateIndex = state.cart.findIndex(item => item.product.id === product.id && item.size.ml === sizeDetails.ml);
+
+        if (duplicateIndex > -1) {
+            state.cart[duplicateIndex].quantity += qty;
+        } else {
+            state.cart.push({
+                product,
+                size: sizeDetails,
+                quantity: qty,
+                occasion,
+                message
+            });
+        }
+
+        // Sync UI
+        this.updateCartUI();
+        this.toggleCartDrawer(true);
+        this.showToast(`أکآھأ™â€¦ أکآ¥أکآ¶أکآ§أ™آپأکآ© أکآ¹أکآ·أکآ± (${product.name.split(' - ')[0]}) أ™â€‍أکآ³أ™â€‍أکآ© أ™â€¦أکآ´أکآھأکآ±أ™إ أکآ§أکآھأ™ئ’`, "success");
+    }
+
+    removeFromCart(index) {
+        const removedItem = state.cart[index];
+        state.cart.splice(index, 1);
+        this.updateCartUI();
+        this.showToast(`أکآھأ™â€¦ أکآ¥أکآ²أکآ§أ™â€‍أکآ© أکآ§أ™â€‍أکآ¹أکآ·أکآ± أ™â€¦أ™â€  أکآ§أ™â€‍أکآ³أ™â€‍أکآ©`, "error");
+    }
+
+    adjustCartQty(index, offset) {
+        let item = state.cart[index];
+        item.quantity += offset;
+        if (item.quantity < 1) {
+            this.removeFromCart(index);
+        } else {
+            this.updateCartUI();
+        }
+    }
+
+    applyPromoCode() {
+        const codeInput = document.getElementById('cart-promo-input').value.trim().toUpperCase();
+        if (codeInput === 'SCENT10') {
+            state.promoCodeApplied = true;
+            state.discountPercent = 10;
+            state.couponCode = 'SCENT10';
+            this.showToast('أکآھأ™â€¦ أکآھأکآ·أکآ¨أ™إ أ™â€ڑ أ™ئ’أ™ث†أکآ¯ أکآ§أ™â€‍أکآ®أکآµأ™â€¦ (10%) أکآ¨أ™â€ أکآ¬أکآ§أکآ­!', 'success');
+        } else {
+            state.promoCodeApplied = false;
+            state.discountPercent = 0;
+            state.couponCode = '';
+            this.showToast('أ™ئ’أ™ث†أکآ¯ أکآ§أ™â€‍أکآ®أکآµأ™â€¦ أکآ؛أ™إ أکآ± أکآµأکآ§أ™â€‍أکآ­ أکآ£أ™ث† أ™â€¦أ™â€ أکآھأ™â€،أ™إ  أکآ§أ™â€‍أکآµأ™â€‍أکآ§أکآ­أ™إ أکآ©', 'error');
+        }
+        this.updateCartUI();
+    }
+
+    updateCartUI() {
+        const cartList = document.getElementById('cart-drawer-items-list');
+        const badgeCount = document.getElementById('cart-badge-count');
+        const drawerItemsCount = document.getElementById('cart-drawer-items-count');
+        
+        const subtotalValEl = document.getElementById('cart-subtotal-val');
+        const discountRow = document.getElementById('discount-row');
+        const discountValEl = document.getElementById('cart-discount-val');
+        const totalValEl = document.getElementById('cart-total-val');
+
+        if (!cartList) return;
+
+        // Cart items counts
+        let totalItems = state.cart.reduce((acc, item) => acc + item.quantity, 0);
+        badgeCount.textContent = totalItems;
+        drawerItemsCount.textContent = totalItems;
+
+        if (state.cart.length === 0) {
+            cartList.innerHTML = `
+                <div class="cart-empty-message">
+                    <i class="fa-solid fa-basket-shopping"></i>
+                    <p>أکآ³أ™â€‍أکآ© أ™â€¦أکآ´أکآھأکآ±أ™إ أکآ§أکآھأ™ئ’ أ™آپأکآ§أکآ±أکآ؛أکآ© أکآ­أکآ§أ™â€‍أ™إ أکآ§أ™â€¹</p>
+                </div>
+            `;
+            subtotalValEl.textContent = '0.00';
+            discountRow.style.display = 'none';
+            totalValEl.textContent = '0.00';
+            return;
+        }
+
+        // Populate items row
+        cartList.innerHTML = state.cart.map((item, index) => {
+            const sizeLabel = item.product.category === 'gifts' ? 'أکآµأ™â€ أکآ¯أ™ث†أ™â€ڑ أ™â€،أکآ¯أکآ§أ™إ أکآ§ أ™آپأکآ§أکآ®أکآ±' : `${item.size.ml} ML`;
+            const customBadge = item.occasion ? `<div style="font-size:0.75rem; color:var(--primary-gold); margin-top:3px;"><i class="fa-solid fa-gift"></i> أ™â€¦أ™â€ أکآ§أکآ³أکآ¨أکآ©: ${item.occasion}</div>` : '';
+            
+            return `
+                <div class="cart-item-row">
+                    <div class="cart-item-img-box">
+                        <img src="${item.product.image}" alt="${item.product.name}">
+                    </div>
+                    <div class="cart-item-info">
+                        <span class="cart-item-name">${item.product.name.split(' - ')[0]}</span>
+                        <span class="cart-item-meta">${sizeLabel}</span>
+                        ${customBadge}
+                        <div class="cart-item-controls">
+                            <div class="qty-control" style="height: 30px;">
+                                <button class="qty-btn" style="width:25px;" onclick="app.adjustCartQty(${index}, -1)">-</button>
+                                <span class="english-num" style="width:25px; text-align:center; font-size:0.85rem; font-weight:700;">${item.quantity}</span>
+                                <button class="qty-btn" style="width:25px;" onclick="app.adjustCartQty(${index}, 1)">+</button>
+                            </div>
+                            <span class="cart-item-price english-num">${item.size.price * item.quantity}</span>
+                            <button class="cart-item-remove-btn" onclick="app.removeFromCart(${index})">
+                                <i class="fa-regular fa-trash-can"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }).join('');
+
+        // Recalculate billing
+        let subtotal = state.cart.reduce((acc, item) => acc + (item.size.price * item.quantity), 0);
+        let discount = 0;
+
+        if (state.promoCodeApplied) {
+            discount = subtotal * (state.discountPercent / 100);
+            discountRow.style.display = 'flex';
+            discountValEl.textContent = discount.toFixed(2);
+            document.getElementById('discount-percent-label').textContent = state.discountPercent;
+        } else {
+            discountRow.style.display = 'none';
+        }
+
+        let grandTotal = subtotal - discount;
+
+        subtotalValEl.textContent = subtotal.toFixed(2);
+        totalValEl.textContent = grandTotal.toFixed(2);
+    }
+
+    // --- WISHLIST MANAGEMENT ---
+    toggleProductWishlist(id, element) {
+        event.stopPropagation();
+        const index = state.wishlist.indexOf(id);
+        if (index > -1) {
+            state.wishlist.splice(index, 1);
+            if (element) element.classList.remove('active');
+            this.showToast("أکآھأ™â€¦ أکآ¥أکآ²أکآ§أ™â€‍أکآ© أکآ§أ™â€‍أکآ¹أکآ·أکآ± أ™â€¦أ™â€  أ™â€ڑأکآ§أکآ¦أ™â€¦أکآھأ™ئ’ أکآ§أ™â€‍أ™â€¦أ™آپأکآ¶أ™â€‍أکآ©", "error");
+        } else {
+            state.wishlist.push(id);
+            if (element) element.classList.add('active');
+            this.showToast("أکآھأ™â€¦ أکآ¥أکآ¶أکآ§أ™آپأکآ© أکآ§أ™â€‍أکآ¹أکآ·أکآ± أ™â€‍أ™â€ڑأکآ§أکآ¦أ™â€¦أکآھأ™ئ’ أکآ§أ™â€‍أ™â€¦أ™آپأکآ¶أ™â€‍أکآ©", "success");
+        }
+        this.updateWishlistBadge();
+    }
+
+    toggleActiveProductWishlist() {
+        if (!state.activeProduct) return;
+        const id = state.activeProduct.id;
+        const index = state.wishlist.indexOf(id);
+        const wishlistBtn = document.getElementById('product-details-wishlist-btn');
+
+        if (index > -1) {
+            state.wishlist.splice(index, 1);
+            if (wishlistBtn) wishlistBtn.classList.remove('active');
+            this.showToast("أکآھأ™â€¦ أکآ¥أکآ²أکآ§أ™â€‍أکآ© أکآ§أ™â€‍أکآ¹أکآ·أکآ± أ™â€¦أ™â€  أ™â€ڑأکآ§أکآ¦أ™â€¦أکآھأ™ئ’ أکآ§أ™â€‍أ™â€¦أ™آپأکآ¶أ™â€‍أکآ©", "error");
+        } else {
+            state.wishlist.push(id);
+            if (wishlistBtn) wishlistBtn.classList.add('active');
+            this.showToast("أکآھأ™â€¦ أکآ¥أکآ¶أکآ§أ™آپأکآ© أکآ§أ™â€‍أکآ¹أکآ·أکآ± أ™â€‍أ™â€ڑأکآ§أکآ¦أ™â€¦أکآھأ™ئ’ أکآ§أ™â€‍أ™â€¦أ™آپأکآ¶أ™â€‍أکآ©", "success");
+        }
+        this.updateWishlistBadge();
+    }
+
+    updateWishlistBadge() {
+        const badge = document.getElementById('wishlist-badge-count');
+        if (badge) badge.textContent = state.wishlist.length;
+    }
+
+    showWishlistToast() {
+        if (state.wishlist.length === 0) {
+            this.showToast("أ™â€ڑأکآ§أکآ¦أ™â€¦أکآ© أکآ§أ™â€‍أ™â€¦أ™آپأکآ¶أ™â€‍أکآ© أ™آپأکآ§أکآ±أکآ؛أکآ© أکآ­أکآ§أ™â€‍أ™إ أکآ§أ™â€¹", "error");
+        } else {
+            this.showToast(`أ™â€‍أکآ¯أ™إ أ™ئ’ ${state.wishlist.length} أکآ¹أکآ·أ™ث†أکآ± أ™â€¦أ™آپأکآ¶أ™â€‍أکآ© أ™â€¦أکآ³أکآ¬أ™â€‍أکآ© أکآ¨أکآ§أ™â€‍أکآ¯أکآ§أکآ±`, "success");
+        }
+    }
+
+    // --- TOAST NOTIFICATIONS BUILDER ---
+    showToast(message, type = "success") {
+        const container = document.getElementById('toast-messages-container');
+        if (!container) return;
+
+        const toast = document.createElement('div');
+        toast.className = `toast-message ${type}`;
+        
+        const icon = type === 'success' ? 'fa-circle-check' : 'fa-circle-exclamation';
+        toast.innerHTML = `<i class="fa-solid ${icon}"></i> <span>${message}</span>`;
+        
+        container.appendChild(toast);
+
+        // Slide out after 3 seconds
+        setTimeout(() => {
+            toast.style.opacity = '0';
+            toast.style.transform = 'translateY(15px)';
+            setTimeout(() => toast.remove(), 400);
+        }, 3000);
+    }
+
+    // --- CHECKOUT SUBMISSIONS AND BILLING ---
+    proceedToCheckout() {
+        if (state.cart.length === 0) {
+            this.showToast("أکآ³أ™â€‍أکآھأ™ئ’ أ™آپأکآ§أکآ±أکآ؛أکآ©أکإ’ أ™إ أکآ±أکآ¬أ™â€° أکآ¥أکآ¶أکآ§أ™آپأکآ© أکآ¹أکآ·أ™ث†أکآ± أکآ£أ™ث†أ™â€‍أکآ§أ™â€¹", "error");
+            return;
+        }
+        
+        // Hide cart drawer
+        this.toggleCartDrawer(false);
+        
+        // Populate Checkout mini list
+        this.renderCheckoutSummary();
+        
+        // Navigate
+        this.navigateTo('checkout');
+    }
+
+    selectPaymentMethod(method, element) {
+        state.checkoutPaymentMethod = method;
+
+        // Toggle elements classes
+        document.querySelectorAll('.payment-option-btn').forEach(btn => btn.classList.remove('active'));
+        element.classList.add('active');
+
+        // Show/hide card input fields
+        const cardFields = document.getElementById('card-payment-fields');
+        if (cardFields) {
+            if (method === 'online') {
+                cardFields.style.display = 'grid';
+                document.getElementById('pay-card-num').setAttribute('required', 'true');
+            } else {
+                cardFields.style.display = 'none';
+                document.getElementById('pay-card-num').removeAttribute('required');
+            }
+        }
+    }
+
+    renderCheckoutSummary() {
+        const miniList = document.getElementById('checkout-mini-list');
+        const subtotalEl = document.getElementById('checkout-subtotal');
+        const discountRow = document.getElementById('checkout-discount-row');
+        const discountValEl = document.getElementById('checkout-discount');
+        const vatEl = document.getElementById('checkout-vat');
+        const totalEl = document.getElementById('checkout-total');
+
+        if (!miniList) return;
+
+        // Render products
+        miniList.innerHTML = state.cart.map(item => `
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; font-size:0.9rem; color:var(--text-secondary);">
+                <span>${item.product.name.split(' - ')[0]} (${item.size.ml}ml) x ${item.quantity}</span>
+                <span class="english-num" style="font-weight:600;">${item.size.price * item.quantity} أکآ±.أکآ³</span>
+            </div>
+        `).join('');
+
+        // Math Calculations
+        let subtotal = state.cart.reduce((acc, item) => acc + (item.size.price * item.quantity), 0);
+        let discount = 0;
+
+        if (state.promoCodeApplied) {
+            discount = subtotal * (state.discountPercent / 100);
+            discountRow.style.display = 'flex';
+            discountValEl.textContent = discount.toFixed(2);
+        } else {
+            discountRow.style.display = 'none';
+        }
+
+        let taxableAmount = subtotal - discount;
+        let vat = taxableAmount * 0.15; // 15% VAT Saudi
+        let grandTotal = taxableAmount + vat;
+
+        subtotalEl.textContent = subtotal.toFixed(2);
+        vatEl.textContent = vat.toFixed(2);
+        totalEl.textContent = grandTotal.toFixed(2);
+    }
+
+    handlePlaceOrder(event) {
+        event.preventDefault();
+
+        const fullname = document.getElementById('shipping-name').value;
+        const phone = document.getElementById('shipping-phone').value;
+        const city = document.getElementById('shipping-city').value;
+        const address = document.getElementById('shipping-address').value;
+
+        // Create random order receipt details
+        const orderId = `SH-${Math.floor(10000 + Math.random() * 90000)}`;
+        const orderDate = new Date().toLocaleDateString('ar-EG', { year: 'numeric', month: 'numeric', day: 'numeric' });
+        
+        let paymentMethodLabel = 'أ™â€¦أکآ¯أ™â€° / أکآ¨أکآ·أکآ§أ™â€ڑأکآ© أکآ§أکآ¦أکآھأ™â€¦أکآ§أ™â€ أ™إ أکآ©';
+        if (state.checkoutPaymentMethod === 'applepay') paymentMethodLabel = 'Apple Pay';
+        if (state.checkoutPaymentMethod === 'cod') paymentMethodLabel = 'أکآ§أ™â€‍أکآ¯أ™آپأکآ¹ أکآ¹أ™â€ أکآ¯ أکآ§أ™â€‍أکآ§أکآ³أکآھأ™â€‍أکآ§أ™â€¦';
+
+        // Calculate values for invoice
+        let subtotal = state.cart.reduce((acc, item) => acc + (item.size.price * item.quantity), 0);
+        let discount = state.promoCodeApplied ? (subtotal * (state.discountPercent / 100)) : 0;
+        let grandTotal = (subtotal - discount) * 1.15;
+
+        // Record order in system dashboard orders log
+        state.ordersHistory.unshift({
+            id: orderId,
+            date: new Date().toLocaleDateString('en-GB'),
+            client: fullname,
+            location: city,
+            amount: grandTotal.toFixed(0),
+            status: state.checkoutPaymentMethod === 'cod' ? 'pending' : 'completed'
+        });
+
+        // Set Invoice Details View
+        document.getElementById('invoice-num').textContent = `#${orderId}`;
+        document.getElementById('invoice-date').textContent = orderDate;
+        document.getElementById('invoice-client-name').textContent = fullname;
+        document.getElementById('invoice-payment-method').textContent = paymentMethodLabel;
+        document.getElementById('invoice-total-val').textContent = grandTotal.toFixed(2);
+
+        // Render products rows inside invoice table
+        const tableBody = document.getElementById('invoice-items-table');
+        if (tableBody) {
+            tableBody.innerHTML = state.cart.map(item => `
+                <tr>
+                    <td>${item.product.name.split(' - ')[0]}</td>
+                    <td class="english-num">${item.product.category === 'gifts' ? 'أکآµأ™â€ أکآ¯أ™ث†أ™â€ڑ أ™آپأکآ§أکآ®أکآ±' : item.size.ml + 'ml'}</td>
+                    <td class="english-num">${item.quantity}</td>
+                    <td class="english-num">${item.size.price * item.quantity} أکآ±.أکآ³</td>
+                </tr>
+            `).join('');
+        }
+
+        // Clean values
+        state.cart = [];
+        state.promoCodeApplied = false;
+        state.discountPercent = 0;
+        state.couponCode = '';
+        
+        // Reset forms inputs
+        document.getElementById('checkout-main-form').reset();
+        
+        // Sync layout
+        this.updateCartUI();
+
+        // Navigate
+        this.navigateTo('success');
+        this.showToast("أکآھأ™â€¦ أکآ¥أکآ±أکآ³أکآ§أ™â€‍ أکآ·أ™â€‍أکآ¨أ™ئ’ أ™ث†أکآھأکآ³أکآ¬أ™إ أ™â€‍ أکآ§أ™â€‍أ™آپأکآ§أکآھأ™ث†أکآ±أکآ© أکآ¨أ™â€ أکآ¬أکآ§أکآ­!", "success");
+    }
+
+
+
+    subscribeNewsletter() {
+        const emailInput = document.getElementById('newsletter-email');
+        if (emailInput && emailInput.value.trim()) {
+            this.showToast(`أکآھأ™â€¦ أکآ¥أکآ±أکآ³أکآ§أ™â€‍ أکآ§أکآ´أکآھأکآ±أکآ§أ™ئ’أ™ئ’ أ™â€‍أ™â‚¬ (${emailInput.value.trim()}) أکآ¨أ™â€ أکآ¬أکآ§أکآ­!`, "success");
+            emailInput.value = '';
+        } else {
+            this.showToast("أ™إ أکآ±أکآ¬أ™â€° أکآ¥أکآ¯أکآ®أکآ§أ™â€‍ أکآ¨أکآ±أ™إ أکآ¯ أکآ¥أ™â€‍أ™ئ’أکآھأکآ±أ™ث†أ™â€ أ™إ  أکآµأکآ§أ™â€‍أکآ­", "error");
+        }
+    }
+
+    handleContactSubmit(event) {
+        event.preventDefault();
+        
+        const name = document.getElementById('contact-name').value;
+        const email = document.getElementById('contact-email').value;
+        const msg = document.getElementById('contact-msg').value;
+
+        this.showToast(`أکآ´أ™ئ’أکآ±أکآ§أ™â€¹ أ™â€‍أ™ئ’ أ™إ أکآ§ ${name}. أکآھأ™â€¦ أکآ¥أکآ±أکآ³أکآ§أ™â€‍ أکآ±أکآ³أکآ§أ™â€‍أکآھأ™ئ’ أ™ث†أکآ³أ™إ أکآھأ™ث†أکآ§أکآµأ™â€‍ أ™â€¦أکآ¹أ™ئ’ أکآ®أکآ¨أ™إ أکآ± أکآ¹أکآ·أ™ث†أکآ± أ™â€ڑأکآ±أ™إ أکآ¨أکآ§أ™â€¹.`, "success");
+        document.getElementById('contact-form-submit').reset();
+    }
+}
+
+// Instantiate App
+const app = new ScentHouseApp();
+
+// Wait for DOM Content Loaded
+document.addEventListener('DOMContentLoaded', () => {
+    app.init();
+});
+

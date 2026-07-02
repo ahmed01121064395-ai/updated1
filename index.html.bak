@@ -1,0 +1,1074 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أکآ¯أکآ§أکآ± أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± | Scent House - أکآ§أ™â€‍أ™آپأکآ®أکآ§أ™â€¦أکآ© أ™ث†أکآ§أ™â€‍أکآ±أ™â€ڑأ™إ  أ™آپأ™إ  أکآ¹أکآ§أ™â€‍أ™â€¦ أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ±</title>
+    
+    <!-- Meta Descriptions for SEO -->
+    <meta name="description" content="أکآ§أ™ئ’أکآھأکآ´أ™آپ أکآ§أ™â€‍أ™â€¦أکآ¬أ™â€¦أ™ث†أکآ¹أکآ© أکآ§أ™â€‍أ™آپأکآ§أکآ®أکآ±أکآ© أ™â€¦أ™â€  أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± أکآ§أ™â€‍أکآ±أکآ¬أکآ§أ™â€‍أ™إ أکآ© أ™ث†أکآ§أ™â€‍أ™â€ أکآ³أکآ§أکآ¦أ™إ أکآ© أ™ث†أکآ§أ™â€‍أ™â€¦أکآ´أکآھأکآ±أ™ئ’أکآ© أ™ث†أکآ¨أ™ث†أ™ئ’أکآ³أکآ§أکآھ أکآ§أ™â€‍أ™â€،أکآ¯أکآ§أ™إ أکآ§ أکآ§أ™â€‍أکآ±أکآ§أ™â€ڑأ™إ أکآ© أ™آپأ™إ  Scent House. أ™آپأکآ®أکآ§أ™â€¦أکآ© أ™â€‍أکآ§ أکآھأکآ¶أکآ§أ™â€،أ™â€° أ™ث†أکآ«أکآ¨أکآ§أکآھ أ™إ أکآ¯أ™ث†أ™â€¦ أکآ·أ™ث†أ™إ أ™â€‍أکآ§أ™â€¹.">
+    <meta name="keywords" content="أکآ¹أکآ·أ™ث†أکآ± أ™آپأکآ§أکآ®أکآ±أکآ©, أکآ¹أکآ·أ™ث†أکآ± أکآ±أکآ¬أکآ§أ™â€‍أ™إ أکآ©, أکآ¹أکآ·أ™ث†أکآ± أ™â€ أکآ³أکآ§أکآ¦أ™إ أکآ©, أکآ¹أکآ·أ™ث†أکآ± أ™â€¦أکآ´أکآھأکآ±أ™ئ’أکآ©, أکآ¨أ™ث†أ™ئ’أکآ³أکآ§أکآھ أ™â€،أکآ¯أکآ§أ™إ أکآ§, أکآ§أ™â€‍أکآ¹أ™ث†أکآ¯ أکآ§أ™â€‍أ™â€¦أ™â€‍أ™ئ’أ™إ , أکآ¹أکآ·أکآ± أکآ¹أکآ±أکآ¨أ™إ , Scent House">
+    <meta name="author" content="Scent House">
+    
+    <!-- Google Fonts & FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Link to global stylesheets -->
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+
+    <!-- Sticky Glassmorphic Header -->
+    <header id="main-header">
+        <div class="header-container">
+            <!-- Brand Logo and Name -->
+            <div class="logo-container" onclick="app.navigateTo('home')">
+                <img src="./m.jpg" alt="أکآ´أکآ¹أکآ§أکآ± Scent House" class="logo-img" onerror="this.src='https://placehold.co/100x100/121212/D4AF37?text=Scent+House'">
+                <span class="brand-title gold-text">SCENT HOUSE</span>
+            </div>
+
+            <!-- Navigation Links -->
+            <nav>
+                <ul class="nav-links">
+                    <li class="nav-item active" data-view="home"><a onclick="app.navigateTo('home')">أکآ§أ™â€‍أکآ±أکآ¦أ™إ أکآ³أ™إ أکآ©</a></li>
+                    <li class="nav-item" data-view="shop-men"><a onclick="app.navigateToCategory('men')">أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± أکآ§أ™â€‍أکآ±أکآ¬أکآ§أ™â€‍أ™إ أکآ©</a></li>
+                    <li class="nav-item" data-view="shop-women"><a onclick="app.navigateToCategory('women')">أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± أکآ§أ™â€‍أ™â€ أکآ³أکآ§أکآ¦أ™إ أکآ©</a></li>
+                    <li class="nav-item" data-view="shop-unisex"><a onclick="app.navigateToCategory('unisex')">أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± أکآ§أ™â€‍أ™â€¦أکآ´أکآھأکآ±أ™ئ’أکآ©</a></li>
+                    <li class="nav-item" data-view="shop-gifts"><a onclick="app.navigateToCategory('gifts')">أکآ¨أ™ث†أ™ئ’أکآ³أکآ§أکآھ أکآ§أ™â€‍أ™â€،أکآ¯أکآ§أ™إ أکآ§</a></li>
+                    <li class="nav-item" data-view="shop"><a onclick="app.navigateTo('shop')">أکآ§أ™â€‍أ™â€¦أکآھأکآ¬أکآ±</a></li>
+                    <li class="nav-item" data-view="about"><a onclick="app.navigateTo('about')">أ™â€¦أ™â€  أ™â€ أکآ­أ™â€ </a></li>
+                    <li class="nav-item" data-view="contact"><a onclick="app.navigateTo('contact')">أکآھأ™ث†أکآ§أکآµأ™â€‍ أ™â€¦أکآ¹أ™â€ أکآ§</a></li>
+                </ul>
+            </nav>
+
+            <!-- User Quick Actions & Dev/Admin Triggers -->
+            <div class="nav-actions">
+                
+                <!-- Social media icons in header -->
+                <a href="https://www.instagram.com/scent.house9?igsh=MThtbXFzODVuYzNhZg%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="icon-btn" style="color:var(--primary-gold); margin-left: 8px;" title="أکآ¥أ™â€ أکآ³أکآھأکآ؛أکآ±أکآ§أ™â€¦"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@scenthouse06?_r=1&_t=ZS-976Aee7qkxs" target="_blank" rel="noopener noreferrer" class="icon-btn" style="color:var(--primary-gold); margin-left: 8px;" title="أکآھأ™إ أ™ئ’ أکآھأ™ث†أ™ئ’"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="https://www.facebook.com/share/14eGj7rQq88/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="icon-btn" style="color:var(--primary-gold); margin-left: 15px;" title="أ™آپأ™إ أکآ³أکآ¨أ™ث†أ™ئ’"><i class="fa-brands fa-facebook-f"></i></a>
+
+                <!-- Wishlist Toggle -->
+                <button class="icon-btn" onclick="app.showWishlistToast()" title="أکآ§أ™â€‍أ™â€¦أ™آپأکآ¶أ™â€‍أکآ©">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="badge" id="wishlist-badge-count">0</span>
+                </button>
+                
+                <!-- Cart Toggle -->
+                <button class="icon-btn" onclick="app.toggleCartDrawer(true)" title="أکآ³أ™â€‍أکآ© أکآ§أ™â€‍أ™â€¦أکآ´أکآھأکآ±أ™إ أکآ§أکآھ">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="badge" id="cart-badge-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Cart Sliding Drawer (UI Template) -->
+    <div class="cart-drawer-backdrop" id="cart-drawer-overlay" onclick="app.toggleCartDrawer(false)">
+        <div class="cart-drawer" onclick="event.stopPropagation()">
+            <div class="cart-drawer-header">
+                <h3>أکآ³أ™â€‍أکآ© أکآ§أ™â€‍أ™â€¦أکآ´أکآھأکآ±أ™إ أکآ§أکآھ (<span class="english-num" id="cart-drawer-items-count">0</span>)</h3>
+                <button class="close-drawer-btn" onclick="app.toggleCartDrawer(false)">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            
+            <!-- Drawer Body containing Cart Items -->
+            <div class="cart-drawer-body" id="cart-drawer-items-list">
+                <!-- Loaded dynamically via app.js -->
+            </div>
+            
+            <!-- Drawer Footer Summary -->
+            <div class="cart-drawer-footer">
+                <!-- Promo Code -->
+                <div class="coupon-box-drawer">
+                    <input type="text" placeholder="أ™ئ’أ™ث†أکآ¯ أکآ§أ™â€‍أکآ®أکآµأ™â€¦ (SCENT10)" id="cart-promo-input" class="premium-input">
+                    <button class="btn-apply-coupon" onclick="app.applyPromoCode()">أکآھأکآ·أکآ¨أ™إ أ™â€ڑ</button>
+                </div>
+                
+                <div class="cart-summary-line">
+                    <span>أکآ§أ™â€‍أ™â€¦أکآ¬أ™â€¦أ™ث†أکآ¹ أکآ§أ™â€‍أ™آپأکآ±أکآ¹أ™إ :</span>
+                    <span><span class="english-num" id="cart-subtotal-val">0.00</span> أکآ±.أکآ³</span>
+                </div>
+                <div class="cart-summary-line" id="discount-row" style="display:none; color:#2ecc71;">
+                    <span>أکآ§أ™â€‍أکآ®أکآµأ™â€¦ (<span id="discount-percent-label">10</span>%):</span>
+                    <span>-<span class="english-num" id="cart-discount-val">0.00</span> أکآ±.أکآ³</span>
+                </div>
+                <div class="cart-summary-total">
+                    <span>أکآ§أ™â€‍أکآ¥أکآ¬أ™â€¦أکآ§أ™â€‍أ™إ  أکآ§أ™â€‍أ™ئ’أ™â€‍أ™إ :</span>
+                    <span class="gold-text"><span class="english-num" id="cart-total-val">0.00</span> أکآ±.أکآ³</span>
+                </div>
+                
+                <div class="cart-drawer-actions">
+                    <button class="btn-premium btn-drawer-full" onclick="app.proceedToCheckout()">
+                        أکآ¥أکآھأ™â€¦أکآ§أ™â€¦ أکآ§أ™â€‍أکآ·أ™â€‍أکآ¨ <i class="fa-solid fa-arrow-left" style="margin-right: 5px;"></i>
+                    </button>
+                    <button class="btn-outline-gold btn-drawer-full" onclick="app.toggleCartDrawer(false)">
+                        أ™â€¦أ™ث†أکآ§أکآµأ™â€‍أکآ© أکآ§أ™â€‍أکآھأکآ³أ™ث†أ™â€ڑ
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Dynamic Application Container -->
+    <main class="main-content" id="main-app">
+
+        <!-- ==================== VIEW: HOMEPAGE ==================== -->
+        <section class="view-section active" id="view-home">
+            <!-- Premium Fullscreen Hero Banner -->
+            <div class="hero-section" style="background-image: url('./background.jpg');">
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <h1 class="hero-title gold-text">أکآ¹أکآ·أکآ±أ™إ’ أ™إ أ™â€‍أ™إ أ™â€ڑأ™آڈ أکآ¨أ™آپأکآ®أکآ§أ™â€¦أکآھأ™آگأ™ئ’</h1>
+                    <p class="hero-slogan">أکآ§أ™ئ’أکآھأکآ´أ™آپ أکآ£أکآ±أ™â€ڑأ™â€° أکآ²أکآ¬أکآ§أکآ¬أکآ§أکآھ أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± أکآ§أ™â€‍أ™â€ أکآ§أکآ¯أکآ±أکآ© أ™ث†أکآ§أ™â€‍أکآ±أ™ث†أکآ§أکآ¦أکآ­ أکآ§أ™â€‍أکآ³أکآ§أکآ­أکآ±أکآ© أکآ§أ™â€‍أ™â€¦أکآµأ™â€¦أ™â€¦أکآ© أکآ®أکآµأ™إ أکآµأکآ§أ™â€¹ أ™â€‍أکآ°أ™ث†أ™â€ڑأ™ئ’ أکآ§أ™â€‍أکآ±أ™آپأ™إ أکآ¹</p>
+                    <div class="hero-buttons">
+                        <button class="btn-premium" onclick="app.navigateTo('shop')">أکآھأکآ³أ™ث†أ™â€ڑ أکآ§أ™â€‍أکآ¢أ™â€ </button>
+                        <button class="btn-outline-gold" onclick="app.navigateToCategory('gifts')">أکآ§أ™ئ’أکآھأکآ´أ™آپ أکآ§أ™â€‍أ™â€¦أکآ¬أ™â€¦أ™ث†أکآ¹أکآ©</button>
+                    </div>
+                </div>
+                
+                <!-- Bottom Feature Bar -->
+                <div class="hero-features-bar">
+                    <div class="hero-features-container">
+                        <div class="feature-item">
+                            <i class="fa-solid fa-gem"></i>
+                            <span>أ™â€¦أ™ئ’أ™ث†أ™â€ أکآ§أکآھ أکآ·أکآ¨أ™إ أکآ¹أ™إ أکآ© أ™â€ أکآ§أکآ¯أکآ±أکآ© أ™ث†أ™â€¦أکآ®أکآھأکآ§أکآ±أکآ©</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fa-solid fa-crown"></i>
+                            <span>أ™آپأکآ®أکآ§أ™â€¦أکآ© أ™ث†أکآ±أ™ث†أکآ§أکآ¦أکآ­ أ™â€‍أکآ§ أکآھأکآ¶أکآ§أ™â€،أ™â€°</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fa-solid fa-hourglass-half"></i>
+                            <span>أکآ«أکآ¨أکآ§أکآھ أ™ث†أکآھأکآ£أکآ«أ™إ أکآ± أکآ¹أکآ§أ™â€‍أ™إ  أ™إ أکآ¯أ™ث†أ™â€¦ أکآ·أ™ث†أ™إ أ™â€‍أکآ§أ™â€¹</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fa-solid fa-truck-fast"></i>
+                            <span>أکآ´أکآ­أ™â€  أ™ث†أکآھأ™ث†أکآµأ™إ أ™â€‍ أ™آپأکآ§أکآ®أکآ± أ™ث†أکآ³أکآ±أ™إ أکآ¹</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Featured Categories Section -->
+            <div class="section-wrapper">
+                <div class="section-header">
+                    <h2>أکآ§أ™â€‍أ™آپأکآ¦أکآ§أکآھ أکآ§أ™â€‍أ™آپأکآ§أکآ®أکآ±أکآ©</h2>
+                    <p>أکآھأکآ³أ™ث†أ™â€ڑ أکآ­أکآ³أکآ¨ أکآھأکآµأکآ§أ™â€¦أ™إ أ™â€¦ أکآ§أ™â€‍أ™â€¦أکآ¬أ™â€¦أ™ث†أکآ¹أکآ§أکآھ أکآ§أ™â€‍أکآ¹أکآ·أکآ±أ™إ أکآ© أکآ§أ™â€‍أ™â€¦أ™â€‍أکآ§أکآ¦أ™â€¦أکآ© أ™â€‍أکآ°أ™ث†أ™â€ڑأ™ئ’</p>
+                </div>
+                <div class="categories-grid">
+                    <!-- Category Men -->
+                    <div class="category-card" onclick="app.navigateToCategory('men')">
+                        <div class="category-card-bg" style="background-image: url('https://images.unsplash.com/photo-1615655404745-a10c24db2ac1?q=80&w=600&auto=format&fit=crop');"></div>
+                        <div class="category-card-overlay">
+                            <h3 class="category-card-title">أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± أکآ§أ™â€‍أکآ±أکآ¬أکآ§أ™â€‍أ™إ أکآ©</h3>
+                            <p class="category-card-desc">أ™â€ڑأ™ث†أکآ©أکإ’ أکآ«أ™â€ڑأکآ© أ™ث†أکآ¬أکآ§أکآ°أکآ¨أ™إ أکآ© أکآ¹أکآ·أکآ±أ™إ أکآ© أ™ئ’أ™â€‍أکآ§أکآ³أ™إ أ™ئ’أ™إ أکآ©</p>
+                            <span class="category-card-link">أکآھأکآ³أ™ث†أ™â€ڑ أکآ§أ™â€‍أکآ¢أ™â€  <i class="fa-solid fa-chevron-left"></i></span>
+                        </div>
+                    </div>
+                    <!-- Category Women -->
+                    <div class="category-card" onclick="app.navigateToCategory('women')">
+                        <div class="category-card-bg" style="background-image: url('./photo_2026-06-10_19-34-55.jpg');"></div>
+                        <div class="category-card-overlay">
+                            <h3 class="category-card-title">أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± أکآ§أ™â€‍أ™â€ أکآ³أکآ§أکآ¦أ™إ أکآ©</h3>
+                            <p class="category-card-desc">أکآ³أکآ­أکآ±أکإ’ أ™â€ أکآ¹أ™ث†أ™â€¦أکآ© أ™ث†أکآ±أ™â€ڑأکآ© أ™آپأ™إ  أ™ئ’أ™â€‍ أکآ§أ™â€‍أکآھأ™آپأکآ§أکآµأ™إ أ™â€‍</p>
+                            <span class="category-card-link">أکآھأکآ³أ™ث†أ™â€ڑ أکآ§أ™â€‍أکآ¢أ™â€  <i class="fa-solid fa-chevron-left"></i></span>
+                        </div>
+                    </div>
+                    <!-- Category Shared -->
+                    <div class="category-card" onclick="app.navigateToCategory('unisex')">
+                        <div class="category-card-bg" style="background-image: url('https://images.unsplash.com/photo-1594035910387-fea47794261f?q=80&w=600&auto=format&fit=crop');"></div>
+                        <div class="category-card-overlay">
+                            <h3 class="category-card-title">أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± أکآ§أ™â€‍أ™â€¦أکآ´أکآھأکآ±أ™ئ’أکآ©</h3>
+                            <p class="category-card-desc">أ™â€¦أکآ²أ™إ أکآ¬ أ™â€¦أکآھأ™â€ أکآ§أکآ؛أ™â€¦ أ™إ أ™â€ أکآ§أکآ³أکآ¨ أ™ئ’أکآ§أ™آپأکآ© أکآ§أ™â€‍أ™â€¦أ™â€ أکآ§أکآ³أکآ¨أکآ§أکآھ أ™ث†أکآ§أ™â€‍أکآ£أکآ°أ™ث†أکآ§أ™â€ڑ</p>
+                            <span class="category-card-link">أکآھأکآ³أ™ث†أ™â€ڑ أکآ§أ™â€‍أکآ¢أ™â€  <i class="fa-solid fa-chevron-left"></i></span>
+                        </div>
+                    </div>
+                    <!-- Category Gifts -->
+                    <div class="category-card" onclick="app.navigateToCategory('gifts')">
+                        <div class="category-card-bg" style="background-image: url('https://images.unsplash.com/photo-1549465220-1a8b9238cd48?q=80&w=600&auto=format&fit=crop');"></div>
+                        <div class="category-card-overlay">
+                            <h3 class="category-card-title">أکآ¨أ™ث†أ™ئ’أکآ³أکآ§أکآھ أکآ§أ™â€‍أ™â€،أکآ¯أکآ§أ™إ أکآ§</h3>
+                            <p class="category-card-desc">أکآھأکآ؛أ™â€‍أ™إ أ™آپ أ™آپأکآ§أکآ®أکآ± أ™ث†أکآ¨أ™ث†أ™ئ’أکآ³أکآ§أکآھ أ™â€¦أ™â€ أکآ§أکآ³أکآ¨أکآ§أکآھ أ™â€¦أکآ®أکآµأکآµأکآ© أ™â€‍أکآ£أکآ­أکآ¨أکآ§أکآ¦أ™ئ’</p>
+                            <span class="category-card-link">أکآ§أ™ئ’أکآھأکآ´أ™آپ أکآ§أ™â€‍أکآھأکآ؛أ™â€‍أ™إ أ™آپ <i class="fa-solid fa-chevron-left"></i></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Best Sellers Grid -->
+            <div class="section-wrapper">
+                <div class="section-header">
+                    <h2>أکآ§أ™â€‍أکآ£أ™ئ’أکآ«أکآ± أ™â€¦أکآ¨أ™إ أکآ¹أکآ§أ™â€¹</h2>
+                    <p>أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± أکآ§أ™â€‍أکآ£أ™ئ’أکآ«أکآ± أکآھأ™آپأکآ¶أ™إ أ™â€‍أکآ§أ™â€¹ أ™ث†أکآ·أ™â€‍أکآ¨أکآ§أ™â€¹ أ™â€¦أ™â€  أ™â€ڑأکآ¨أ™â€‍ أ™â€¦أکآھأکآ°أ™ث†أ™â€ڑأ™إ  أکآ§أ™â€‍أ™آپأکآ®أکآ§أ™â€¦أکآ©</p>
+                </div>
+                <div class="product-grid" id="home-best-sellers-grid">
+                    <!-- Dynamic rendering from app.js -->
+                </div>
+            </div>
+
+                    <!-- ==================== SPECIAL OFFERS SECTION ==================== -->
+            <div class="section-wrapper" id="special-offers" style="background: linear-gradient(135deg, #0a0a0a 0%, #1a1400 50%, #0a0a0a 100%); padding: 70px 0; margin: 0; max-width: 100%;">
+                <div style="max-width: 1200px; margin: 0 auto; padding: 0 20px;">
+                    <div class="section-header" style="margin-bottom: 50px;">
+                        <h2 class="gold-text" style="font-size: 2.4rem;">ًں”¥ ط¹ط±ظˆط¶ ط³ظ†طھ ظ‡ط§ظˆط³ ظ„ظپطھط±ط© ظ…ط­ط¯ظˆط¯ط© ًں”¥</h2>
+                        <p style="color: #ccc;">ط§ط؛طھظ†ظ… ط§ظ„ظپط±طµط© ظ‚ط¨ظ„ ظ†ظپط§ط¯ ط§ظ„ظƒظ…ظٹط© â€” ط¹ط±ظˆط¶ ط­طµط±ظٹط© ظ„ط§ طھط¹ظˆط¶</p>
+                    </div>
+
+                    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px;">
+
+                        <!-- Offer 1 -->
+                        <div style="background: linear-gradient(145deg, #1a1a1a, #111); border: 1px solid #3a2e00; border-radius: 16px; padding: 36px 28px; text-align: center; position: relative; transition: transform 0.3s, box-shadow 0.3s;" onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 20px 50px rgba(212,175,55,0.2)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none';">
+                            <div style="position: absolute; top: -14px; left: 50%; transform: translateX(-50%); background: #D4AF37; color: #000; padding: 4px 20px; border-radius: 20px; font-size: 0.85rem; font-weight: 700; white-space: nowrap;">ظˆظپط± 200 ط¬ظ†ظٹظ‡!</div>
+                            <div style="font-size: 2.5rem; margin-bottom: 12px;">ًںژپ</div>
+                            <h3 class="gold-text" style="font-size: 1.6rem; font-weight: 800; margin-bottom: 20px;">ط§ظ„ط¹ط±ط¶ ط§ظ„ط£ظˆظ„</h3>
+                            <div style="background: rgba(212,175,55,0.08); border-radius: 10px; padding: 20px; margin-bottom: 24px; text-align: right;">
+                                <p style="color: #eee; margin-bottom: 10px; font-size: 1.05rem;">âœ… 2 أ— 50 ظ…ظ„</p>
+                                <p style="color: #eee; margin-bottom: 10px; font-size: 1.05rem;">ًںژپ + ط¨ظˆظƒط³ ط§ظ„طھط³طھط±ط§طھ ظ‡ط¯ظٹط©</p>
+                            </div>
+                            <div style="margin-bottom: 24px;">
+                                <span style="color: #888; text-decoration: line-through; font-size: 1.1rem;">1100 ط¬ظ†ظٹظ‡</span>
+                                <div class="gold-text" style="font-size: 2.4rem; font-weight: 900; line-height: 1.2;">900 ط¬ظ†ظٹظ‡</div>
+                            </div>
+                            <a href="https://wa.me/201095363169?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B7%D9%84%D8%A8%20-%20%D8%A7%D9%84%D8%B9%D8%B1%D8%B6%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%3A%202%20%D8%AE%2050%20%D9%85%D9%84%20%2B%20%D8%A8%D9%88%D9%83%D8%B3%20%D8%AA%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%20%D9%87%D8%AF%D9%8A%D8%A9%20%D8%A8%D8%B3%D8%B9%D8%B1%20900%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" style="display: block; background: #D4AF37; color: #000; padding: 14px 20px; border-radius: 8px; font-weight: 800; font-size: 1.05rem; text-decoration: none; transition: background 0.3s;" onmouseover="this.style.background='#c49b2a';" onmouseout="this.style.background='#D4AF37';">ط§ط·ظ„ط¨ ط§ظ„ط¢ظ† ط¹ط¨ط± ط§ظ„ظˆط§طھط³ط§ط¨ ًں“‍</a>
+                        </div>
+
+                        <!-- Offer 2 (Summer - Featured) -->
+                        <div style="background: linear-gradient(145deg, #1f1800, #150f00); border: 2px solid #D4AF37; border-radius: 16px; padding: 36px 28px; text-align: center; position: relative; transform: scale(1.04); transition: transform 0.3s, box-shadow 0.3s;" onmouseover="this.style.transform='scale(1.04) translateY(-8px)'; this.style.boxShadow='0 24px 60px rgba(212,175,55,0.35)';" onmouseout="this.style.transform='scale(1.04) translateY(0)'; this.style.boxShadow='none';">
+                            <div style="position: absolute; top: -14px; left: 50%; transform: translateX(-50%); background: #D4AF37; color: #000; padding: 4px 20px; border-radius: 20px; font-size: 0.85rem; font-weight: 700; white-space: nowrap;">â­گ ط§ظ„ط£ظƒط«ط± ط·ظ„ط¨ط§ظ‹</div>
+                            <div style="font-size: 2.5rem; margin-bottom: 12px;">âک€ï¸ڈ</div>
+                            <h3 class="gold-text" style="font-size: 1.6rem; font-weight: 800; margin-bottom: 20px;">ط¹ط±ط¶ ط§ظ„طµظٹظپ</h3>
+                            <div style="background: rgba(212,175,55,0.1); border-radius: 10px; padding: 20px; margin-bottom: 24px; text-align: right;">
+                                <p style="color: #eee; margin-bottom: 10px; font-size: 1.05rem;">âœ… ط¨ظˆظƒط³ 30 ظ…ظ„</p>
+                                <p style="color: #eee; margin-bottom: 10px; font-size: 1.05rem;">ًںژپ + ط¨ظˆظƒط³ ط§ظ„طھط³طھط±ط§طھ ظ‡ط¯ظٹط©</p>
+                            </div>
+                            <div style="margin-bottom: 24px;">
+                                <span style="color: #888; text-decoration: line-through; font-size: 1.1rem;">950 ط¬ظ†ظٹظ‡</span>
+                                <div class="gold-text" style="font-size: 2.4rem; font-weight: 900; line-height: 1.2;">800 ط¬ظ†ظٹظ‡</div>
+                            </div>
+                            <a href="https://wa.me/201095363169?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B7%D9%84%D8%A8%20-%20%D8%B9%D8%B1%D8%B6%20%D8%A7%D9%84%D8%B5%D9%8A%D9%81%3A%20%D8%A8%D9%88%D9%83%D8%B3%2030%20%D9%85%D9%84%20%2B%20%D8%A8%D9%88%D9%83%D8%B3%20%D8%AA%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%20%D9%87%D8%AF%D9%8A%D8%A9%20%D8%A8%D8%B3%D8%B9%D8%B1%20800%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" style="display: block; background: #D4AF37; color: #000; padding: 14px 20px; border-radius: 8px; font-weight: 800; font-size: 1.05rem; text-decoration: none; transition: background 0.3s;" onmouseover="this.style.background='#c49b2a';" onmouseout="this.style.background='#D4AF37';">ط§ط·ظ„ط¨ ط§ظ„ط¢ظ† ط¹ط¨ط± ط§ظ„ظˆط§طھط³ط§ط¨ ًں“‍</a>
+                        </div>
+
+                        <!-- Offer 3 (Mighty) -->
+                        <div style="background: linear-gradient(145deg, #1a1a1a, #111); border: 1px solid #3a2e00; border-radius: 16px; padding: 36px 28px; text-align: center; position: relative; transition: transform 0.3s, box-shadow 0.3s;" onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 20px 50px rgba(212,175,55,0.2)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none';">
+                            <div style="position: absolute; top: -14px; left: 50%; transform: translateX(-50%); background: #c0392b; color: #fff; padding: 4px 20px; border-radius: 20px; font-size: 0.85rem; font-weight: 700; white-space: nowrap;">ًں”¥ ط£ظپط¶ظ„ ظ‚ظٹظ…ط© â€” ظˆظپط± 300 ط¬ظ†ظٹظ‡</div>
+                            <div style="font-size: 2.5rem; margin-bottom: 12px;">ًں‘‘</div>
+                            <h3 class="gold-text" style="font-size: 1.6rem; font-weight: 800; margin-bottom: 20px;">ط¹ط±ط¶ ط³ظ†طھ ظ‡ط§ظˆط³ ط§ظ„ط¬ط¨ط§ط±</h3>
+                            <div style="background: rgba(212,175,55,0.08); border-radius: 10px; padding: 20px; margin-bottom: 24px; text-align: right;">
+                                <p style="color: #eee; margin-bottom: 10px; font-size: 1.05rem;">âœ… 4 أ— 50 ظ…ظ„</p>
+                                <p style="color: #eee; margin-bottom: 10px; font-size: 1.05rem;">ًںژپ + ط¨ظˆظƒط³ ط§ظ„طھط³طھط±ط§طھ ظ‡ط¯ظٹط©</p>
+                            </div>
+                            <div style="margin-bottom: 24px;">
+                                <span style="color: #888; text-decoration: line-through; font-size: 1.1rem;">1600 ط¬ظ†ظٹظ‡</span>
+                                <div class="gold-text" style="font-size: 2.4rem; font-weight: 900; line-height: 1.2;">1300 ط¬ظ†ظٹظ‡</div>
+                            </div>
+                            <a href="https://wa.me/201095363169?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B7%D9%84%D8%A8%20-%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D9%86%D8%AA%20%D9%87%D8%A7%D9%88%D8%B3%20%D8%A7%D9%84%D8%AC%D8%A8%D8%A7%D8%B1%3A%204%20%D8%AE%2050%20%D9%85%D9%84%20%2B%20%D8%A8%D9%88%D9%83%D8%B3%20%D8%AA%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%20%D9%87%D8%AF%D9%8A%D8%A9%20%D8%A8%D8%B3%D8%B9%D8%B1%201300%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" style="display: block; background: #D4AF37; color: #000; padding: 14px 20px; border-radius: 8px; font-weight: 800; font-size: 1.05rem; text-decoration: none; transition: background 0.3s;" onmouseover="this.style.background='#c49b2a';" onmouseout="this.style.background='#D4AF37';">ط§ط·ظ„ط¨ ط§ظ„ط¢ظ† ط¹ط¨ط± ط§ظ„ظˆط§طھط³ط§ط¨ ًں“‍</a>
+                        </div>
+
+                    </div>
+
+                    <!-- Shipping & Urgency Bar -->
+                    <div style="margin-top: 48px; background: rgba(212,175,55,0.08); border: 1px solid rgba(212,175,55,0.3); border-radius: 12px; padding: 24px 32px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;">
+                        <div style="display: flex; align-items: center; gap: 12px; color: #ddd; font-size: 1rem;">
+                            <span style="font-size: 1.6rem;">ًں“¦</span>
+                            <span>ط´ط­ظ† ظ„ط¬ظ…ظٹط¹ ط§ظ„ظ…ط­ط§ظپط¸ط§طھ</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 12px; color: #ddd; font-size: 1rem;">
+                            <span style="font-size: 1.6rem;">âڈ³</span>
+                            <span>ط§ظ„ظƒظ…ظٹط© ظ…ط­ط¯ظˆط¯ط© ظˆط§ظ„ط¹ط±ظˆط¶ ط³ط§ط±ظٹط© ظ„ظپطھط±ط© ظ…ط­ط¯ظˆط¯ط©</span>
+                        </div>
+                        <a href="https://wa.me/201095363169" target="_blank" style="display: flex; align-items: center; gap: 10px; background: #25d366; color: #fff; padding: 12px 24px; border-radius: 8px; font-weight: 700; font-size: 1rem; text-decoration: none;">
+                            <span style="font-size: 1.3rem;">ًں“‍</span> ظ„ظ„ط·ظ„ط¨: 01095363169
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+            <!-- ==================== END SPECIAL OFFERS ==================== -->
+
+    <!-- Short Story/About Scent House Panel -->
+            <div class="about-panel">
+                <div class="about-panel-container">
+                    <div class="about-panel-img-box">
+                        <img src="./photo_2026-06-10_19-34-55.jpg" alt="أ™â€ڑأکآµأکآ© Scent House" class="about-panel-img">
+                    </div>
+                    <div class="about-panel-text">
+                        <span class="gold-text">أ™â€ڑأکآµأکآ© أکآ§أ™â€‍أکآ¯أکآ§أکآ± أ™ث†أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± أکآ§أ™â€‍أ™آپأکآ§أکآ®أکآ±أکآ©</span>
+                        <h3 class="gold-text">أکآ¹أکآ·أ™ث†أکآ± أکآھأ™آڈأ™ئ’أکآھأکآ¨ أکآ¨أکآ¹أکآ¨أ™â€ڑ أکآ§أ™â€‍أکآھأکآ§أکآ±أ™إ أکآ® أ™ث†أکآھأ™â€ أکآ¨أکآ¶ أکآ¨أکآ§أ™â€‍أکآ­أکآ§أکآ¶أکآ±</h3>
+                        <p>أکآھأکآ£أکآ³أکآ³ Scent House أ™â€‍أ™إ أ™ئ’أ™ث†أ™â€  أکآµأکآ±أکآ­أکآ§أ™â€¹ أ™â€‍أ™â€‍أ™آپأکآ®أکآ§أ™â€¦أکآ© أ™ث†أکآ§أ™â€‍أکآھأ™â€¦أ™إ أکآ²أکإ’ أکآ­أ™إ أکآ« أ™â€ أکآ¬أ™â€¦أکآ¹ أکآ¨أ™إ أ™â€  أکآ¹أکآ¨أ™â€ڑ أکآ§أ™â€‍أکآ´أکآ±أ™â€ڑ أکآ§أ™â€‍أکآ£أکآµأ™إ أ™â€‍ أ™ث†أ™â€ أ™آپأکآ­أکآ§أکآھ أکآ§أ™â€‍أکآ؛أکآ±أکآ¨ أکآ§أ™â€‍أکآ¹أکآµأکآ±أ™إ أکآ©. أ™ئ’أ™â€‍ أکآ¹أکآ·أکآ± أ™â€‍أکآ¯أ™إ أ™â€ أکآ§ أ™إ أکآ­أ™ئ’أ™إ  أ™â€ڑأکآµأکآ© أ™آپأکآ®أکآ± أ™ث†أکآ§أکآ¹أکآھأکآ²أکآ§أکآ²أکإ’ أ™â€ أکآ®أکآھأکآ§أکآ± أ™â€¦أ™ئ’أ™ث†أ™â€ أکآ§أکآھأ™â€ أکآ§ أکآ¨أکآ¹أ™â€ أکآ§أ™إ أکآ© أ™آپأکآ§أکآ¦أ™â€ڑأکآ© أ™â€¦أ™â€  أکآ£أ™â€ أکآ¯أکآ± أکآ­أ™â€ڑأ™ث†أ™â€‍ أکآ§أ™â€‍أکآ£أکآ²أ™â€،أکآ§أکآ± أ™ث†أکآ§أ™â€‍أکآ؛أکآ§أکآ¨أکآ§أکآھ أ™â€‍أ™â€ أ™â€¦أ™â€ أکآ­أ™ئ’ أکآ²أکآ¬أکآ§أکآ¬أکآ© أکآ¹أکآ·أکآ±أ™إ أکآ© أکآھأکآ¯أ™ث†أ™â€¦ أ™ث†أکآھأکآ¬أکآ°أکآ¨ أکآ§أ™â€‍أکآ­أ™ث†أکآ§أکآ³ أ™ث†أکآھأ™â€ أکآ§أکآ³أکآ¨ أ™ئ’أکآ¨أکآ±أ™إ أکآ§أکآ¦أ™ئ’.</p>
+                        <button class="btn-premium" onclick="app.navigateTo('about')">أکآ§أ™â€ڑأکآ±أکآ£ أکآ§أ™â€‍أ™â€¦أکآ²أ™إ أکآ¯ أکآ¹أ™â€ أکآ§</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- New Arrivals Grid -->
+            <div class="section-wrapper">
+                <div class="section-header">
+                    <h2>أکآ£أکآ­أکآ¯أکآ« أکآ§أ™â€‍أکآ¥أکآµأکآ¯أکآ§أکآ±أکآ§أکآھ</h2>
+                    <p>أکآ±أ™ث†أکآ§أکآ¦أکآ­ أکآ¬أکآ¯أ™إ أکآ¯أکآ© أکآھأ™â€ أکآ¶أ™â€¦ أ™â€‍أکآ£أکآ³أکآ·أ™ث†أ™â€‍ أکآ¹أکآ·أ™ث†أکآ±أ™â€ أکآ§ أکآ§أ™â€‍أ™آپأکآ§أکآ®أکآ±أکآ©أکإ’ أکآ§أکآ³أکآھأ™ئ’أکآ´أ™آپ أکآ§أ™â€‍أکآھأ™â€¦أ™إ أکآ² أکآ§أ™â€‍أکآ¢أ™â€ </p>
+                </div>
+                <div class="product-grid" id="home-new-arrivals-grid">
+                    <!-- Dynamic rendering from app.js -->
+                </div>
+            </div>
+
+            <!-- Customer Testimonials (Slider) -->
+            <div class="testimonial-section">
+                <div class="section-header">
+                    <h2>أکآ¢أکآ±أکآ§أکآ، أکآ¹أ™â€¦أ™â€‍أکآ§أکآ، Scent House</h2>
+                    <p>أکآ´أ™â€،أکآ§أکآ¯أکآ§أکآھ أ™â€ أکآ¹أکآھأکآ² أکآ¨أ™â€،أکآ§ أ™â€¦أ™â€  أکآ¹أ™â€¦أ™â€‍أکآ§أکآ¦أ™â€ أکآ§ أکآ§أ™â€‍أکآ±أکآ§أ™â€ڑأ™إ أ™â€  أکآ­أ™ث†أ™â€‍ أکآ¬أ™ث†أکآ¯أکآ© أ™ث†أکآ«أکآ¨أکآ§أکآھ أکآ¹أکآ·أ™ث†أکآ±أ™â€ أکآ§</p>
+                </div>
+                <div class="testimonial-container">
+                    <div class="testimonial-stars" id="testimonial-stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testimonial-quote" id="testimonial-text">"أکآ¹أکآ·أکآ± أکآ³أکآ­أکآ± أکآ§أ™â€‍أکآ­أکآ¨ أ™â€‍أکآ§ أ™إ أ™â€ڑأکآ§أکآ±أ™â€ أکإ’ أکآ«أکآ¨أکآ§أکآھ أ™â€‍أکآ§ أ™إ أ™â€ڑأ™â€‍ أکآ¹أ™â€  أ™إ أ™ث†أ™â€¦أ™إ أ™â€  أ™ث†أکآ±أکآ§أکآ¦أکآ­أکآ© أکآ؛أ™â€ أ™إ أکآ© أ™ث†أ™â€¦أ™â€‍أ™إ أکآ¦أکآ© أکآ¨أکآ§أ™â€‍أکآ¬أکآ§أکآ°أکآ¨أ™إ أکآ©. أکآ³أکآ±أکآ¹أکآ© أکآ§أ™â€‍أکآھأ™ث†أکآµأ™إ أ™â€‍ أ™ث†أکآ§أ™â€‍أکآھأکآ؛أ™â€‍أ™إ أ™آپ أکآ§أ™â€‍أ™آپأکآ§أکآ®أکآ± أکآھأکآ¬أکآ¹أ™â€‍ أ™â€¦أ™â€ أ™â€، أکآ§أ™â€‍أ™â€،أکآ¯أ™إ أکآ© أکآ§أ™â€‍أ™â€¦أکآ«أکآ§أ™â€‍أ™إ أکآ© أکآ¨أ™ئ’أ™â€‍ أکآ¬أکآ¯أکآ§أکآ±أکآ©!"</p>
+                    <h4 class="testimonial-author" id="testimonial-author">أکآ¹أکآ¨أکآ¯أکآ§أ™â€‍أکآ±أکآ­أ™â€¦أ™â€  أکآ§أ™â€‍أکآ¹أکآھأ™إ أکآ¨أ™إ </h4>
+                    <span class="testimonial-role" id="testimonial-role">أکآ¹أ™â€¦أ™إ أ™â€‍ أ™â€¦أکآھأ™â€¦أ™إ أکآ²</span>
+                    
+                    <!-- Navigation Controls -->
+                    <button class="testimonial-arrow arrow-next" onclick="app.nextTestimonial()">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                    <button class="testimonial-arrow arrow-prev" onclick="app.prevTestimonial()">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Social Media Engagement Section -->
+            <div class="social-section">
+                <div class="section-header">
+                    <h2>أکآھأکآ§أکآ¨أکآ¹أ™â€ أکآ§ أکآ¹أ™â€‍أ™â€° أ™â€¦أ™ث†أکآ§أ™â€ڑأکآ¹ أکآ§أ™â€‍أکآھأ™ث†أکآ§أکآµأ™â€‍</h2>
+                    <p>أکآ§أ™â€ أکآ¶أ™â€¦ أ™â€‍أکآ¹أکآ§أکآ¦أ™â€‍أکآھأ™â€ أکآ§ أکآ§أ™â€‍أکآ±أکآ§أ™â€ڑأ™إ أکآ© أ™ث†أکآ§أ™ئ’أکآھأکآ´أ™آپ أ™ئ’أ™ث†أکآ§أ™â€‍أ™إ أکآ³ أکآ¥أ™â€ أکآھأکآ§أکآ¬ أکآ¹أکآ·أ™ث†أکآ±أ™â€ أکآ§ أ™ث†أکآ§أ™â€‍أکآ®أکآµأ™ث†أ™â€¦أکآ§أکآھ أکآ§أ™â€‍أکآ­أکآµأکآ±أ™إ أکآ©</p>
+                </div>
+                <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; max-width: 1000px; margin: 30px auto 0; padding: 0 20px;">
+                    <!-- Facebook Card -->
+                    <div class="value-card" style="display: flex; flex-direction: column; align-items: center; justify-content: space-between; min-height: 250px;">
+                        <div>
+                            <div class="value-icon" style="color: #1877F2;"><i class="fa-brands fa-facebook"></i></div>
+                            <h4 class="value-title">Scent House</h4>
+                            <p class="value-desc" style="font-family: var(--font-english); font-weight:700; color:var(--primary-gold); font-size:1.1rem; margin-bottom:8px;">50K+ Followers</p>
+                            <p class="value-desc">أ™ث†أکآ§أ™ئ’أکآ¨ أکآ£أکآ­أکآ¯أکآ« أکآ§أ™â€‍أکآ¹أکآ±أ™ث†أکآ¶ أ™ث†أکآ§أ™â€‍أکآ®أکآµأ™ث†أ™â€¦أکآ§أکآھ أ™ث†أکآ§أ™â€‍أکآ¨أ™ث†أ™ئ’أکآ³أکآ§أکآھ أکآ§أ™â€‍أکآ®أکآ§أکآµأکآ© أکآ¨أکآ§أ™â€‍أکآ¯أکآ§أکآ±</p>
+                        </div>
+                        <a href="https://www.facebook.com/share/14eGj7rQq88/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="btn-outline-gold" style="width:100%; text-align:center; padding: 8px 15px; font-size:0.85rem; text-decoration:none; display:block; margin-top:15px;">أ™â€¦أکآھأکآ§أکآ¨أکآ¹أکآ© أکآ§أ™â€‍أکآµأ™آپأکآ­أکآ© <i class="fa-solid fa-arrow-up-right" style="margin-right:5px;"></i></a>
+                    </div>
+                    
+                    <!-- Instagram Card -->
+                    <div class="value-card" style="display: flex; flex-direction: column; align-items: center; justify-content: space-between; min-height: 250px;">
+                        <div>
+                            <div class="value-icon" style="color: #E1306C;"><i class="fa-brands fa-instagram"></i></div>
+                            <h4 class="value-title">scent.house9</h4>
+                            <p class="value-desc" style="font-family: var(--font-english); font-weight:700; color:var(--primary-gold); font-size:1.1rem; margin-bottom:8px;">120K+ Followers</p>
+                            <p class="value-desc">أکآ´أکآ§أ™â€،أکآ¯ أکآھأ™آپأکآ§أکآµأ™إ أ™â€‍ أکآ§أ™â€‍أ™آپأکآ®أکآ§أ™â€¦أکآ© أکآ§أ™â€‍أ™إ أ™ث†أ™â€¦أ™إ أکآ©أکإ’ أ™ث†أکآ§أ™â€‍أکآ³أکآھأ™ث†أکآ±أ™إ أکآ§أکآھ أکآ§أ™â€‍أکآھأ™آپأکآ§أکآ¹أ™â€‍أ™إ أکآ© أکآ§أ™â€‍أ™إ أ™ث†أ™â€¦أ™إ أکآ©</p>
+                        </div>
+                        <a href="https://www.instagram.com/scent.house9?igsh=MThtbXFzODVuYzNhZg%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="btn-outline-gold" style="width:100%; text-align:center; padding: 8px 15px; font-size:0.85rem; text-decoration:none; display:block; margin-top:15px;">أ™â€¦أکآھأکآ§أکآ¨أکآ¹أکآ© أکآ§أ™â€‍أکآ­أکآ³أکآ§أکآ¨ <i class="fa-solid fa-arrow-up-right" style="margin-right:5px;"></i></a>
+                    </div>
+                    
+                    <!-- TikTok Card -->
+                    <div class="value-card" style="display: flex; flex-direction: column; align-items: center; justify-content: space-between; min-height: 250px;">
+                        <div>
+                            <div class="value-icon" style="color: #FFFFFF;"><i class="fa-brands fa-tiktok"></i></div>
+                            <h4 class="value-title">@scenthouse06</h4>
+                            <p class="value-desc" style="font-family: var(--font-english); font-weight:700; color:var(--primary-gold); font-size:1.1rem; margin-bottom:8px;">85K+ Followers</p>
+                            <p class="value-desc">أکآ§أکآ³أکآھأ™ئ’أکآ´أ™آپ أ™آپأ™إ أکآ¯أ™إ أ™ث†أ™â€،أکآ§أکآھ أکآ§أ™â€‍أ™ئ’أ™ث†أکآ§أ™â€‍أ™إ أکآ³ أ™ث†أ™â€¦أکآ±أکآ§أکآ¬أکآ¹أکآ§أکآھ أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± أ™ث†أ™â€ أکآ³أکآ¨ أکآ§أ™â€‍أکآ«أکآ¨أکآ§أکآھ</p>
+                        </div>
+                        <a href="https://www.tiktok.com/@scenthouse06?_r=1&_t=ZS-976Aee7qkxs" target="_blank" rel="noopener noreferrer" class="btn-outline-gold" style="width:100%; text-align:center; padding: 8px 15px; font-size:0.85rem; text-decoration:none; display:block; margin-top:15px;">أ™â€¦أکآھأکآ§أکآ¨أکآ¹أکآ© أکآ§أ™â€‍أ™â€ڑأ™â€ أکآ§أکآ© <i class="fa-solid fa-arrow-up-right" style="margin-right:5px;"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Instagram Feed Grid Section -->
+            <div class="section-wrapper" style="margin-top:60px;">
+                <div class="section-header">
+                    <h2>أکآ¥أ™â€‍أ™â€،أکآ§أ™â€¦ أ™ث†أ™آپأکآ®أکآ§أ™â€¦أکآ© أ™إ أ™ث†أ™â€¦أ™إ أکآ©</h2>
+                    <p>أکآ£أکآ¨أکآ±أکآ² أ™â€‍أ™â€ڑأکآ·أکآ§أکآھ أکآ¹أکآ·أ™ث†أکآ±أ™â€ أکآ§ أ™ث†أکآ¬أ™â€‍أکآ³أکآ§أکآھ أکآ§أ™â€‍أکآھأکآµأ™ث†أ™إ أکآ± أکآ§أ™â€‍أکآ­أکآµأکآ±أ™إ أکآ© أکآ¹أکآ¨أکآ± أکآ¥أ™â€ أکآ³أکآھأکآ؛أکآ±أکآ§أ™â€¦ <a href="https://www.instagram.com/scent.house9?igsh=MThtbXFzODVuYzNhZg%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="gold-text" style="text-decoration:none;">@scent.house9</a></p>
+                </div>
+                <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px;">
+                    <a href="https://www.instagram.com/scent.house9?igsh=MThtbXFzODVuYzNhZg%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="category-card" style="height:250px;">
+                        <div class="category-card-bg" style="background-image: url('./photo_2026-06-10_19-34-55.jpg');"></div>
+                        <div class="category-card-overlay" style="background: rgba(10,10,10,0.4); justify-content:center; align-items:center; opacity:0; transition:var(--transition-quick);">
+                            <i class="fa-brands fa-instagram" style="font-size:2rem; color:var(--primary-gold);"></i>
+                        </div>
+                    </a>
+                    <a href="https://www.instagram.com/scent.house9?igsh=MThtbXFzODVuYzNhZg%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="category-card" style="height:250px;">
+                        <div class="category-card-bg" style="background-image: url('https://images.unsplash.com/photo-1547887537-6158d64c35b3?q=80&w=600&auto=format&fit=crop');"></div>
+                        <div class="category-card-overlay" style="background: rgba(10,10,10,0.4); justify-content:center; align-items:center; opacity:0; transition:var(--transition-quick);">
+                            <i class="fa-brands fa-instagram" style="font-size:2rem; color:var(--primary-gold);"></i>
+                        </div>
+                    </a>
+                    <a href="https://www.instagram.com/scent.house9?igsh=MThtbXFzODVuYzNhZg%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="category-card" style="height:250px;">
+                        <div class="category-card-bg" style="background-image: url('https://images.unsplash.com/photo-1594035910387-fea47794261f?q=80&w=600&auto=format&fit=crop');"></div>
+                        <div class="category-card-overlay" style="background: rgba(10,10,10,0.4); justify-content:center; align-items:center; opacity:0; transition:var(--transition-quick);">
+                            <i class="fa-brands fa-instagram" style="font-size:2rem; color:var(--primary-gold);"></i>
+                        </div>
+                    </a>
+                    <a href="https://www.instagram.com/scent.house9?igsh=MThtbXFzODVuYzNhZg%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="category-card" style="height:250px;">
+                        <div class="category-card-bg" style="background-image: url('./photo_2026-06-10_19-34-58.jpg');"></div>
+                        <div class="category-card-overlay" style="background: rgba(10,10,10,0.4); justify-content:center; align-items:center; opacity:0; transition:var(--transition-quick);">
+                            <i class="fa-brands fa-instagram" style="font-size:2rem; color:var(--primary-gold);"></i>
+                        </div>
+                    </a>
+                </div>
+                <style>
+                    .category-card:hover .category-card-overlay {
+                        opacity: 1 !important;
+                    }
+                </style>
+            </div>
+
+            <!-- Newsletter Subscription Form -->
+            <div class="newsletter-section">
+                <div class="newsletter-box">
+                    <h3 class="gold-text">أکآ§أ™â€ أکآ¶أ™â€¦ أ™â€‍أ™â€ڑأکآ§أکآ¦أ™â€¦أکآ© أکآ§أ™â€‍أ™â€ أکآ®أکآ¨أکآ© أکآ§أ™â€‍أکآ¨أکآ±أ™إ أکآ¯أ™إ أکآ©</h3>
+                    <p>أکآ§أکآ­أکآµأ™â€‍ أکآ¹أ™â€‍أ™â€° أکآ¹أکآ±أ™ث†أکآ¶ أکآ­أکآµأکآ±أ™إ أکآ©أکإ’ أ™ث†أکآµأ™ث†أ™â€‍ أ™â€¦أکآ¨أ™ئ’أکآ± أ™â€‍أ™â€‍أکآ¹أکآ·أ™ث†أکآ± أکآ§أ™â€‍أکآ¬أکآ¯أ™إ أکآ¯أکآ©أکإ’ أ™ث†أ™â€¦أ™â€ڑأکآ§أ™â€‍أکآ§أکآھ أکآ­أ™ث†أ™â€‍ أکآ«أ™â€ڑأکآ§أ™آپأکآ© أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± أکآ§أ™â€‍أکآ±أکآ§أ™â€ڑأ™إ أکآ©.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="أکآ£أکآ¯أکآ®أ™â€‍ أکآ¹أ™â€ أ™ث†أکآ§أ™â€  أکآ¨أکآ±أ™إ أکآ¯أ™ئ’ أکآ§أ™â€‍أکآ¥أ™â€‍أ™ئ’أکآھأکآ±أ™ث†أ™â€ أ™إ " id="newsletter-email" class="premium-input">
+                        <button class="btn-premium" onclick="app.subscribeNewsletter()">أکآ§أکآ´أکآھأکآ±أکآ§أ™ئ’</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ==================== VIEW: SHOP / CATALOG ==================== -->
+        <section class="view-section" id="view-shop">
+            <div class="info-page-header">
+                <h1 id="shop-view-title" class="gold-text">أ™â€¦أکآ¹أکآ±أکآ¶ أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± أکآ§أ™â€‍أ™آپأکآ§أکآ®أکآ±أکآ©</h1>
+                <p>أکآھأکآµأ™آپأکآ­ أ™ئ’أکآھأکآ§أ™â€‍أ™ث†أکآ¬ أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± أکآ§أ™â€‍أ™آپأکآ®أ™â€¦ أ™ث†أکآ§أکآ®أکآھأکآ± أکآ§أ™â€‍أ™â€ أ™آپأکآ­أکآ§أکآھ أکآ§أ™â€‍أکآ¹أکآ·أکآ±أ™إ أکآ© أکآ§أ™â€‍أ™â€¦أ™â€‍أکآ§أکآ¦أ™â€¦أکآ© أ™â€‍أکآ£أکآ³أ™â€‍أ™ث†أکآ¨ أکآ­أ™إ أکآ§أکآھأ™ئ’</p>
+            </div>
+            
+            <div class="section-wrapper">
+                <!-- Shop Main Search & Sort Bar -->
+                <div class="shop-main-controls">
+                    <div class="search-box-wrap">
+                        <input type="text" placeholder="أکآ§أ™â€‍أکآ¨أکآ­أکآ« أکآ¹أ™â€  أکآ¹أکآ·أکآ±أکإ’ أ™â€¦أ™ئ’أ™ث†أ™â€  أکآ£أ™ث† أکآ¨أ™ث†أ™ئ’أکآ³..." id="shop-search-input" class="search-input" oninput="app.filterProducts()">
+                        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    </div>
+                    <div class="sort-container">
+                        <span>أکآھأکآ±أکآھأ™إ أکآ¨ أکآ­أکآ³أکآ¨:</span>
+                        <select class="select-premium" id="shop-sort-select" onchange="app.sortProducts()">
+                            <option value="featured">أکآ§أ™â€‍أکآ£أ™ئ’أکآ«أکآ± أ™â€¦أکآ¨أ™إ أکآ¹أکآ§أ™â€¹</option>
+                            <option value="newest">أکآ§أ™â€‍أکآ£أکآ­أکآ¯أکآ«</option>
+                            <option value="rating">أکآ§أ™â€‍أکآ£أکآ¹أ™â€‍أ™â€° أکآھأ™â€ڑأ™إ أ™إ أ™â€¦أکآ§أ™â€¹</option>
+                            <option value="price-asc">أکآ§أ™â€‍أکآ³أکآ¹أکآ±: أ™â€¦أ™â€  أکآ§أ™â€‍أکآ£أ™â€ڑأ™â€‍ أکآ¥أ™â€‍أ™â€° أکآ§أ™â€‍أکآ£أکآ¹أ™â€‍أ™â€°</option>
+                            <option value="price-desc">أکآ§أ™â€‍أکآ³أکآ¹أکآ±: أ™â€¦أ™â€  أکآ§أ™â€‍أکآ£أکآ¹أ™â€‍أ™â€° أکآ¥أ™â€‍أ™â€° أکآ§أ™â€‍أکآ£أ™â€ڑأ™â€‍</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <!-- Main Grid and Filters -->
+                <div class="shop-layout">
+                    <!-- Filters Sidebar -->
+                    <aside class="shop-sidebar">
+                        <!-- Category Filters -->
+                        <div class="filter-group">
+                            <h4 class="filter-title">أکآ§أ™â€‍أکآھأکآµأ™â€ أ™إ أ™آپأکآ§أکآھ</h4>
+                            <div class="filter-options">
+                                <label class="custom-checkbox">
+                                    <input type="checkbox" name="filter-category" value="men" id="filter-cat-men" onchange="app.filterProducts()">
+                                    <span class="checkbox-box"></span>
+                                    <span>أکآ¹أکآ·أ™ث†أکآ± أکآ±أکآ¬أکآ§أ™â€‍أ™إ أکآ©</span>
+                                </label>
+                                <label class="custom-checkbox">
+                                    <input type="checkbox" name="filter-category" value="women" id="filter-cat-women" onchange="app.filterProducts()">
+                                    <span class="checkbox-box"></span>
+                                    <span>أکآ¹أکآ·أ™ث†أکآ± أ™â€ أکآ³أکآ§أکآ¦أ™إ أکآ©</span>
+                                </label>
+                                <label class="custom-checkbox">
+                                    <input type="checkbox" name="filter-category" value="unisex" id="filter-cat-unisex" onchange="app.filterProducts()">
+                                    <span class="checkbox-box"></span>
+                                    <span>أکآ¹أکآ·أ™ث†أکآ± أ™â€¦أکآ´أکآھأکآ±أ™ئ’أکآ© (أ™إ أ™ث†أ™â€ أ™إ أکآ³أ™ئ’أکآ³)</span>
+                                </label>
+                                <label class="custom-checkbox">
+                                    <input type="checkbox" name="filter-category" value="gifts" id="filter-cat-gifts" onchange="app.filterProducts()">
+                                    <span class="checkbox-box"></span>
+                                    <span>أکآ¨أ™ث†أ™ئ’أکآ³أکآ§أکآھ أ™â€،أکآ¯أکآ§أ™إ أکآ§ أ™ث†أ™â€¦أ™â€ أکآ§أکآ³أکآ¨أکآ§أکآھ</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Price Ranges Filter -->
+                        <div class="filter-group">
+                            <h4 class="filter-title">أکآ§أ™â€‍أکآ­أکآ¯ أکآ§أ™â€‍أکآ£أ™â€ڑأکآµأ™â€° أ™â€‍أ™â€‍أکآ³أکآ¹أکآ±</h4>
+                            <div class="filter-options" style="gap: 5px;">
+                                <input type="range" min="100" max="1500" value="1500" class="premium-range" id="filter-price-range" oninput="app.updatePriceFilterLabel(this.value)">
+                                <div style="display:flex; justify-content:space-between; font-size: 0.8rem; margin-top:5px; font-family: var(--font-english); color: var(--text-secondary);">
+                                    <span>100 ط¬ظ†ظٹظ‡</span>
+                                    <span><span id="price-range-label">1500</span> ط¬ظ†ظٹظ‡</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Specific Sizes Filter -->
+                        <div class="filter-group">
+                            <h4 class="filter-title">أکآ§أ™â€‍أکآ­أکآ¬أ™â€¦ أکآ§أ™â€‍أ™â€¦أکآھأ™ث†أ™آپأکآ±</h4>
+                            <div class="filter-options">
+                                <label class="custom-checkbox">
+                                    <input type="checkbox" name="filter-size" value="30" onchange="app.filterProducts()">
+                                    <span class="checkbox-box"></span>
+                                    <span class="english-num">30 ML</span>
+                                </label>
+                                <label class="custom-checkbox">
+                                    <input type="checkbox" name="filter-size" value="50" onchange="app.filterProducts()">
+                                    <span class="checkbox-box"></span>
+                                    <span class="english-num">50 ML</span>
+                                </label>
+                                <label class="custom-checkbox">
+                                    <input type="checkbox" name="filter-size" value="100" onchange="app.filterProducts()">
+                                    <span class="checkbox-box"></span>
+                                    <span class="english-num">100 ML</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <button class="btn-outline-gold" style="width: 100%; font-size: 0.85rem;" onclick="app.resetAllFilters()">أکآ¥أکآ¹أکآ§أکآ¯أکآ© أکآ¶أکآ¨أکآ· أکآ§أ™â€‍أ™آپأ™â€‍أکآ§أکآھأکآ±</button>
+                    </aside>
+
+                    <!-- Main Products Grid -->
+                    <div>
+                        <div class="product-grid" id="shop-products-grid">
+                            <!-- Dynamic Products List -->
+                        </div>
+                        <div id="shop-no-results" style="display:none; text-align:center; padding:50px; color:var(--text-muted);">
+                            <i class="fa-solid fa-magnifying-glass-minus" style="font-size:3rem; color:var(--border-gold); margin-bottom:15px;"></i>
+                            <p>أکآ¹أکآ°أکآ±أکآ§أ™â€¹أکإ’ أ™â€‍أ™â€¦ أ™â€ أکآ¬أکآ¯ أکآ£أ™إ  أکآ¹أکآ·أ™ث†أکآ± أکآھأکآ·أکآ§أکآ¨أ™â€ڑ أکآ®أ™إ أکآ§أکآ±أکآ§أکآھ أکآ§أ™â€‍أکآھأکآµأ™آپأ™إ أکآ© أکآ§أ™â€‍أکآ®أکآ§أکآµأکآ© أکآ¨أ™ئ’.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ==================== VIEW: PRODUCT DETAILS ==================== -->
+        <section class="view-section" id="view-product">
+            <div class="section-wrapper" style="margin-top: 30px;">
+                <!-- Breadcrumbs back link -->
+                <button class="btn-outline-gold" style="padding: 8px 20px; font-size: 0.85rem; margin-bottom: 25px;" onclick="app.navigateTo('shop')">
+                    <i class="fa-solid fa-arrow-right" style="margin-left: 5px;"></i> أکآ§أ™â€‍أکآ¹أ™ث†أکآ¯أکآ© أ™â€‍أ™â€‍أ™â€¦أکآھأکآ¬أکآ±
+                </button>
+                
+                <div class="product-details-container">
+                    <!-- Left: Interactive Gallery -->
+                    <div class="details-gallery">
+                        <div class="gallery-main">
+                            <img src="" alt="أکآ§أکآ³أ™â€¦ أکآ§أ™â€‍أکآ¹أکآ·أکآ±" class="gallery-main-img" id="product-details-main-img">
+                        </div>
+                        <div class="gallery-thumbs" id="product-details-thumbs">
+                            <!-- Loaded via JS -->
+                        </div>
+                    </div>
+                    
+                    <!-- Right: Specs and purchase logic -->
+                    <div class="details-info">
+                        <span class="product-card-category" id="product-details-cat-label">أکآ¹أکآ·أ™ث†أکآ± أ™â€ أکآ³أکآ§أکآ¦أ™إ أکآ©</span>
+                        <h1 class="details-title gold-text" id="product-details-title">أکآ§أکآ³أ™â€¦ أکآ§أ™â€‍أکآ¹أکآ·أکآ± أکآ§أ™â€‍أ™آپأکآ§أکآ®أکآ±</h1>
+                        
+                        <div class="details-price-bar">
+                            <span class="details-price" id="product-details-price">450.00 أکآ±.أکآ³</span>
+                            <div class="product-card-rating" id="product-details-rating-box">
+                                <!-- Dynamically loaded stars -->
+                            </div>
+                        </div>
+                        
+                        <p class="details-desc" id="product-details-desc">أ™ث†أکآµأ™آپ أکآھأ™آپأکآµأ™إ أ™â€‍أ™إ  أ™â€¦أکآ¨أ™â€،أکآ± أ™â€‍أ™â€¦أ™ئ’أ™ث†أ™â€ أکآ§أکآھ أکآ§أ™â€‍أکآ¹أکآ·أکآ± أ™ث†أ™â€ أ™â€ڑأکآ§أکآ¦أ™â€، أ™ث†أ™آپأکآ®أکآ§أ™â€¦أکآ© أکآ±أکآ§أکآ¦أکآ­أکآھأ™â€، أ™ث†أ™â€¦أکآ¯أ™â€° أ™â€¦أ™â€‍أکآ§أکآ¦أ™â€¦أکآھأ™â€، أ™â€‍أ™â€¦أکآ¸أ™â€،أکآ±أ™ئ’ أکآ§أ™â€‍أکآ±أکآ§أ™â€ڑأ™إ  أ™ث†أکآ§أ™â€‍أ™â€¦أکآھأ™â€¦أ™إ أکآ².</p>
+                        
+                        <!-- Custom Options for Gift Boxes (Hidden by default, shown for gift category) -->
+                        <div class="gift-box-customizer" id="gift-customizer-panel" style="display: none;">
+                            <h4 class="gift-custom-title"><i class="fa-solid fa-gift"></i> أکآھأکآ®أکآµأ™إ أکآµ أکآ¨أ™ث†أ™ئ’أکآ³ أکآ§أ™â€‍أ™â€،أکآ¯أکآ§أ™إ أکآ§</h4>
+                            
+                            <div class="form-group-checkout" style="margin-bottom:15px;">
+                                <label>أ™â€ أ™ث†أکآ¹ أکآ§أ™â€‍أکآ¨أ™ث†أ™ئ’أکآ³ أ™ث†أکآ§أ™â€‍أ™â€¦أ™â€ أکآ§أکآ³أکآ¨أکآ©</label>
+                                <select class="select-premium" id="gift-occasion-select">
+                                    <option value="luxury">أکآ¨أ™ث†أ™ئ’أکآ³ أ™آپأکآ§أکآ®أکآ± أکآ¨أ™â€ڑأ™آپأ™â€‍ أ™â€¦أکآ؛أ™â€ أکآ§أکآ·أ™إ أکآ³أ™إ </option>
+                                    <option value="birthday">أکآ¨أ™ث†أ™ئ’أکآ³ أ™â€¦أ™â€ أکآ§أکآ³أکآ¨أکآ§أکآھ أ™إ أ™ث†أ™â€¦ أ™â€¦أ™إ أ™â€‍أکآ§أکآ¯</option>
+                                    <option value="anniversary">أکآ¨أ™ث†أ™ئ’أکآ³ أ™â€¦أ™â€ أکآ§أکآ³أکآ¨أکآ§أکآھ أکآ°أ™ئ’أکآ±أ™â€° أکآ²أ™ث†أکآ§أکآ¬</option>
+                                    <option value="men">أکآ¨أ™ث†أ™ئ’أکآ³ أکآ¥أ™â€،أکآ¯أکآ§أکآ، أکآ±أکآ¬أکآ§أ™â€‍أ™إ  أکآ£أکآ³أ™ث†أکآ¯ أ™ث†أکآ°أ™â€،أکآ¨أ™إ </option>
+                                    <option value="women">أکآ¨أ™ث†أ™ئ’أکآ³ أکآ¥أ™â€،أکآ¯أکآ§أکآ، أ™â€ أکآ³أکآ§أکآ¦أ™إ  أ™â€¦أکآ®أ™â€¦أ™â€‍أ™إ </option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group-checkout">
+                                <label>أکآ§أ™ئ’أکآھأکآ¨ أکآ±أکآ³أکآ§أ™â€‍أکآ© أکآ§أ™â€‍أکآ¥أ™â€،أکآ¯أکآ§أکآ، (أکآھأ™آڈأکآ·أکآ¨أکآ¹ أکآ¨أکآ®أکآ· أ™â€¦أکآ°أ™â€،أکآ¨ أ™إ أکآ¯أ™ث†أ™إ )</label>
+                                <textarea placeholder="أکآ§أ™ئ’أکآھأکآ¨ أ™â€،أ™â€ أکآ§ أکآ§أ™â€‍أکآ¹أکآ¨أکآ§أکآ±أکآ© أکآ§أ™â€‍أکآھأ™إ  أکآھأکآ±أ™إ أکآ¯ أکآ¥أکآ±أ™آپأکآ§أ™â€ڑأ™â€،أکآ§ أکآ¨أکآ§أ™â€‍أکآ¨أ™ث†أ™ئ’أکآ³..." class="custom-textarea" id="gift-message-input"></textarea>
+                            </div>
+                        </div>
+
+                        <!-- Accordion for fragrance notes -->
+                        <!-- Fragrance Notes Display (Visible by Default) -->
+                        <div class="fragrance-notes-display">
+                            <!-- Top Note -->
+                            <div class="note-display-card">
+                                <div class="note-card-header">
+                                    <i class="fa-solid fa-wind note-icon"></i>
+                                    <span id="product-details-note-title-top">أ™â€¦أ™â€ڑأکآ¯أ™â€¦أکآ© أکآ§أ™â€‍أکآ¹أکآ·أکآ± (Top Notes)</span>
+                                </div>
+                                <div class="note-card-content" id="product-details-note-top">
+                                    أکآ§أ™â€‍أکآ¨أکآ±أکآ؛أ™â€¦أ™ث†أکآھأکإ’ أکآ§أ™â€‍أ™â€،أ™إ أ™â€‍أکإ’ أکآ§أ™â€‍أ™â€‍أ™إ أ™â€¦أ™ث†أ™â€  أکآ§أ™â€‍أکآµأ™â€ڑأ™â€‍أ™إ .
+                                </div>
+                            </div>
+                            
+                            <!-- Heart Note -->
+                            <div class="note-display-card">
+                                <div class="note-card-header">
+                                    <i class="fa-solid fa-heart note-icon"></i>
+                                    <span id="product-details-note-title-heart">أ™â€ڑأ™â€‍أکآ¨ أکآ§أ™â€‍أکآ¹أکآ·أکآ± (Heart Notes)</span>
+                                </div>
+                                <div class="note-card-content" id="product-details-note-heart">
+                                    أکآ§أ™â€‍أ™إ أکآ§أکآ³أ™â€¦أ™إ أ™â€ أکإ’ أکآ§أ™â€‍أ™ث†أکآ±أکآ¯ أکآ§أ™â€‍أکآھأکآ±أ™ئ’أ™إ أکإ’ أکآ§أ™â€‍أکآ¨أکآ§أکآھأکآ´أ™ث†أ™â€‍أ™إ  أکآ§أ™â€‍أکآ¯أکآ§أ™آپأکآ¦.
+                                </div>
+                            </div>
+                            
+                            <!-- Base Note -->
+                            <div class="note-display-card">
+                                <div class="note-card-header">
+                                    <i class="fa-solid fa-gem note-icon"></i>
+                                    <span id="product-details-note-title-base">أ™â€ڑأکآ§أکآ¹أکآ¯أکآ© أکآ§أ™â€‍أکآ¹أکآ·أکآ± (Base Notes)</span>
+                                </div>
+                                <div class="note-card-content" id="product-details-note-base">
+                                    أکآ®أکآ´أکآ¨ أکآ§أ™â€‍أکآµأ™â€ أکآ¯أ™â€‍أکإ’ أکآ§أ™â€‍أکآ¹أ™ث†أکآ¯أکإ’ أکآ§أ™â€‍أکآ¹أ™â€ أکآ¨أکآ±أکإ’ أ™â€¦أکآ³أ™ئ’ أکآ§أ™â€‍أکآ±أ™ث†أ™â€¦.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Size Selector -->
+                        <div class="filter-group">
+                            <h4 class="filter-title">أکآ§أ™â€‍أکآ­أکآ¬أ™â€¦ أکآ§أ™â€‍أ™â€¦أکآھأ™ث†أ™آپأکآ±:</h4>
+                            <div class="size-selector" id="product-details-sizes">
+                                <!-- Loaded via JS -->
+                            </div>
+                        </div>
+                        
+                        <!-- Actions Qty and buttons -->
+                        <div class="purchase-actions">
+                            <div class="qty-control">
+                                <button class="qty-btn" onclick="app.adjustDetailsQty(-1)">-</button>
+                                <input type="text" value="1" id="product-details-qty-input" class="qty-input" readonly>
+                                <button class="qty-btn" onclick="app.adjustDetailsQty(1)">+</button>
+                            </div>
+                            
+                            <button class="btn-premium btn-add-cart-large" onclick="app.addActiveProductToCart()">
+                                <i class="fa-solid fa-bag-shopping"></i> أکآ¥أکآ¶أکآ§أ™آپأکآ© أکآ¥أ™â€‍أ™â€° أکآ§أ™â€‍أکآ³أ™â€‍أکآ©
+                            </button>
+                            
+                            <button class="btn-wishlist-large" id="product-details-wishlist-btn" onclick="app.toggleActiveProductWishlist()">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Related Products Section -->
+                <div class="section-wrapper" style="margin-top: 80px; border-top: 1px solid var(--border-color); padding-top: 60px;">
+                    <div class="section-header">
+                        <h2>أکآ¹أکآ·أ™ث†أکآ± أکآ°أکآ§أکآھ أکآµأ™â€‍أکآ©</h2>
+                        <p>أکآ±أ™ث†أکآ§أکآ¦أکآ­ أ™ث†أ™â€ أ™آپأکآ­أکآ§أکآھ أکآ¹أکآ·أکآ±أ™إ أکآ© أ™â€ڑأکآ¯ أکآھأ™â€ أکآ§أ™â€‍ أکآ¥أکآ¹أکآ¬أکآ§أکآ¨أ™ئ’ أکآ£أ™إ أکآ¶أکآ§أ™â€¹</p>
+                    </div>
+                    <div class="product-grid" id="product-details-related-grid">
+                        <!-- Loaded dynamically -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ==================== VIEW: ABOUT US ==================== -->
+        <section class="view-section" id="view-about">
+            <div class="info-page-header">
+                <h1 class="gold-text">أ™â€¦أ™â€  أ™â€ أکآ­أ™â€  | Scent House</h1>
+                <p>أکآھأکآ¹أکآ±أ™آپ أکآ¹أ™â€‍أ™â€° أکآھأکآ§أکآ±أ™إ أکآ® أ™ث†أ™â€ڑأ™إ أ™â€¦ أ™ث†أکآ±أکآ¤أ™إ أکآ© أکآ¯أکآ§أکآ± أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± أکآ§أ™â€‍أ™آپأکآ§أکآ®أکآ±أکآ©</p>
+            </div>
+            
+            <div class="section-wrapper">
+                <div class="about-panel-container" style="grid-template-columns: 1fr 1.2fr;">
+                    <div class="about-panel-text">
+                        <span class="gold-text">أ™â€ أکآ¨أکآ°أکآ© أکآھأکآ§أکآ±أ™إ أکآ®أ™إ أکآ©</span>
+                        <h3 class="gold-text">أ™â€ڑأکآµأکآ± أ™إ أکآ¹أکآ¨أکآ± أکآ¹أ™â€  أکآ¬أ™ث†أ™â€،أکآ± أکآ§أ™â€‍أ™â€،أ™ث†أ™إ أکآ© أکآ§أ™â€‍أکآ¹أکآ·أکآ±أ™إ أکآ© أکآ§أ™â€‍أکآ£أکآµأ™إ أ™â€‍أکآ©</h3>
+                        <p style="font-size:0.95rem;">أکآھأکآ£أکآ³أکآ³ أکآ¯أکآ§أکآ± أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± **Scent House** أ™ئ’أکآ¹أ™â€‍أکآ§أ™â€¦أکآ© أکآھأکآ¬أکآ§أکآ±أ™إ أکآ© أکآ±أکآ§أکآ¦أکآ¯أکآ© أ™ث†أ™آڈأ™â€‍أکآ¯أکآھ أ™â€¦أ™â€  أکآ´أکآ؛أ™آپ أکآ­أ™â€ڑأ™إ أ™â€ڑأ™إ  أکآ¨أکآ¥أ™â€ أکآھأکآ§أکآ¬ أکآ¹أکآ·أ™ث†أکآ± أ™آپأکآ±أ™إ أکآ¯أکآ© أ™â€‍أکآ§ أ™إ أکآ·أ™ث†أ™إ أ™â€،أکآ§ أکآ§أ™â€‍أ™â€ أکآ³أ™إ أکآ§أ™â€ . أ™â€ أکآ­أ™â€  أ™â€ أکآ³أکآ¹أ™â€° أ™â€‍أ™â€ أ™â€ڑأ™â€‍ أکآ§أ™â€‍أکآ¹أ™â€¦أ™إ أ™â€‍ أ™آپأ™إ  أکآ±أکآ­أ™â€‍أکآ© أکآ­أکآ³أ™إ أکآ© أکآ±أکآ§أ™â€ڑأ™إ أکآ© أکآھأکآ±أکآ¨أکآ· أکآ§أ™â€‍أکآ´أکآ±أ™â€ڑ أکآ¨أکآھأ™â€ڑأکآ§أ™â€‍أ™إ أکآ¯أ™â€، أکآ§أ™â€‍أکآ؛أ™â€ أ™إ أکآ© أ™ث†أکآ¹أکآ¨أ™â€ڑ أکآ¯أ™â€،أ™â€  أکآ§أ™â€‍أکآ¹أ™ث†أکآ¯أکإ’ أکآ¨أکآ§أ™â€‍أکآ؛أکآ±أکآ¨ أکآ¨أکآ§أکآ¨أکآھأ™ئ’أکآ§أکآ±أکآ§أکآھأ™â€، أکآ§أ™â€‍أ™ئ’أ™â€‍أکآ§أکآ³أ™إ أ™ئ’أ™إ أکآ© أ™ث†أکآ§أ™â€‍أ™â€¦أ™â€ أکآ¹أکآ´أکآ©.</p>
+                        
+                        <h4 class="gold-text" style="margin-top: 20px; font-weight:700;">أکآ±أکآ¤أ™إ أکآھأ™â€ أکآ§</h4>
+                        <p style="font-size:0.95rem;">أکآ£أ™â€  أ™â€ أ™ئ’أ™ث†أ™â€  أکآ§أ™â€‍أ™ث†أکآ¬أ™â€،أکآ© أکآ§أ™â€‍أکآ£أ™ث†أ™â€‍أ™â€° أ™â€‍أ™â€¦أکآھأکآ°أ™ث†أ™â€ڑأ™إ  أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± أکآ§أ™â€‍أ™â€ أکآ§أکآ¯أکآ±أکآ© أ™ث†أکآ§أ™â€‍أ™â€ أکآ®أکآ¨أکآ© أ™آپأ™إ  أکآ§أ™â€‍أکآ´أکآ±أ™â€ڑ أکآ§أ™â€‍أکآ£أ™ث†أکآ³أکآ·أکإ’ أکآ¨أکآھأ™â€ڑأکآ¯أ™إ أ™â€¦ أکآ¬أ™ث†أکآ¯أکآ© أ™ث†أ™â€¦أکآ¹أکآ§أ™إ أ™إ أکآ± أ™آپأکآ®أکآ§أ™â€¦أکآ© أ™â€‍أکآ§ أکآھأ™آڈأ™â€ أکآ§أ™آپأکآ³أکإ’ أ™â€¦أکآ¹ أکآ¶أ™â€¦أکآ§أ™â€  أکآھأکآ¬أکآ±أکآ¨أکآ© أکآ§أ™â€ڑأکآھأ™â€ أکآ§أکآ، أکآھأکآ³أ™ث†أ™â€ڑ أ™â€¦أ™â€¦أکآھأکآ¹أکآ© أ™ث†أ™â€¦أکآ¨أ™â€،أکآ±أکآ©.</p>
+                        
+                        <h4 class="gold-text" style="margin-top: 20px; font-weight:700;">أکآ±أکآ³أکآ§أ™â€‍أکآھأ™â€ أکآ§</h4>
+                        <p style="font-size:0.95rem;">أکآ§أکآ¨أکآھأ™ئ’أکآ§أکآ± أکآ®أ™â€‍أکآ·أکآ§أکآھ أکآ¹أکآ·أکآ±أ™إ أکآ© أ™â€¦أکآھأ™â€¦أ™إ أکآ²أکآ© أکآھأکآ«أکآ±أ™إ  أکآ­أکآ¶أ™ث†أکآ± أکآ§أ™â€‍أکآ¹أ™â€¦أ™إ أ™â€‍ أ™ث†أکآھأکآ¶أ™آپأ™إ  أکآ¹أ™â€‍أ™إ أ™â€، أکآ·أکآ§أکآ¨أکآ¹أکآ§أ™â€¹ أکآ³أکآ§أکآ­أکآ±أکآ§أ™â€¹ أ™إ أ™â€¦أکآھأکآ¯ أکآھأکآ£أکآ«أ™إ أکآ±أ™â€، أکآ·أ™ث†أ™إ أ™â€‍أکآ§أ™â€¹أکإ’ أکآ¨أکآ§أکآ³أکآھأکآ®أکآ¯أکآ§أ™â€¦ أکآ£أ™آپأکآ¶أ™â€‍ أکآ§أ™â€‍أ™â€¦أکآ³أکآھأکآ®أ™â€‍أکآµأکآ§أکآھ أکآ§أ™â€‍أ™â€ أ™â€ڑأ™إ أکآ© أ™ث†أکآ§أ™â€‍أکآھأکآ؛أ™â€‍أ™إ أ™آپ أکآ§أ™â€‍أ™â€¦أکآ°أ™â€،أکآ¨ أکآ§أ™â€‍أ™آپأکآ±أ™إ أکآ¯.</p>
+                    </div>
+                    <div class="about-panel-img-box">
+                        <img src="./photo_2026-06-10_19-34-58.jpg" alt="أکآ¯أکآ§أکآ± أکآ¹أکآ·أ™ث†أکآ± Scent House" class="about-panel-img" style="height: 480px;">
+                    </div>
+                </div>
+                
+                <!-- Core Values Cards -->
+                <div class="about-values-grid">
+                    <div class="value-card">
+                        <div class="value-icon"><i class="fa-solid fa-award"></i></div>
+                        <h4 class="value-title gold-text">أکآ§أ™â€‍أ™â€ أکآ²أکآ§أ™â€،أکآ© أ™ث†أکآ§أ™â€‍أکآ¶أ™â€¦أکآ§أ™â€ </h4>
+                        <p class="value-desc">أ™â€ أ™â€‍أکآھأکآ²أ™â€¦ أکآ¨أ™â€ أکآ³أکآ¨أکآ© أ™â€ أ™â€ڑأکآ§أ™ث†أکآ© 100% أ™â€‍أ™ئ’أکآ§أ™آپأکآ© أکآ§أ™â€‍أکآ®أ™â€‍أکآ§أکآµأکآ§أکآھ أ™ث†أکآ§أ™â€‍أکآ²أ™إ أ™ث†أکآھ أکآ§أ™â€‍أکآ¹أکآ·أکآ±أ™إ أکآ© أ™ث†أکآ¶أ™â€¦أکآ§أ™â€  أکآ§أ™â€‍أکآ«أکآ¨أکآ§أکآھ أکآ§أ™â€‍أ™â€¦أ™â€¦أکآھأکآ¯ أ™â€‍أکآ£أ™إ أکآ§أ™â€¦.</p>
+                    </div>
+                    
+                    <div class="value-card">
+                        <div class="value-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                        <h4 class="value-title gold-text">أکآ§أ™â€‍أکآ§أکآ¨أکآھأ™ئ’أکآ§أکآ± أ™ث†أکآ§أ™â€‍أکآ­أکآ±أ™آپأ™إ أکآ©</h4>
+                        <p class="value-desc">أکآ£أکآ®أکآµأکآ§أکآ¦أ™إ أ™ث† أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± أ™â€‍أکآ¯أ™إ أ™â€ أکآ§ أ™إ أ™â€¦أکآ²أکآ¬أ™ث†أ™â€  أکآ§أ™â€‍أکآ¹أ™â€ أکآ§أکآµأکآ± أ™إ أکآ¯أ™ث†أ™إ أکآ§أ™â€¹ أ™â€‍أکآ¶أ™â€¦أکآ§أ™â€  أکآھأ™ث†أ™â€‍أ™إ أ™آپأکآ© أکآ­أکآµأکآ±أ™إ أکآ© أ™â€‍أکآ§ أکآھأکآھأ™ث†أ™آپأکآ± أ™â€‍أکآ¯أ™â€° أکآ£أ™إ  أکآ¯أکآ§أکآ± أکآ¢أکآ®أکآ±.</p>
+                    </div>
+                    
+                    <div class="value-card">
+                        <div class="value-icon"><i class="fa-solid fa-ribbon"></i></div>
+                        <h4 class="value-title gold-text">أکآ§أ™â€‍أکآ®أکآ¯أ™â€¦أکآ© أکآ§أ™â€‍أ™â€¦أ™â€‍أ™ئ’أ™إ أکآ©</h4>
+                        <p class="value-desc">أکآھأکآ؛أ™â€‍أ™إ أ™آپ أکآ§أ™â€‍أکآ¨أ™ث†أ™ئ’أکآ³أکآ§أکآھ أ™ث†أکآھأکآµأ™â€¦أ™إ أ™â€¦ أکآ§أ™â€‍أکآ±أکآ³أکآ§أکآ¦أ™â€‍ أ™ث†أکآ§أ™â€‍أکآ±أکآ¯أ™ث†أکآ¯ أکآھأکآھأ™â€¦ أکآ¨أ™â€¦أکآ³أکآھأ™ث†أ™â€° أکآ®أکآ¯أ™â€¦أکآ© أ™إ أ™â€‍أ™إ أ™â€ڑ أکآ¨أ™â€ أکآ®أکآ¨أکآ© أکآ¹أ™â€¦أ™â€‍أکآ§أکآ¦أ™â€ أکآ§ أکآ§أ™â€‍أ™ئ’أکآ±أکآ§أ™â€¦.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ==================== VIEW: CONTACT US ==================== -->
+        <section class="view-section" id="view-contact">
+            <div class="info-page-header">
+                <h1 class="gold-text">أکآھأ™ث†أکآ§أکآµأ™â€‍ أ™â€¦أکآ¹أ™â€ أکآ§</h1>
+                <p>أ™إ أکآ³أکآ¹أکآ¯أ™â€ أکآ§ أکآ¯أکآ§أکآ¦أ™â€¦أکآ§أ™â€¹ أکآ³أ™â€¦أکآ§أکآ¹ أکآ¢أکآ±أکآ§أکآ¦أ™ئ’أ™â€¦ أ™ث†أکآ§أ™â€‍أکآ¥أکآ¬أکآ§أکآ¨أکآ© أکآ¹أ™â€‍أ™â€° أکآ§أکآ³أکآھأ™آپأکآ³أکآ§أکآ±أکآ§أکآھأ™ئ’أ™â€¦ أکآ¹أ™â€‍أ™â€° أ™â€¦أکآ¯أکآ§أکآ± أکآ§أ™â€‍أکآ³أکآ§أکآ¹أکآ©</p>
+            </div>
+            
+            <div class="section-wrapper">
+                <div class="contact-layout">
+                    <!-- Left: Contact Form -->
+                    <div class="contact-form-card">
+                        <h3 class="gold-text" style="margin-bottom: 25px; font-weight:700;">أکآ£أکآ±أکآ³أ™â€‍ أ™â€‍أ™â€ أکآ§ أکآ§أکآ³أکآھأ™آپأکآ³أکآ§أکآ±أ™ئ’</h3>
+                        <form id="contact-form-submit" onsubmit="app.handleContactSubmit(event)">
+                            <div class="checkout-form-rows">
+                                <div class="form-row-2col">
+                                    <div class="form-group-checkout">
+                                        <label>أکآ§أ™â€‍أکآ§أکآ³أ™â€¦ أکآ§أ™â€‍أ™ئ’أکآ§أ™â€¦أ™â€‍</label>
+                                        <input type="text" placeholder="أ™â€¦أکآ«أکآ§أ™â€‍: أ™â€¦أکآ­أ™â€¦أکآ¯ أکآ§أ™â€‍أکآ³أکآ¨أ™إ أکآ¹أ™إ " class="premium-input" required id="contact-name">
+                                    </div>
+                                    <div class="form-group-checkout">
+                                        <label>أکآ§أ™â€‍أکآ¨أکآ±أ™إ أکآ¯ أکآ§أ™â€‍أکآ¥أ™â€‍أ™ئ’أکآھأکآ±أ™ث†أ™â€ أ™إ </label>
+                                        <input type="email" placeholder="name@example.com" class="premium-input" required id="contact-email">
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group-checkout">
+                                    <label>أکآ±أ™â€ڑأ™â€¦ أکآ§أ™â€‍أکآ¬أ™ث†أکآ§أ™â€‍</label>
+                                    <input type="tel" placeholder="05xxxxxxxx" class="premium-input" id="contact-phone">
+                                </div>
+                                
+                                <div class="form-group-checkout">
+                                    <label>أکآ¹أ™â€ أ™ث†أکآ§أ™â€  أکآ§أ™â€‍أکآ§أکآ³أکآھأ™آپأکآ³أکآ§أکآ±</label>
+                                    <select class="select-premium" id="contact-subject">
+                                        <option value="inquiry">أکآ§أکآ³أکآھأ™آپأکآ³أکآ§أکآ± أکآ¹أکآ§أ™â€¦ أکآ­أ™ث†أ™â€‍ أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ±</option>
+                                        <option value="order">أ™â€¦أکآھأکآ§أکآ¨أکآ¹أکآ© أکآ´أکآ­أ™â€ أکآ© أ™ث†أکآ·أ™â€‍أکآ¨ أ™â€ڑأکآ§أکآ¦أ™â€¦</option>
+                                        <option value="corporate">أکآ·أ™â€‍أکآ¨ أ™ئ’أ™â€¦أ™إ أکآ§أکآھ أ™ث†أ™â€،أکآ¯أکآ§أ™إ أکآ§ أکآ´أکآ±أ™ئ’أکآ§أکآھ</option>
+                                        <option value="complaint">أکآھأ™â€ڑأکآ¯أ™إ أ™â€¦ أکآ´أ™ئ’أ™ث†أ™â€° أکآ£أ™ث† أکآ§أ™â€ڑأکآھأکآ±أکآ§أکآ­</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group-checkout">
+                                    <label>أ™â€ أکآµ أکآ§أ™â€‍أکآ±أکآ³أکآ§أ™â€‍أکآ©</label>
+                                    <textarea placeholder="أکآ§أ™ئ’أکآھأکآ¨ أ™â€،أ™â€ أکآ§ أکآھأ™آپأکآ§أکآµأ™إ أ™â€‍ أکآ±أکآ³أکآ§أ™â€‍أکآھأ™ئ’ أکآ£أ™ث† أکآ§أکآ³أکآھأ™آپأکآ³أکآ§أکآ±أ™ئ’ أ™ث†أکآ³أ™إ أ™â€ڑأ™ث†أ™â€¦ أکآ®أکآ¨أ™إ أکآ± أکآ¹أکآ·أ™ث†أکآ± أکآ¨أکآ§أ™â€‍أکآ±أکآ¯ أکآ¹أ™â€‍أ™إ أ™ئ’..." class="custom-textarea" style="min-height: 120px;" required id="contact-msg"></textarea>
+                                </div>
+                                
+                                <button type="submit" class="btn-premium" style="margin-top: 10px;">أکآ¥أکآ±أکآ³أکآ§أ™â€‍ أکآ§أ™â€‍أکآ±أکآ³أکآ§أ™â€‍أکآ©</button>
+                            </div>
+                        </form>
+                    </div>
+                    
+                    <!-- Right: Info cards & map placeholder -->
+                    <div class="contact-info-card">
+                        <div class="contact-detail-box">
+                            <div class="contact-detail-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="contact-detail-text">
+                                <h5 class="gold-text">أکآ§أ™â€‍أ™â€،أکآ§أکآھأ™آپ أ™ث†أکآ®أکآ¯أ™â€¦أکآ© أکآ§أ™â€‍أکآ¹أ™â€¦أ™â€‍أکآ§أکآ،</h5>
+                                <p class="english-num">+20 11 19935823</p>
+                                <p class="english-num">01005006426</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-detail-box">
+                            <div class="contact-detail-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="contact-detail-text">
+                                <h5 class="gold-text">أکآ§أ™â€‍أکآ¨أکآ±أ™إ أکآ¯ أکآ§أ™â€‍أکآ¥أ™â€‍أ™ئ’أکآھأکآ±أ™ث†أ™â€ أ™إ </h5>
+                                <p class="english-num">info@scenthouse.com</p>
+                                <p class="english-num">support@scenthouse.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-detail-box">
+                            <div class="contact-detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="contact-detail-text">
+                                <h5 class="gold-text">أکآ§أ™â€‍أ™â€¦أ™ث†أ™â€ڑأکآ¹ أ™ث†أکآ§أ™â€‍أ™â€¦أ™â€ڑأکآ± أکآ§أ™â€‍أکآ±أکآ¦أ™إ أکآ³أ™إ </h5>
+                                <p>أکآ§أ™â€‍أ™آپأ™إ أ™ث†أ™â€¦ أ™â€¦أکآ±أ™ئ’أکآ² أکآ·أکآ§أ™â€¦أ™إ أکآ© أکآ®أ™â€‍أ™آپ أ™â€¦أکآ³أکآ¬أکآ¯ أکآ§أ™â€‍أ™â€ أکآµأکآ±</p>
+                                <p style="font-size:0.8rem; color:var(--text-muted); margin-top:5px;">أکآ³أکآ§أکآ¹أکآ§أکآھ أکآ§أ™â€‍أکآ¹أ™â€¦أ™â€‍: أکآ§أ™â€‍أکآ³أکآ¨أکآھ - أکآ§أ™â€‍أکآ®أ™â€¦أ™إ أکآ³: 9:00 أکآµ - 10:00 أ™â€¦</p>
+                            </div>
+                        </div>
+
+                        <!-- Social buttons in Contact view -->
+                        <div class="contact-detail-box" style="flex-direction:column; gap:15px;">
+                            <h5 class="gold-text" style="width:100%; border-bottom:1px solid var(--border-color); padding-bottom:8px; font-weight:700;"><i class="fa-solid fa-share-nodes" style="color:var(--primary-gold); margin-left:8px;"></i> أکآھأکآ§أکآ¨أکآ¹أ™â€ أکآ§ أ™ث†أکآ§أکآ´أکآھأکآ±أ™ئ’ أ™â€¦أکآ¹أ™â€ أکآ§</h5>
+                            <div style="display:flex; gap:10px; width:100%; justify-content:center;">
+                                <a href="https://www.facebook.com/share/14eGj7rQq88/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="btn-outline-gold" style="padding:10px 15px; font-size:0.85rem; text-decoration:none; display:flex; align-items:center; gap:8px;"><i class="fa-brands fa-facebook-f"></i> أ™آپأ™إ أکآ³أکآ¨أ™ث†أ™ئ’</a>
+                                <a href="https://www.instagram.com/scent.house9?igsh=MThtbXFzODVuYzNhZg%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="btn-outline-gold" style="padding:10px 15px; font-size:0.85rem; text-decoration:none; display:flex; align-items:center; gap:8px;"><i class="fa-brands fa-instagram"></i> أکآ¥أ™â€ أکآ³أکآھأکآ؛أکآ±أکآ§أ™â€¦</a>
+                                <a href="https://www.tiktok.com/@scenthouse06?_r=1&_t=ZS-976Aee7qkxs" target="_blank" rel="noopener noreferrer" class="btn-outline-gold" style="padding:10px 15px; font-size:0.85rem; text-decoration:none; display:flex; align-items:center; gap:8px;"><i class="fa-brands fa-tiktok"></i> أکآھأ™إ أ™ئ’ أکآھأ™ث†أ™ئ’</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ==================== VIEW: CHECKOUT ==================== -->
+        <section class="view-section" id="view-checkout">
+            <div class="info-page-header">
+                <h1 class="gold-text">أکآ¥أکآھأ™â€¦أکآ§أ™â€¦ أکآ§أ™â€‍أکآ´أکآ±أکآ§أکآ، أ™ث†أکآ§أ™â€‍أکآ·أ™â€‍أکآ¨</h1>
+                <p>أ™إ أکآ±أکآ¬أ™â€° أکآھأکآ¹أکآ¨أکآ¦أکآ© أکآ§أ™â€‍أکآھأ™آپأکآ§أکآµأ™إ أ™â€‍ أکآ¨أکآ¯أ™â€ڑأکآ© أ™â€‍أکآ¥أکآ±أکآ³أکآ§أ™â€‍ أکآ¨أکآ§أ™â€ڑأکآھأ™ئ’ أکآ§أ™â€‍أکآ¹أکآ·أکآ±أ™إ أکآ© أکآ§أ™â€‍أ™آپأکآ§أکآ®أکآ±أکآ©</p>
+            </div>
+            
+            <div class="section-wrapper">
+                <div class="checkout-grid">
+                    <!-- Left Column: Shipping and billing forms -->
+                    <div class="checkout-card">
+                        <h3 class="checkout-title"><i class="fa-solid fa-truck-ramp-box"></i> أ™â€¦أکآ¹أ™â€‍أ™ث†أ™â€¦أکآ§أکآھ أکآ§أ™â€‍أکآ´أکآ­أ™â€  أ™ث†أکآ§أ™â€‍أکآھأ™ث†أکآµأ™إ أ™â€‍</h3>
+                        <form id="checkout-main-form" onsubmit="app.handlePlaceOrder(event)">
+                            <div class="checkout-form-rows">
+                                <div class="form-group-checkout">
+                                    <label>أکآ§أ™â€‍أکآ§أکآ³أ™â€¦ أکآ§أ™â€‍أ™ئ’أکآ§أ™â€¦أ™â€‍ أ™â€‍أ™â€‍أ™â€¦أکآ³أکآھأ™â€‍أ™â€¦</label>
+                                    <input type="text" placeholder="أ™â€¦أکآ«أکآ§أ™â€‍: أکآ£أکآ­أ™â€¦أکآ¯ أکآ¹أکآ¨أکآ¯ أکآ§أ™â€‍أ™â€‍أ™â€، أکآ§أ™â€‍أکآ±أ™ث†أ™إ أ™â€‍أ™إ " class="premium-input" required id="shipping-name">
+                                </div>
+                                
+                                <div class="form-row-2col">
+                                    <div class="form-group-checkout">
+                                        <label>أکآ±أ™â€ڑأ™â€¦ أکآ§أ™â€‍أکآ¬أ™ث†أکآ§أ™â€‍ (أ™â€‍أ™â€‍أکآھأ™â€ أکآ³أ™إ أ™â€ڑ أ™â€¦أکآ¹ أ™â€¦أ™â€ أکآ¯أ™ث†أکآ¨ أکآ§أ™â€‍أکآھأ™ث†أکآµأ™إ أ™â€‍)</label>
+                                        <input type="tel" placeholder="05xxxxxxxx" class="premium-input" required id="shipping-phone">
+                                    </div>
+                                    <div class="form-group-checkout">
+                                        <label>أکآ§أ™â€‍أ™â€¦أکآ¯أ™إ أ™â€ أکآ©</label>
+                                        <select class="select-premium" required id="shipping-city">
+                                            <option value="أکآ§أ™â€‍أ™آپأ™إ أ™ث†أ™â€¦">أکآ§أ™â€‍أ™آپأ™إ أ™ث†أ™â€¦</option>
+                                            <option value="أکآ§أ™â€‍أ™â€ڑأکآ§أ™â€،أکآ±أکآ©">أکآ§أ™â€‍أ™â€ڑأکآ§أ™â€،أکآ±أکآ©</option>
+                                            <option value="أکآ§أ™â€‍أکآ¬أ™إ أکآ²أکآ©">أکآ§أ™â€‍أکآ¬أ™إ أکآ²أکآ©</option>
+                                            <option value="أکآ§أ™â€‍أکآ¥أکآ³أ™ئ’أ™â€ أکآ¯أکآ±أ™إ أکآ©">أکآ§أ™â€‍أکآ¥أکآ³أ™ئ’أ™â€ أکآ¯أکآ±أ™إ أکآ©</option>
+                                            <option value="أکآ§أ™â€‍أ™â€¦أ™â€ أکآµأ™ث†أکآ±أکآ©">أکآ§أ™â€‍أ™â€¦أ™â€ أکآµأ™ث†أکآ±أکآ©</option>
+                                            <option value="أکآ·أ™â€ أکآ·أکآ§">أکآ·أ™â€ أکآ·أکآ§</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group-checkout">
+                                    <label>أکآ§أ™â€‍أکآ¹أ™â€ أ™ث†أکآ§أ™â€  أکآ§أ™â€‍أکآ³أ™ئ’أ™â€ أ™إ  أ™ث†أکآھأ™آپأکآ§أکآµأ™إ أ™â€‍ أکآ§أ™â€‍أکآ­أ™إ  أ™ث†أکآ§أ™â€‍أکآ´أکآ§أکآ±أکآ¹</label>
+                                    <input type="text" placeholder="أ™â€¦أکآ«أکآ§أ™â€‍: أکآ­أ™إ  أکآ§أ™â€‍أ™إ أکآ§أکآ³أ™â€¦أ™إ أ™â€ أکإ’ أکآ´أکآ§أکآ±أکآ¹ أکآ§أ™â€‍أکآ¹أ™â€‍أ™إ أکآ§ أکآ§أ™â€‍أکآ¹أکآ§أ™â€¦أکإ’ أ™â€¦أکآ¨أ™â€ أ™â€° 12أکإ’ أکآ´أ™â€ڑأکآ© 4" class="premium-input" required id="shipping-address">
+                                </div>
+                                
+                                <h3 class="checkout-title" style="margin-top: 30px;"><i class="fa-regular fa-credit-card"></i> أکآ·أکآ±أ™إ أ™â€ڑأکآ© أکآ§أ™â€‍أکآ¯أ™آپأکآ¹ أکآ§أ™â€‍أ™â€¦أ™آپأکآ¶أ™â€‍أکآ©</h3>
+                                <div class="payment-method-selector">
+                                    <div class="payment-option-btn active" onclick="app.selectPaymentMethod('online', this)">
+                                        <i class="fa-solid fa-globe"></i>
+                                        <span class="payment-option-title">أ™â€¦أکآ¯أ™â€° / أکآ¨أکآ·أکآ§أ™â€ڑأکآ© أکآ§أکآ¦أکآھأ™â€¦أکآ§أ™â€ أ™إ أکآ©</span>
+                                    </div>
+                                    <div class="payment-option-btn" onclick="app.selectPaymentMethod('applepay', this)">
+                                        <i class="fa-brands fa-apple-pay" style="font-size: 2rem;"></i>
+                                        <span class="payment-option-title">Apple Pay</span>
+                                    </div>
+                                    <div class="payment-option-btn" onclick="app.selectPaymentMethod('cod', this)">
+                                        <i class="fa-solid fa-hand-holding-dollar"></i>
+                                        <span class="payment-option-title">أکآ§أ™â€‍أکآ¯أ™آپأکآ¹ أکآ¹أ™â€ أکآ¯ أکآ§أ™â€‍أکآ§أکآ³أکآھأ™â€‍أکآ§أ™â€¦</span>
+                                    </div>
+                                </div>
+                                
+                                <!-- Card info fields placeholder (Shown if credit card active) -->
+                                <div id="card-payment-fields" class="form-row-2col" style="margin-top: 15px;">
+                                    <div class="form-group-checkout" style="grid-column: span 2;">
+                                        <label>أکآ±أ™â€ڑأ™â€¦ أکآ§أ™â€‍أکآ¨أکآ·أکآ§أ™â€ڑأکآ©</label>
+                                        <input type="text" placeholder="4000 1234 5678 9010" class="premium-input english-num" id="pay-card-num">
+                                    </div>
+                                    <div class="form-group-checkout">
+                                        <label>أکآھأکآ§أکآ±أ™إ أکآ® أکآ§أ™â€‍أکآ§أ™â€ أکآھأ™â€،أکآ§أکآ،</label>
+                                        <input type="text" placeholder="MM/YY" class="premium-input english-num" id="pay-card-exp">
+                                    </div>
+                                    <div class="form-group-checkout">
+                                        <label>أکآ±أ™â€¦أکآ² أکآ§أ™â€‍أکآھأکآ­أ™â€ڑأ™â€ڑ (CVV)</label>
+                                        <input type="password" placeholder="***" class="premium-input english-num" id="pay-card-cvv">
+                                    </div>
+                                </div>
+                                
+                                <button type="submit" class="btn-premium" style="margin-top: 30px; font-size:1.1rem; padding: 15px;">أکآھأکآ£أ™ئ’أ™إ أکآ¯ أکآ§أ™â€‍أکآ·أ™â€‍أکآ¨ أ™ث†أکآ´أکآ±أکآ§أکآ، أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ±</button>
+                            </div>
+                        </form>
+                    </div>
+                    
+                    <!-- Right Column: Order summary calculations -->
+                    <div class="checkout-card" style="height: fit-content;">
+                        <h3 class="checkout-title"><i class="fa-solid fa-receipt"></i> أ™â€¦أ™â€‍أکآ®أکآµ أکآ§أ™â€‍أکآ·أ™â€‍أکآ¨</h3>
+                        
+                        <!-- Mini items list -->
+                        <div class="cart-drawer-body" id="checkout-mini-list" style="padding:0; flex-grow:0; border-bottom:1px solid var(--border-color); padding-bottom:20px; max-height: 250px; overflow-y:auto;">
+                            <!-- items -->
+                        </div>
+                        
+                        <div class="order-summary-box" style="margin-top:20px;">
+                            <div class="summary-item-line">
+                                <span>أکآ³أکآ¹أکآ± أکآ§أ™â€‍أ™â€¦أ™â€ أکآھأکآ¬أکآ§أکآھ:</span>
+                                <span class="val"><span id="checkout-subtotal">0.00</span> أکآ±.أکآ³</span>
+                            </div>
+                            <div class="summary-item-line" id="checkout-discount-row" style="display:none; color:#2ecc71;">
+                                <span>أ™ئ’أ™ث†أکآ¯ أکآ§أ™â€‍أکآ®أکآµأ™â€¦ أکآ§أ™â€‍أ™â€¦أکآ·أکآ¨أ™â€ڑ:</span>
+                                <span class="val">-<span id="checkout-discount">0.00</span> أکآ±.أکآ³</span>
+                            </div>
+                            <div class="summary-item-line">
+                                <span>أکآ¶أکآ±أ™إ أکآ¨أکآ© أکآ§أ™â€‍أ™â€ڑأ™إ أ™â€¦أکآ© أکآ§أ™â€‍أ™â€¦أکآ¶أکآ§أ™آپأکآ© (15%):</span>
+                                <span class="val"><span id="checkout-vat">0.00</span> أکآ±.أکآ³</span>
+                            </div>
+                            <div class="summary-item-line">
+                                <span>أکآھأ™ئ’أ™â€‍أ™آپأکآ© أکآ§أ™â€‍أکآ´أکآ­أ™â€  أ™ث†أکآ§أ™â€‍أکآھأکآ؛أ™â€‍أ™إ أ™آپ أکآ§أ™â€‍أ™آپأکآ§أکآ®أکآ±:</span>
+                                <span class="val" style="color: #2ecc71;">أ™â€¦أکآ¬أکآ§أ™â€ أ™إ </span>
+                            </div>
+                            <div class="summary-item-line total">
+                                <span>أکآ§أ™â€‍أ™â€¦أکآ¬أ™â€¦أ™ث†أکآ¹ أکآ§أ™â€‍أکآ¥أکآ¬أ™â€¦أکآ§أ™â€‍أ™إ :</span>
+                                <span class="val"><span id="checkout-total">0.00</span> أکآ±.أکآ³</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ==================== VIEW: INVOICE / ORDER SUCCESS ==================== -->
+        <section class="view-section" id="view-success">
+            <div class="section-wrapper">
+                <div class="invoice-success-box">
+                    <div class="success-icon-badge"><i class="fa-solid fa-check"></i></div>
+                    <h2 class="gold-text" style="font-weight: 800; margin-bottom: 10px;">أکآھأ™â€¦ أکآھأکآ³أکآ¬أ™إ أ™â€‍ أکآ·أ™â€‍أکآ¨أ™ئ’ أکآ¨أ™â€ أکآ¬أکآ§أکآ­!</h2>
+                    <p style="color:var(--text-secondary); font-size:1.05rem;">أکآ´أ™ئ’أکآ±أکآ§أ™â€¹ أ™â€‍أکآ§أکآ®أکآھأ™إ أکآ§أکآ±أ™ئ’ Scent House. أکآھأ™â€¦ أکآ¥أکآ±أکآ³أکآ§أ™â€‍ أ™آپأکآ§أکآھأ™ث†أکآ±أکآ© أکآھأ™آپأکآµأ™إ أ™â€‍أ™إ أکآ© أ™ث†أکآ±أکآ³أکآ§أ™â€‍أکآ© أکآ´أکآ­أ™â€  أ™â€¦أکآ¤أ™â€ڑأکآھأکآ© أ™â€‍أ™â€،أکآ§أکآھأ™آپأ™ئ’ أکآ§أ™â€‍أ™â€¦أکآ­أ™â€¦أ™ث†أ™â€‍ أ™ث†أکآ¬أکآ§أکآ±أ™إ  أکآھأکآ­أکآ¶أ™إ أکآ± أکآ§أ™â€‍أکآ¨أکآ§أ™â€ڑأکآ© أکآ§أ™â€‍أکآ¹أکآ·أکآ±أ™إ أکآ©.</p>
+                    
+                    <div style="background:var(--bg-primary); border:1px solid var(--border-color); border-radius:6px; padding:20px; margin:25px 0; text-align:right;">
+                        <h4 class="gold-text" style="margin-bottom:15px; border-bottom:1px solid var(--border-color); padding-bottom:8px;">أکآھأ™آپأکآ§أکآµأ™إ أ™â€‍ أکآ§أ™â€‍أ™آپأکآ§أکآھأ™ث†أکآ±أکآ© أکآ§أ™â€‍أکآ¥أ™â€‍أ™ئ’أکآھأکآ±أ™ث†أ™â€ أ™إ أکآ©:</h4>
+                        <div class="cart-summary-line"><span style="font-size:0.9rem;">أکآ±أ™â€ڑأ™â€¦ أکآ§أ™â€‍أ™آپأکآ§أکآھأ™ث†أکآ±أکآ©:</span><span class="english-num" id="invoice-num" style="font-weight:700; color:var(--primary-gold);">#SH-98471</span></div>
+                        <div class="cart-summary-line"><span style="font-size:0.9rem;">أکآھأکآ§أکآ±أ™إ أکآ® أکآ§أ™â€‍أ™â€¦أکآ¹أکآ§أ™â€¦أ™â€‍أکآ©:</span><span class="english-num" id="invoice-date">10-06-2026</span></div>
+                        <div class="cart-summary-line"><span style="font-size:0.9rem;">أکآ§أ™â€‍أکآ¹أ™â€¦أ™إ أ™â€‍ أکآ§أ™â€‍أ™â€¦أکآ³أکآھأ™â€‍أ™â€¦:</span><span id="invoice-client-name">أکآ£أکآ­أ™â€¦أکآ¯ أکآ¹أکآ¨أکآ¯ أکآ§أ™â€‍أ™â€‍أ™â€، أکآ§أ™â€‍أکآ±أ™ث†أ™إ أ™â€‍أ™إ </span></div>
+                        <div class="cart-summary-line"><span style="font-size:0.9rem;">أکآ·أکآ±أ™إ أ™â€ڑأکآ© أکآ§أ™â€‍أکآ¯أ™آپأکآ¹:</span><span id="invoice-payment-method">أ™â€¦أکآ¯أ™â€° / أکآ¨أکآ·أکآ§أ™â€ڑأکآ© أکآ§أکآ¦أکآھأ™â€¦أکآ§أ™â€ أ™إ أکآ©</span></div>
+                    </div>
+
+                    <table class="invoice-table">
+                        <thead>
+                            <tr>
+                                <th>أکآ§أ™â€‍أکآ¹أکآ·أکآ±</th>
+                                <th>أکآ§أ™â€‍أکآ­أکآ¬أ™â€¦</th>
+                                <th>أکآ§أ™â€‍أ™ئ’أ™â€¦أ™إ أکآ©</th>
+                                <th>أکآ§أ™â€‍أکآ³أکآ¹أکآ±</th>
+                            </tr>
+                        </thead>
+                        <tbody id="invoice-items-table">
+                            <!-- JS populated rows -->
+                        </tbody>
+                    </table>
+
+                    <div style="border-top:1px solid var(--border-color); padding-top:20px; display:flex; justify-content:space-between; align-items:center;">
+                        <span style="font-weight:700;">أکآ§أ™â€‍أ™â€¦أکآ¬أ™â€¦أ™ث†أکآ¹ أکآ§أ™â€‍أ™ئ’أ™â€‍أ™إ  أ™â€‍أ™â€‍أ™آپأکآ§أکآھأ™ث†أکآ±أکآ©:</span>
+                        <span class="gold-text" style="font-size:1.35rem; font-weight:800; font-family:var(--font-english);"><span id="invoice-total-val">0.00</span> أکآ±.أکآ³</span>
+                    </div>
+
+                    <button class="btn-premium" style="margin-top:35px; width:100%;" onclick="app.navigateTo('home')">أکآ§أ™â€‍أکآ¹أ™ث†أکآ¯أکآ© أ™â€‍أ™â€‍أکآ±أکآ¦أ™إ أکآ³أ™إ أکآ© أ™ث†أ™â€¦أکآھأکآ§أکآ¨أکآ¹أکآ© أکآ§أ™â€‍أکآھأکآ³أ™ث†أ™â€ڑ</button>
+                </div>
+            </div>
+        </section>
+
+
+            </main>
+
+    <!-- Global Floating Toast Container -->
+    <div class="toast-container" id="toast-messages-container"></div>
+
+    <!-- Luxury Footer -->
+    <footer>
+        <div class="footer-container">
+            <!-- Brand description -->
+            <div class="footer-column">
+                <div class="logo-container" style="margin-bottom: 20px;">
+                    <img src="./m.jpg" alt="Scent House Logo" style="height:40px;" onerror="this.src='https://placehold.co/100x100/121212/D4AF37?text=Scent+House'">
+                    <span class="brand-title gold-text">SCENT HOUSE</span>
+                </div>
+                <p>أ™â€¦أ™آپأ™â€،أ™ث†أ™â€¦ أکآ¬أکآ¯أ™إ أکآ¯ أ™â€‍أکآ¨أ™إ أکآ¹ أ™ث†أکآ§أ™â€ڑأکآھأ™â€ أکآ§أکآ، أکآ£أکآ±أ™â€ڑأ™â€° أکآ²أکآ¬أکآ§أکآ¬أکآ§أکآھ أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± أکآ§أ™â€‍أ™â€ أکآ®أکآ¨أ™ث†أ™إ أکآ© أ™ث†أکآ§أ™â€‍أکآ²أ™إ أ™ث†أکآھ أکآ§أ™â€‍أکآ¹أکآ·أکآ±أ™إ أکآ© أکآ§أ™â€‍أ™â€ أ™â€ڑأ™إ أکآ© أ™آپأ™إ  أکآ§أ™â€‍أکآ´أکآ±أ™â€ڑ أکآ§أ™â€‍أکآ£أ™ث†أکآ³أکآ·. أ™â€ أکآ­أ™â€  أ™â€ أکآ¶أ™â€¦أ™â€  أ™â€‍أ™ئ’ أ™آپأکآ®أکآ§أ™â€¦أکآ© أ™â€‍أکآ§ أکآھأ™آڈأ™â€ أکآ³أ™â€° أ™آپأ™إ  أ™ئ’أ™â€‍ أکآ±أکآ´أکآ©.</p>
+            </div>
+            
+            <!-- Quick Links navigation -->
+            <div class="footer-column">
+                <h4>أکآ±أ™ث†أکآ§أکآ¨أکآ· أکآ³أکآ±أ™إ أکآ¹أکآ©</h4>
+                <ul>
+                    <li><a onclick="app.navigateTo('home')">أکآ§أ™â€‍أکآ±أکآ¦أ™إ أکآ³أ™إ أکآ©</a></li>
+                    <li><a onclick="app.navigateTo('shop')">أکآ§أ™â€‍أ™â€¦أکآھأکآ¬أکآ± أ™ث†أکآ¹أکآ·أ™ث†أکآ± أکآ§أ™â€‍أکآ¯أکآ§أکآ±</a></li>
+                    <li><a onclick="app.navigateToCategory('gifts')">أکآ¨أ™ث†أ™ئ’أکآ³أکآ§أکآھ أکآ§أ™â€‍أ™â€،أکآ¯أکآ§أ™إ أکآ§ أکآ§أ™â€‍أ™آپأکآ§أکآ®أکآ±أکآ©</a></li>
+                    <li><a onclick="app.navigateTo('about')">أ™â€¦أ™â€  أ™â€ أکآ­أ™â€  أ™ث†أکآ§أ™â€‍أ™â€ڑأکآµأکآ©</a></li>
+                    <li><a onclick="app.navigateTo('contact')">أکآ§أکآھأکآµأ™â€‍ أکآ¨أ™â€ أکآ§ أ™ث†أکآ§أکآ¯أکآ¹أ™â€¦ أکآ§أکآ³أکآھأ™آپأکآ³أکآ§أکآ±أ™ئ’</a></li>
+                </ul>
+            </div>
+            
+            <!-- Categories info -->
+            <div class="footer-column">
+                <h4>أکآ¹أکآ·أ™ث†أکآ± أ™ث†أ™â€¦أکآ¬أ™â€¦أ™ث†أکآ¹أکآ§أکآھ</h4>
+                <ul>
+                    <li><a onclick="app.navigateToCategory('men')">أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± أکآ§أ™â€‍أکآ±أکآ¬أکآ§أ™â€‍أ™إ أکآ© أکآ§أ™â€‍أ™آپأکآ®أ™â€¦أکآ©</a></li>
+                    <li><a onclick="app.navigateToCategory('women')">أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± أکآ§أ™â€‍أ™â€ أکآ³أکآ§أکآ¦أ™إ أکآ© أکآ§أ™â€‍أکآ³أکآ§أکآ­أکآ±أکآ©</a></li>
+                    <li><a onclick="app.navigateToCategory('unisex')">أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± أکآ§أ™â€‍أ™â€¦أکآ´أکآھأکآ±أ™ئ’أکآ© أکآ§أ™â€‍أکآ¯أکآ§أ™آپأکآ¦أکآ©</a></li>
+                    <li><a onclick="app.navigateToCategory('gifts')">أکآ¨أ™ث†أ™ئ’أکآ³أکآ§أکآھ أکآ§أ™â€‍أ™â€¦أ™â€ أکآ§أکآ³أکآ¨أکآ§أکآھ أکآ§أ™â€‍أ™â€¦أکآ®أکآµأکآµأکآ©</a></li>
+                </ul>
+            </div>
+            
+            <!-- Contact placeholder -->
+            <div class="footer-column">
+                <h4>أکآ§أکآھأکآµأ™â€‍ أکآ¨أکآ§أ™â€‍أکآ¯أکآ§أکآ±</h4>
+                <ul class="contact-info-list">
+                    <li><i class="fa-solid fa-location-dot"></i> <span>أکآ§أ™â€‍أ™آپأ™إ أ™ث†أ™â€¦ أ™â€¦أکآ±أ™ئ’أکآ² أکآ·أکآ§أ™â€¦أ™إ أکآ© أکآ®أ™â€‍أ™آپ أ™â€¦أکآ³أکآ¬أکآ¯ أکآ§أ™â€‍أ™â€ أکآµأکآ±</span></li>
+                    <li><i class="fa-solid fa-phone"></i> <span class="english-num">+20 11 19935823</span></li>
+                    <li><i class="fa-solid fa-phone"></i> <span class="english-num">01005006426</span></li>
+                    <li><i class="fa-solid fa-envelope"></i> <span class="english-num">support@scenthouse.com</span></li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Bottom bar copyright -->
+        <div class="footer-bottom">
+            <div class="footer-copy">
+                &copy; <span class="english-num">2026</span> أکآ¬أ™â€¦أ™إ أکآ¹ أکآ§أ™â€‍أکآ­أ™â€ڑأ™ث†أ™â€ڑ أ™â€¦أکآ­أ™آپأ™ث†أکآ¸أکآ© أ™â€‍أ™â‚¬ <span class="gold-text">أکآ¯أکآ§أکآ± أکآ§أ™â€‍أکآ¹أکآ·أ™ث†أکآ± - Scent House</span>.
+            </div>
+            
+            <!-- Footer Social Media Links -->
+            <div style="display:flex; gap:15px; font-size:1.1rem; align-items:center;">
+                <span style="font-size:0.8rem; color:var(--text-muted);">أکآھأکآ§أکآ¨أکآ¹أ™â€ أکآ§:</span>
+                <a href="https://www.facebook.com/share/14eGj7rQq88/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" style="color:var(--text-muted); transition:var(--transition-quick);" title="أ™آپأ™إ أکآ³أکآ¨أ™ث†أ™ئ’"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/scent.house9?igsh=MThtbXFzODVuYzNhZg%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" style="color:var(--text-muted); transition:var(--transition-quick);" title="أکآ¥أ™â€ أکآ³أکآھأکآ؛أکآ±أکآ§أ™â€¦"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@scenthouse06?_r=1&_t=ZS-976Aee7qkxs" target="_blank" rel="noopener noreferrer" style="color:var(--text-muted); transition:var(--transition-quick);" title="أکآھأ™إ أ™ئ’ أکآھأ™ث†أ™ئ’"><i class="fa-brands fa-tiktok"></i></a>
+            </div>
+
+            <!-- Trust badges / payment mock icons -->
+            <div class="footer-payments">
+                <i class="fa-brands fa-cc-visa" title="Visa"></i>
+                <i class="fa-brands fa-cc-mastercard" title="Mastercard"></i>
+                <i class="fa-brands fa-apple-pay" title="Apple Pay"></i>
+                <i class="fa-solid fa-credit-card" title="Mada"></i>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Social Shortcuts -->
+    <div class="floating-social-bar">
+        <a href="https://wa.me/201119935823" target="_blank" rel="noopener noreferrer" class="floating-social-btn" title="أکآھأ™ث†أکآ§أکآµأ™â€‍ أکآ¹أکآ¨أکآ± أکآ§أ™â€‍أ™ث†أکآ§أکآھأکآ³أکآ§أکآ¨" style="background:#25D366; color:#fff; border-color:#25D366;">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+        <a href="https://www.instagram.com/scent.house9?igsh=MThtbXFzODVuYzNhZg%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="floating-social-btn" title="أکآھأکآ§أکآ¨أکآ¹أ™â€ أکآ§ أکآ¹أ™â€‍أ™â€° أکآ¥أ™â€ أکآ³أکآھأکآ؛أکآ±أکآ§أ™â€¦">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://www.tiktok.com/@scenthouse06?_r=1&_t=ZS-976Aee7qkxs" target="_blank" rel="noopener noreferrer" class="floating-social-btn" title="أکآھأکآ§أکآ¨أکآ¹أ™â€ أکآ§ أکآ¹أ™â€‍أ™â€° أکآھأ™إ أ™ئ’ أکآھأ™ث†أ™ئ’">
+            <i class="fa-brands fa-tiktok"></i>
+        </a>
+    </div>
+
+    <!-- App Logic Script -->
+    <script src="./app.js"></script>
+</body>
+</html>
+
